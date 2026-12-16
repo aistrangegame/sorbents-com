@@ -1,14 +1,14 @@
 {
   // The B2B sorbents site: superabsorbentmats.com at launch (sorbents.com was not available, AS Decision recCRoHAOKymtlXPQ). Static site from ./public; the Worker adds the staging code gate, /api/form (ARC Robin) and
   // /api/notes (AS Page Notes). Non-production branches upload preview versions:
-  // staging -> staging-sorbents-com.ashreys.workers.dev. No separate "previews" block: previews share the
-  // production vars and secrets (a previews block kept the staging build from seeing the secrets, 15 Dec 2026).
+  // The working site is main's own address, sorbents-com.ashreys.workers.dev, behind the code gate; the real
+  // domain is attached only at launch. No branch previews (Ashrey, 15 Dec 2026).
   "name": "sorbents-com",
   "main": "src/worker.js",
   "compatibility_date": "2026-10-01",
   "assets": { "directory": "./public", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": true },
   "vars": {
-    "PREVIEW_HOST": "staging-sorbents-com.ashreys.workers.dev",
+    "PREVIEW_HOST": "sorbents-com.ashreys.workers.dev",
     "SITE": "superabsorbentmats.com",
     "ROBIN_BASE": "appchOXfsg3TnlOwc",
     "ROBIN_SUBMISSIONS_TABLE": "tbl5TGJhkYXp64qYw"
