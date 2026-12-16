@@ -123,7 +123,7 @@ legend{font-family:"Barlow SC","Barlow Fallback",system-ui,sans-serif;font-weigh
 
 function index({ write, shell }) {
   const items = [
-    ['inked/', 'Proof 1: Inked plans'], ['inked/compare.html', 'Proof 1: Roughness and stroke compared'],
+    ['inked/', 'Proof 1: Inked plans'], ['inked/compare', 'Proof 1: Roughness and stroke compared'],
     ['take-in/', 'Proof 2: Take-in, outdoor mat'], ['field/', 'Proof 3: Absorption field'],
     ['draw-on/', 'Proof 4: Scroll draw-on and pin drop'], ['type-router/', 'Proof 5: Type and router'],
   ];

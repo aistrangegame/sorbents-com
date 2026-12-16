@@ -25,7 +25,7 @@ function proof1() {
 <h2>Plant floor, plan</h2>${figure(r.plant)}
 <h2>Roll, pallet, trailer</h2>${figure(r.scale)}
 <h2>Render check</h2>
-<p><a href="compare.html">Roughness and stroke compared</a></p>
+<p><a href="compare">Roughness and stroke compared</a></p>
 <p id="check" role="status">Browser render: not run</p>`;
   // The same module re-renders in the browser and compares hashes with the build's: proves the seed is engine-independent.
   const script = `<script type="module">
