@@ -11,8 +11,9 @@
 // choices ever appear) to Robin:
 //   Submissions            always: the shared spine (name, email, country, message ...) and a Details list
 //   Licensing / Seller Applications   when the form's Programme says so, linked to the submission
-// then photos, one AS Signal in the ARC Action Center (no contact details), and last the "Ready to email" tick.
+// then photos or files (a "files" item names its attachment column, default Photos), one AS Signal in the ARC Action Center (no contact details), and last the "Ready to email" tick.
 // Robin's email automation fires on that tick, so the team email always carries the photos.
+// A send whose Name starts with "TEST" (capitals) is a wiring test: it lands, raises its signal, and is never emailed.
 //
 // Secrets (Cloudflare → Workers → this Worker → Settings → Variables and Secrets), never in chat:
 //   ROBIN_TOKEN          personal access token, data.records:read + write, base ARC Robin ONLY
@@ -24,6 +25,20 @@
 const MIN_MS = 2500; // a person cannot fill and send a form faster than this
 const MAX_PHOTO = 5 * 1024 * 1024; // Airtable's upload limit per file
 const PHOTO_TYPES = ["image/jpeg", "image/png", "image/webp", "image/heic", "image/heif", "image/gif"];
+// "files" items: a PO, spec sheet, price list, artwork or photo. Same 5 MB per file: Airtable's uploadAttachment limit
+// (airtable.com/developers/web/api/upload-attachment). The extension decides; the browser's type must agree when it gives one.
+const FILE_TYPES = {
+  pdf: ["application/pdf"],
+  doc: ["application/msword"],
+  docx: ["application/vnd.openxmlformats-officedocument.wordprocessingml.document"],
+  xls: ["application/vnd.ms-excel"],
+  xlsx: ["application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"],
+  csv: ["text/csv", "application/csv", "text/comma-separated-values", "application/vnd.ms-excel", "text/plain"],
+  jpg: ["image/jpeg"], jpeg: ["image/jpeg"], png: ["image/png"], webp: ["image/webp"], gif: ["image/gif"],
+  heic: ["image/heic", "image/heif"], heif: ["image/heif", "image/heic"],
+};
+const GENERIC_TYPES = ["", "application/octet-stream", "binary/octet-stream", "application/x-unknown"];
+const TEST_NAME = /^TEST\b/;
 const CONFIG_TTL = 60 * 1000;
 const SIGNALS = { base: "appDj0cvmKGYFOXuW", table: "tblq3bFBWWrrQEapg", project: "rec51NpjzvtgJ5n0u" }; // the B2B site project (was the ProSoft project when copied)
 const PROGRAMME_TABLE = { Licensing: "Licensing Applications", Seller: "Seller Applications" };
@@ -151,8 +166,28 @@ function ask(item, b) {
   return txt(raw, item.max || (t === "longtext" ? 4000 : 200), !!needs, label);
 }
 
+const extOf = (name) => (String(name || "").match(/\.([a-z0-9]{1,5})$/i) || [, ""])[1].toLowerCase();
+
+function filesFrom(b, item) {
+  const files = [].concat(b[item.key] || []).filter((f) => f && typeof f === "object" && "arrayBuffer" in f && f.size > 0);
+  const max = Number(item.max) || 1;
+  if (files.length > max) throw new Bad(`Please attach up to ${max} file${max > 1 ? "s" : ""}.`, item.key);
+  for (const f of files) {
+    if (f.size > MAX_PHOTO) throw new Bad("That file is over 5 MB, too large for us to receive here. Please email it to info@supabsorb.com, and send the form without it.", item.key);
+    const ext = extOf(f.name), type = String(f.type || "").toLowerCase();
+    if (!FILE_TYPES[ext] || (!GENERIC_TYPES.includes(type) && !FILE_TYPES[ext].includes(type)))
+      throw new Bad("Please attach a PDF, Word, Excel or CSV file, or a photo (JPG, PNG, WebP or HEIC).", item.key);
+  }
+  return files.map((f) => {
+    const ext = extOf(f.name), type = String(f.type || "").toLowerCase();
+    const name = String(f.name || "").replace(/[^\w.\- ]+/g, "_").slice(-120) || `file.${ext}`;
+    return { file: f, field: item.field || "Photos", contentType: FILE_TYPES[ext].includes(type) ? type : FILE_TYPES[ext][0], filename: name };
+  });
+}
+
 function photosFrom(b, item, maxPhotos) {
   if (!item) return [];
+  if (item.type === "files") return filesFrom(b, item);
   const files = [].concat(b[item.key] || []).filter((f) => f && typeof f === "object" && "arrayBuffer" in f && f.size > 0);
   if (files.length > maxPhotos) throw new Bad(`Please choose up to ${maxPhotos} photos.`, item.key);
   for (const f of files) {
@@ -168,7 +203,7 @@ function build(form, site, b) {
   const answers = {};
   for (const item of form.spec) {
     if (item.const != null) { if (item.prog) prog[item.prog] = item.const; continue; }
-    if (item.type === "photos") { photoItem = item; continue; }
+    if (item.type === "photos" || item.type === "files") { photoItem = item; continue; }
     let v;
     try { v = ask(item, b); } catch (e) { if (e instanceof Bad && !e.field) e.field = item.key; throw e; }
     answers[item.key] = v;
@@ -223,12 +258,17 @@ async function patchRow(env, table, id, fields) {
   if (!r.ok) throw new Error(`Robin patch ${r.status}: ${(await r.text()).slice(0, 200)}`);
 }
 async function uploadPhoto(env, recordId, file, i) {
+  // a "files" item arrives wrapped: { file, field, contentType, filename }; a photo arrives as the File itself
+  const w = file && file.file ? file : null;
+  if (w) file = w.file;
   const bytes = new Uint8Array(await file.arrayBuffer());
   let bin = ""; for (let k = 0; k < bytes.length; k += 0x8000) bin += String.fromCharCode(...bytes.subarray(k, k + 0x8000));
   const ext = (file.name || "").split(".").pop().slice(0, 5).replace(/[^a-z0-9]/gi, "") || "jpg";
-  const r = await fetch(`https://content.airtable.com/v0/${env.ROBIN_BASE}/${recordId}/Photos/uploadAttachment`, {
+  const field = encodeURIComponent(w ? w.field : "Photos");
+  const r = await fetch(`https://content.airtable.com/v0/${env.ROBIN_BASE}/${recordId}/${field}/uploadAttachment`, {
     method: "POST", headers: { Authorization: `Bearer ${env.ROBIN_TOKEN}`, "content-type": "application/json" },
-    body: JSON.stringify({ contentType: file.type || "image/jpeg", filename: `work-${i + 1}.${ext}`, file: btoa(bin) }),
+    body: JSON.stringify(w ? { contentType: w.contentType, filename: w.filename, file: btoa(bin) }
+      : { contentType: file.type || "image/jpeg", filename: `work-${i + 1}.${ext}`, file: btoa(bin) }),
   });
   if (!r.ok) throw new Error(`photo ${r.status}: ${(await r.text()).slice(0, 200)}`);
 }
@@ -311,8 +351,9 @@ export async function handleForm(request, env) {
     let signal = "";
     try { signal = await raiseSignal(env, site, form, rec.who, fields["Page"], id); } catch (e) { console.error("signal", e.message); }
     // Last: the tick that sends the team email, so it always carries the photos. One retry; the signal is the backstop.
-    const done = { "Ready to email": true, ...(signal ? { Signal: signal } : {}) };
-    try { await patchRow(env, "Submissions", id, done); } catch (e) { console.error(e.message); try { await patchRow(env, "Submissions", id, done); } catch (e2) { console.error(e2.message); } }
+    const test = TEST_NAME.test(String(fields["Name"] || ""));
+    const done = { ...(test ? {} : { "Ready to email": true }), ...(signal ? { Signal: signal } : {}) };
+    if (Object.keys(done).length) try { await patchRow(env, "Submissions", id, done); } catch (e) { console.error(e.message); try { await patchRow(env, "Submissions", id, done); } catch (e2) { console.error(e2.message); } }
     return json({ ok: true });
   } catch (e) {
     console.error(e.message);
