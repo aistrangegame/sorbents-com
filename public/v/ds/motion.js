@@ -149,22 +149,17 @@
     });
   }
 
-  /* ---------- numbers count up once ---------- */
+  /* ---------- figures: the true value is always on screen ----------
+     The HTML carries the real number and no script ever rewrites it (a count from zero put "0 %",
+     "14 products" and "8 of 13 Berry compliant" on screen mid-scroll). On arrival a figure only
+     settles: a light lift and fade from 60% opacity, 320 ms. Reduced motion: nothing moves. */
   function initCounts() {
     $$(d, '[data-count]').forEach(function (el) {
-      var end = parseFloat(el.dataset.count); if (isNaN(end) || !motionOK()) return;
-      var dec = (el.dataset.count.split('.')[1] || '').length;
-      el.style.display = 'inline-block'; el.style.minWidth = el.getBoundingClientRect().width + 'px';
-      el.textContent = (0).toFixed(dec);
+      if (!motionOK()) return;
+      if (getComputedStyle(el).display === 'inline') el.style.display = 'inline-block';
       onView(el, function () {
-        var t0 = null, dur = 1300;
-        function tick(t) {
-          if (t0 === null) t0 = t;
-          var p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 4);
-          el.textContent = (end * e).toFixed(dec);
-          if (p < 1) requestAnimationFrame(tick); else el.textContent = el.dataset.count;
-        }
-        requestAnimationFrame(tick);
+        el.animate([{ opacity: .6, transform: 'translateY(.12em) scale(.97)' }, { opacity: 1, transform: 'none' }],
+          { duration: 320, easing: E.out });
       });
     });
   }
@@ -215,13 +210,16 @@
     ['pointerup', 'pointercancel', 'pointerleave', 'pointerout'].forEach(function (n) { d.addEventListener(n, function (e) { set(e, false); }, { passive: true }); });
   }
 
-  /* ---------- top bar turns to glass; the sticky bar rises on the first scroll ---------- */
+  /* ---------- header and thumb bar ----------
+     The header is tinted glass over the opening picture and turns solid ground after 8 px, so no text
+     ever runs legibly under the logo. Call, Email and Quote stand in the thumb bar from the first frame;
+     the bar steps aside only while a block marked [data-bar-hide] (the quote form itself) is on screen. */
   function initBars() {
     var top = d.querySelector('.top'), bar = d.querySelector('.bar'), hide = false, ticking = false;
     function apply() {
       ticking = false; var y = window.scrollY || 0;
-      if (top) top.classList.toggle('is-solid', y > 24);
-      if (bar) bar.classList.toggle('is-up', y > 90 && !hide);
+      if (top) top.classList.toggle('is-solid', y > 8);
+      if (bar) bar.classList.toggle('is-aside', hide);
     }
     window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(apply); } }, { passive: true });
     apply();

@@ -8,16 +8,31 @@ html.sc-open{overflow:hidden}
 .sc-top .top__acts{display:flex;align-items:center;gap:.5rem}
 .sc-nav{display:none}
 .sc-nav ul{display:flex;align-items:center;gap:.35rem;margin:0;padding:0;list-style:none}
-.sc-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 .95rem;border-radius:var(--r-pill);color:inherit;text-decoration:none;font:600 1.0625rem/1 var(--f-head);white-space:nowrap}
+.sc-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 .95rem;border-radius:var(--r-ctl);color:inherit;text-decoration:none;font:600 1.0625rem/1 var(--f-head);white-space:nowrap}
 .sc-nav a:hover{background:rgba(127,127,127,.2)}
-.sc-nav a[aria-current]{box-shadow:0 0 0 1.5px currentColor inset}
+.sc-nav a[aria-current]{box-shadow:inset 0 -2px 0 currentColor;border-radius:0}
 .sc-nav .sc-nav__q{background:var(--act);color:var(--on-act);box-shadow:var(--lift-act)}
 .sc-nav .sc-nav__q:hover{background:var(--act-hi)}
 .sc-nav .sc-nav__q[aria-current]{box-shadow:var(--lift-act),0 0 0 2px currentColor inset}
 @media (min-width:1000px){.sc-nav{display:block;margin-left:auto}.sc-top .top__acts{margin-left:0}}
 
+/* ---------- the header leads with Call, Email and Quote on a wide screen (the thumb bar carries them on a phone) ---------- */
+.sc-reach{display:none}
+@media (min-width:1000px){
+  .sc-reach{display:flex;align-items:center;gap:.35rem}
+  .sc-reach a{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:0 .9rem;border-radius:var(--r-ctl);color:inherit;text-decoration:none;font:600 1.0625rem/1 var(--f-head);white-space:nowrap;box-shadow:0 0 0 1px rgba(127,127,127,.45) inset}
+  .sc-reach a:hover{background:rgba(127,127,127,.2)}
+  .sc-reach .icon{width:22px;height:22px;flex:none}
+  .sc-reach .sc-reach__q{background:var(--act);color:var(--on-act);box-shadow:none}
+  .sc-reach .sc-reach__q:hover{background:var(--act-hi)}
+  .sc-reach .sc-reach__q[aria-current]{box-shadow:0 0 0 2px currentColor inset}
+  .sc-top:has(.sc-menu[open]) .sc-reach{visibility:hidden}
+}
+@media (min-width:1000px) and (max-width:1239px){.sc-reach .sc-reach__mail span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.sc-reach .sc-reach__mail{padding:0;width:44px;justify-content:center}.sc-nav a{padding:0 .7rem}}
+@media (min-width:1000px) and (max-width:1119px){.sc-reach .sc-reach__call span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.sc-reach .sc-reach__call{padding:0;width:44px;justify-content:center}}
+
 .sc-menu{position:static}
-.sc-menu__btn{list-style:none;display:inline-flex;align-items:center;gap:.45rem;min-height:46px;padding:0 1.05rem 0 .85rem;border-radius:var(--r-pill);background:rgba(127,127,127,.2);color:inherit;font:600 1.0625rem/1 var(--f-head);cursor:pointer;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 0 0 1px rgba(255,255,255,.22) inset;-webkit-tap-highlight-color:transparent;user-select:none}
+.sc-menu__btn{list-style:none;display:inline-flex;align-items:center;gap:.45rem;min-height:46px;padding:0 1.05rem 0 .85rem;border-radius:var(--r-ctl);background:transparent;color:inherit;font:600 1.0625rem/1 var(--f-head);cursor:pointer;box-shadow:0 0 0 1px rgba(127,127,127,.45) inset;-webkit-tap-highlight-color:transparent;user-select:none}
 .sc-menu__btn::-webkit-details-marker{display:none}
 .sc-menu__btn::marker{content:""}
 .sc-menu__btn .icon{width:24px;height:24px}
@@ -30,16 +45,16 @@ html.sc-open{overflow:hidden}
 .sc-top:has(.sc-menu[open]) .brand,.sc-top:has(.sc-menu[open]) .round{position:relative;z-index:2}
 .sc-top:has(.sc-menu[open]) .sc-nav{visibility:hidden}
 
-.sc-sheet{position:fixed;inset:0;z-index:1;overflow-y:auto;overscroll-behavior:contain;background:radial-gradient(120% 70% at 85% 0%,#12813A 0%,var(--p-deep) 38%,var(--p-forest) 70%,var(--p-night) 100%);color:#fff;--focus:var(--p-spark);padding:calc(5rem + env(safe-area-inset-top)) var(--gutter) calc(2rem + env(safe-area-inset-bottom))}
+.sc-sheet{position:fixed;inset:0;z-index:1;overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(180deg,var(--p-night) 0%,#04190C 100%);color:#fff;--focus:var(--p-spark);padding:calc(5rem + env(safe-area-inset-top)) var(--gutter) calc(2rem + env(safe-area-inset-bottom))}
 .sc-sheet ul{list-style:none;margin:0;padding:0}
 .sc-sheet__in{max-width:44rem;margin-inline:auto;display:grid;gap:1.5rem}
-.sc-sheet a{display:flex;align-items:center;gap:.7rem;min-height:52px;padding:.4rem .9rem;border-radius:16px;color:#fff;text-decoration:none;font:600 1.1875rem/1.15 var(--f-head);background:rgba(255,255,255,.08);box-shadow:0 1px 0 rgba(255,255,255,.1) inset;min-width:0;overflow-wrap:break-word;hyphens:manual}
+.sc-sheet a{display:flex;align-items:center;gap:.7rem;min-height:52px;padding:.4rem .9rem;border-radius:var(--r-ctl);color:#fff;text-decoration:none;font:600 1.1875rem/1.15 var(--f-head);background:rgba(255,255,255,.05);box-shadow:0 0 0 1px rgba(255,255,255,.08) inset;min-width:0;overflow-wrap:break-word;hyphens:manual}
 .sc-sheet a:hover{background:rgba(255,255,255,.16)}
 .sc-sheet a[aria-current]{background:#fff;color:var(--p-deep)}
 .sc-sheet a .icon{width:26px;height:26px;color:var(--p-mint);flex:none}
 .sc-sheet a[aria-current] .icon{color:var(--p-deep)}
 .sc-lead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
-.sc-sheet a.sc-big{min-height:88px;flex-direction:column;align-items:flex-start;justify-content:flex-end;font-size:1.625rem;line-height:1;padding:1rem;border-radius:var(--r-card);background:rgba(255,255,255,.14)}
+.sc-sheet a.sc-big{min-height:88px;flex-direction:column;align-items:flex-start;justify-content:flex-end;font-size:1.625rem;line-height:1;padding:1rem;border-radius:var(--r-card);background:rgba(255,255,255,.09)}
 .sc-sheet a.sc-big .icon{width:32px;height:32px;color:var(--p-spark)}
 .sc-sheet a.sc-big[aria-current] .icon{color:var(--p-deep)}
 .sc-group h2{font:600 1.0625rem/1.2 var(--f-head);color:var(--p-mint);margin:0 0 .5rem;letter-spacing:.01em}
@@ -50,7 +65,7 @@ html.sc-open{overflow:hidden}
 .sc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}
 .sc-end{display:grid;gap:.75rem}
 .sc-sheet .sc-end .btn{justify-content:center;font:600 1.1875rem/1 var(--f-head)}
-.sc-sheet .sc-end .btn--act{color:var(--on-act);background:linear-gradient(180deg,var(--act-hi),var(--act) 58%);min-height:58px;font-size:1.25rem}
+.sc-sheet .sc-end .btn--act{color:var(--on-act);background:var(--act);min-height:58px;font-size:1.25rem}
 .sc-sheet .sc-end .btn--act .icon{color:var(--on-act)}
 .sc-end .acts{display:flex;flex-wrap:wrap;gap:.5rem}
 .sc-sheet .sc-end .acts .btn{flex:1 1 min(9rem,100%);background:var(--glass-hi);min-height:52px}
@@ -58,35 +73,76 @@ html.sc-open{overflow:hidden}
 .sc-end .t-small .icon{width:22px;height:22px;margin-top:.1rem;flex:none}
 @media (max-width:460px){.sc-grid a{font-size:1.0625rem;gap:.5rem;padding-inline:.7rem}.sc-grid a .icon{width:22px;height:22px}}
 @media (min-width:900px){.sc-sheet__in{max-width:64rem}.sc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.sc-lead{grid-template-columns:repeat(2,minmax(0,1fr))}.sc-end{grid-template-columns:1fr 1fr;align-items:center}.sc-end .t-small{grid-column:1/-1}}
-@media (max-width:300px){.sc-lead,.sc-grid{grid-template-columns:1fr}.sc-menu__btn{padding-inline:.6rem;font-size:1rem}}
+@media (max-width:300px){.sc-lead,.sc-grid{grid-template-columns:minmax(0,1fr)}.sc-sheet a.sc-big{font-size:1.25rem}.sc-menu__btn{padding-inline:.6rem;font-size:1rem}}
 @media (prefers-reduced-motion:no-preference){.sc-menu[open] .sc-sheet{animation:sc-sheet-in var(--m-slow) var(--e-out) both}@keyframes sc-sheet-in{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}}
 @media (max-width:520px){.sc-top{padding-inline:1rem;gap:.5rem}.sc-top .round{width:44px;height:44px}.sc-menu__btn{padding:0 .85rem 0 .7rem;gap:.35rem;min-height:44px}.sc-top .top__acts{gap:.4rem}.sc-top .brand{gap:.5rem}.sc-top .brand small{font-size:.8125rem}}
 @media (max-width:300px){.sc-top .top__acts>.round{display:none}.sc-top .brand small{display:none}}
 
 /* ---------- thumb bar: call, email, quote ---------- */
-.sc-bar{padding:.5rem;gap:.4rem}
+.sc-bar{gap:.4rem}
 .sc-bar .btn{flex:1 1 0;min-width:0;width:auto;padding:0 .5rem;gap:.4rem;white-space:nowrap}
 .sc-bar .btn--glass{width:auto;padding:0 .5rem}
 .sc-bar .btn--glass span{display:inline}
 .sc-bar .btn .icon{width:22px;height:22px}
 @media (max-width:520px){.sc-bar .btn--glass{width:auto;padding:0 .5rem}}
-@media (min-width:860px){.sc-bar{width:27rem}}
+@media (min-width:860px){.sc-bar{width:27rem;padding:.5rem}}
+/* from 1000 px the header itself carries Call, Email and Quote on every screen, so the bar stands down: one yellow action per screen */
+@media (min-width:1000px){.sc-bar{display:none}}
 @media (max-width:300px){.sc-bar{flex-wrap:wrap}.sc-bar .btn{flex:1 1 100%}}
 body:has(.sc-menu[open]) .sc-bar{visibility:hidden}
 
-/* ---------- footer ---------- */
+/* ---------- footer: under one screen on a phone ----------
+   Reach first (quote, call, email, hours), then three folded link groups. From 900 px the folds open into columns
+   (chrome.js) and the house line and wordmark return. */
+.sc-foot{padding:2.25rem 0 calc(6.5rem + env(safe-area-inset-bottom))}
 .sc-foot ul{list-style:none;margin:0;padding:0}
-.sc-foot__house{font:600 clamp(1.75rem,1.2rem + 2.6vw,3rem)/1.02 var(--f-head);letter-spacing:-.015em;color:var(--on-dark);max-width:20ch;margin:0 0 clamp(2rem,1.5rem + 2vw,3.5rem);text-wrap:balance}
-.sc-foot__cols{display:grid;gap:2rem 1.5rem;grid-template-columns:repeat(2,minmax(0,1fr))}
-.sc-foot__cols>*{min-width:0}
-.sc-foot__id{grid-column:1/-1;display:grid;gap:1rem;justify-items:start}
-.sc-foot__id p{margin:0}
-@media (min-width:900px){.sc-foot__cols{grid-template-columns:1.5fr 1fr 1fr 1fr}.sc-foot__id{grid-column:auto}}
-@media (max-width:300px){.sc-foot__cols{grid-template-columns:1fr}.sc-foot .rolllabel{grid-template-columns:1fr;transform:none}.sc-foot__contact a{align-items:flex-start}}
-.sc-foot a{overflow-wrap:anywhere;min-width:0}
-.sc-foot__contact a,.sc-foot__hours{display:flex;gap:.55rem;align-items:center;min-height:44px}
+.sc-foot__house{display:none;font:600 clamp(1.75rem,1.2rem + 2.6vw,3rem)/1.02 var(--f-head);letter-spacing:-.015em;color:var(--on-dark);max-width:20ch;margin:0;text-wrap:balance}
+.sc-foot__top{display:grid;gap:1.5rem}
+.sc-foot__reach{display:grid;gap:.5rem;justify-items:stretch}
+.sc-foot__reach .btn{justify-content:center;min-height:52px}
+.sc-foot__contact{display:grid;gap:0}
+.sc-foot__contact a,.sc-foot__hours{display:flex;gap:.6rem;align-items:center;min-height:44px}
+.sc-foot__contact a{font:600 1.1875rem/1.2 var(--f-head)}
+.sc-foot__hours{color:var(--on-dark-2)}
 .sc-foot__contact .icon,.sc-foot__hours .icon{width:22px;height:22px;color:var(--on-dark-brand);flex:none}
+.sc-foot__cols{display:grid;margin-top:1.25rem;border-top:1px solid rgba(236,230,218,.14)}
+.sc-foot__cols>*{min-width:0}
+.sc-fold{border-bottom:1px solid rgba(236,230,218,.14)}
+.sc-fold summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:52px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.sc-fold summary::-webkit-details-marker{display:none}
+.sc-fold summary::marker{content:""}
+.sc-fold__chev{width:10px;height:10px;margin-right:6px;border-right:1.5px solid var(--on-dark-brand);border-bottom:1.5px solid var(--on-dark-brand);transform:translateY(-3px) rotate(45deg);transition:transform var(--m-mod) var(--e-out)}
+.sc-fold[open] .sc-fold__chev{transform:translateY(2px) rotate(225deg)}
+.sc-foot h2{font:600 1.1875rem/1.2 var(--f-head);color:var(--on-dark);margin:0}
+.sc-fold nav ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1rem;padding:0 0 .75rem}
+.sc-foot a{overflow-wrap:anywhere;min-width:0}
 .sc-foot a[aria-current]{color:var(--on-dark-brand)}
-.sc-foot .foot__word{max-width:100%}
-.sc-foot h2{font:600 1.1875rem var(--f-head);color:var(--on-dark);margin:0 0 .4rem}
 .sc-foot nav a{min-width:44px}
+.sc-foot__base{margin-top:1.5rem}
+.sc-foot__base p{margin:0}
+.sc-foot .rolllabel{transform:none;border-radius:var(--r-ctl);box-shadow:none;font-size:1rem;padding:.7rem .95rem;gap:.05rem .9rem}
+.sc-foot .foot__word{display:none;max-width:100%}
+@media (min-width:560px){.sc-foot__reach{grid-template-columns:auto 1fr;align-items:start;gap:1rem 1.5rem}.sc-foot__reach .btn{padding-inline:1.5rem}}
+@media (min-width:900px){
+  .sc-foot{padding:clamp(3rem,2rem + 4vw,5rem) 0 0}
+  .sc-foot__top{grid-template-columns:1.2fr 1fr;align-items:end;gap:2rem 3rem;margin-bottom:2.5rem}
+  .sc-foot__house{display:block}
+  .sc-foot__reach{grid-template-columns:1fr;justify-items:start}
+  .sc-foot__cols{grid-template-columns:1fr 1.4fr 1fr;gap:1.5rem;border-top:1px solid rgba(236,230,218,.14);padding-top:1.5rem}
+  .sc-fold{border-bottom:0}
+  .sc-fold summary{min-height:44px;cursor:default;pointer-events:none;margin-bottom:.4rem}
+  .sc-fold__chev{display:none}
+  .sc-fold nav ul{grid-template-columns:1fr;padding:0}
+  .sc-fold:nth-child(2) nav ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.5rem}
+  .sc-foot .foot__word{display:block;font-size:clamp(5rem,1rem + 11vw,11rem);margin:3rem 0 -.12em;background:linear-gradient(180deg,rgba(96,184,120,.32),rgba(96,184,120,0) 88%);-webkit-background-clip:text;background-clip:text}
+}
+@media (max-width:300px){.sc-fold nav ul{grid-template-columns:1fr}.sc-foot .rolllabel{grid-template-columns:1fr}.sc-foot__contact a{align-items:flex-start}}
+
+/* ---------- reveals site-wide: content is visible by default ----------
+   Builders' pages hide blocks until they scroll in ([data-rise], .reveal). A fast scroll showed blank screens for
+   over half a second. Here a waiting block is fully visible and only sits 12 px low; it settles in 180 ms. */
+html.js.motion body [data-rise]:not(.is-in),html.motion body .reveal:not(.is-in),html.motion body .notes.reveal:not(.is-in) .note{opacity:1;transform:translateY(12px)}
+html.js.motion body [data-rise],html.motion body .reveal,html.motion body .notes .note{transition:transform 180ms var(--e-out),opacity 150ms linear}
+/* the closed sheet never takes part in layout, whatever a page's own CSS does to <details>; words wrap inside it */
+.sc-menu:not([open]) .sc-sheet{display:none}
+.sc-sheet{overflow-x:hidden}.sc-sheet a{white-space:normal}.sc-sheet a span{min-width:0}
