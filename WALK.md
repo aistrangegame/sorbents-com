@@ -88,3 +88,8 @@ Made in USA on every page, Home leads with it; Rag Rug says Made in Canada on it
 - Ashrey's part: create aistrangegame/sorbents-com (empty, private); connect it in Cloudflare Workers Builds with branch previews; set ACTION_CENTER_TOKEN, ROBIN_TOKEN, TURNSTILE_SECRET; add staging-sorbents-com.ashreys.workers.dev and sorbents.com to the ProSoft Turnstile widget.
 - Then mine: push, read the preview live, one live note and one live quote send, both proven and marked OLD; the checks run on the preview.
 - The repo's CLAUDE.md could not be written from this session (permission setting); its content is in README.md.
+- 15 Dec, later: domain ruled (AS Decision recCRoHAOKymtlXPQ): the site lives on superabsorbentmats.com; supabsorb.com points to it; Sorbents stays the house name; repo and Worker keep the name sorbents-com. Robin site row, quote form, Worker production hosts, notes prefix, README and the Action Center project renamed to match.
+- Repo pushed: aistrangegame/sorbents-com, main and staging. Staging live at staging-sorbents-com.ashreys.workers.dev: gate works live (wrong code 401, right code through), noindex and disallow robots confirmed.
+- Found live: the preview build has no secrets (production has them; the preview block reads its own). Ashrey to add the three secrets for previews and the staging host to Turnstile. Form errors now name info@supabsorb.com and one business day.
+- Harvest 14: app-emergence's day-0 kit should say "secrets on BOTH production and preview" when wrangler has a previews block; and a person must send the first live form test (Turnstile), so the kit asks for it by name.
+- Harvest 15: records said sorbents.com was held; it was not. A domain is verified at stage 1 (registrar lookup), not assumed.
