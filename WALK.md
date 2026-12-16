@@ -93,3 +93,7 @@ Made in USA on every page, Home leads with it; Rag Rug says Made in Canada on it
 - Found live: the preview build has no secrets (production has them; the preview block reads its own). Ashrey to add the three secrets for previews and the staging host to Turnstile. Form errors now name info@supabsorb.com and one business day.
 - Harvest 14: app-emergence's day-0 kit should say "secrets on BOTH production and preview" when wrangler has a previews block; and a person must send the first live form test (Turnstile), so the kit asks for it by name.
 - Harvest 15: records said sorbents.com was held; it was not. A domain is verified at stage 1 (registrar lookup), not assumed.
+- Stage 0 CLOSED 15 Dec: working site sorbents-com.ashreys.workers.dev (main only; Ashrey ruled out branch previews: they need their own secrets). Proven live: gate; one note (OLD); one quote from Ashrey's phone landed in Robin with every field, Turnstile verified, signal on the right project, team email ticked (submission and signal marked OLD). TURNSTILE_SECRET was missing at first; the form now reports Cloudflare's reason code. A stale Turnstile answer was the last failure (single-use, expires in minutes).
+- Harvest 16: day-0 kit, for a site whose real domain is not yet attached, the main Worker's own address IS staging; no branch previews. Owner-asked, owner-right.
+- Open: CLAUDE.md branch lines still describe the staging preview (auto mode blocked the edit; Ashrey to choose).
+- NEXT: the open walk (design-emergence shelves/open.md first), then the design pass to the stage 4 gate.
