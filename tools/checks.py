@@ -1,52 +1,119 @@
-"""Runs the checks the system book reports: budget lint, sideways overflow, axe (WCAG 2.1 A/AA),
-tap targets, and the drop's place. Needs a local server on :8788 and Chrome. Writes tools/checks.json.
-1 Dec 2026: it runs over every built page (Home, the system book, the 404 page, each page in tools/built.json, and
-the fixtures when FIXTURES=1). Overflow is measured at 320, 390, 768 and 1440; axe and tap targets at 390 and 1440;
-and each page is loaded once with scripts off at 390 ("nojs": sideways scroll, or a section with nothing to show).
-  python3 tools/checks.py [path to axe.min.js] [--only /address ...]"""
-import asyncio, json, subprocess, sys, os
-from playwright.async_api import async_playwright
-args = sys.argv[1:]
-only = args[args.index('--only') + 1:] if '--only' in args else None
-if '--only' in args: args = args[:args.index('--only')]
-AXE = args[0] if args else '/home/claude/s9/fontpkgs/node_modules/axe-core/axe.min.js'
-BASE = 'http://localhost:8788'
-TARGETS = """[...document.querySelectorAll('a,button,input,textarea,select,summary')].filter(e=>e.offsetParent&&!e.closest('[hidden]')&&!e.closest('p')&&!e.disabled).map(e=>{const r=e.getBoundingClientRect();return [e.textContent.trim().slice(0,30)||e.getAttribute('aria-label')||e.tagName,Math.round(r.width),Math.round(r.height)]}).filter(x=>(x[1]<44||x[2]<44)&&x[1]>0)"""
-NOJS = """[...document.querySelectorAll('main > section')].filter(s=>s.getBoundingClientRect().height<40||!s.innerText.trim()).map(s=>s.dataset.kind||s.className)"""
+"""sorbents-com page checks (app-emergence day-0 kit). Playwright, Python.
 
-def paths():
-    out = ['/', '/system/', '/404.html']
-    if os.path.exists('tools/built.json'):
-        out += [a + '/' for a in json.load(open('tools/built.json')) if os.environ.get('FIXTURES') == '1' or not a.startswith('/_fixtures')]
-    return [p for p in out if not only or p.rstrip('/') in [o.rstrip('/') for o in only] or p in only]
+  python3 tools/checks.py --axe /path/to/axe.min.js [--base URL] [--public public] [--out checks/checks.json]
+                          [--browsers chromium,webkit] [--only /address ...]
 
-async def main():
-    out = {'lint': subprocess.run([sys.executable, 'tools/lint.py'], capture_output=True, text=True).stdout.strip().splitlines()[-1]}
-    out['pages'] = paths()
-    async with async_playwright() as p:
-        b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
-        out['overflow'] = []; out['axe'] = []; out['targets'] = []; out['nojs'] = []
-        for path in out['pages']:
-            for w in (320, 390, 768, 1440):
-                pg = await b.new_page(viewport={'width': w, 'height': 900}); await pg.emulate_media(reduced_motion='reduce')
-                await pg.goto(BASE + path, wait_until='networkidle')
-                sw = await pg.evaluate('[document.documentElement.scrollWidth,document.documentElement.clientWidth]')
-                if sw[0] > sw[1]: out['overflow'].append(f'{path} {w}')
-                if w in (390, 1440):
-                    await pg.add_script_tag(path=AXE)
-                    r = await pg.evaluate("axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}).then(r=>r.violations.map(v=>v.id+' x'+v.nodes.length+' '+v.nodes.slice(0,2).map(n=>n.target.join(' ')).join(' | ')))")
-                    out['axe'] += [f'{path} {w}: {v}' for v in r]
-                    small = await pg.evaluate(TARGETS)
-                    out['targets'] += [f'{path} {w}: {s}' for s in small]
-                await pg.close()
-            cx = await b.new_context(java_script_enabled=False, viewport={'width': 390, 'height': 900})
-            pg = await cx.new_page(); await pg.goto(BASE + path, wait_until='networkidle')
-            sw = await pg.evaluate('[document.documentElement.scrollWidth,document.documentElement.clientWidth]')
-            if sw[0] > sw[1]: out['nojs'].append(f'{path}: sideways scroll with scripts off')
-            empty = await pg.evaluate(NOJS)
-            out['nojs'] += [f'{path}: nothing shows with scripts off in {k}' for k in empty]
-            await cx.close()
-        await b.close()
-    if not only: json.dump(out, open('tools/checks.json', 'w'), indent=1)
-    print(json.dumps(out, indent=1))
-asyncio.run(main())
+--base   URL of a running site. Omit it and the script serves --public (default public/) itself on a free
+         local port with a plain static server, so no gate, secret or staging code is ever needed.
+--axe    path to axe-core's axe.min.js (npm i axe-core; node_modules/axe-core/axe.min.js).
+Pages are discovered from public/: index.html and public/proofs/**/index.html (address = folder path + '/').
+Exit code 1 if any check fails.
+
+Per page, per browser, per colour scheme (light, dark via prefers-color-scheme emulation):
+  status    the page answers 200
+  overflow  no sideways scroll at 320 px and at 195 px (200% zoom of 390)
+  floors    text size >= 12 px (visible text), tap targets >= 44 px (a radio/checkbox is measured by its label) (fail) with WCAG 2.5.8 24 px as the hard minimum
+            (reported separately as targets24), contrast 4.5:1 (axe color-contrast)
+  axe       zero violations, rules wcag2a/2aa/21a/21aa/22aa + best-practice
+  forms     where a page has a form: it renders, every field has an accessible label (submit is never pressed)
+Contrast, axe, floors run at 390 px wide; overflow at 320 and 195.
+"""
+import argparse, functools, http.server, json, os, socketserver, sys, threading, time
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+ap = argparse.ArgumentParser()
+ap.add_argument('--base'); ap.add_argument('--axe', required=True)
+ap.add_argument('--public', default='public'); ap.add_argument('--out', default='checks/checks.json')
+ap.add_argument('--browsers', default='chromium,webkit'); ap.add_argument('--only', nargs='*')
+a = ap.parse_args()
+
+pub = Path(a.public).resolve()
+def discover():
+    out = ['/'] if (pub / 'index.html').exists() else []
+    out += ['/' + str(p.parent.relative_to(pub)) + '/' for p in sorted(pub.glob('proofs/**/index.html'))]
+    return [p for p in out if not a.only or p.rstrip('/') in [o.rstrip('/') for o in a.only]]
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *x): pass
+server = None
+base = a.base
+if not base:
+    server = socketserver.ThreadingTCPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(pub)))
+    server.daemon_threads = True
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    base = f'http://127.0.0.1:{server.server_address[1]}'
+base = base.rstrip('/')
+
+TEXT_MIN, TAP_MIN, TAP_WCAG = 12, 44, 24
+SMALL_TEXT = """(min)=>{const out=[];const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+while(n=w.nextNode()){const t=n.textContent.trim();if(!t)continue;const e=n.parentElement;if(!e||['SCRIPT','STYLE','NOSCRIPT'].includes(e.tagName))continue;
+const cs=getComputedStyle(e);if(cs.display==='none'||cs.visibility==='hidden'||!e.getClientRects().length)continue;
+const fs=parseFloat(cs.fontSize);if(fs<min)out.push(fs+'px '+t.slice(0,30)+' <'+e.tagName.toLowerCase()+(e.className&&typeof e.className==='string'?'.'+e.className.split(' ')[0]:'')+'>')}
+return out.slice(0,15)}"""
+TARGETS = """()=>[...document.querySelectorAll('a[href],button,input:not([type=hidden]),textarea,select,summary,[role=button],[tabindex="0"]')].filter(e=>{
+ if(e.disabled||e.closest('[hidden]')||!e.getClientRects().length)return false;const cs=getComputedStyle(e);if(cs.visibility==='hidden')return false;
+ if(e.tagName==='A'&&cs.display==='inline'&&e.closest('p,li,dd,blockquote,figcaption'))return false; return true}).map(e=>{const lb=(e.type==='radio'||e.type==='checkbox')&&e.labels&&e.labels[0];const r=(lb||e).getBoundingClientRect();
+ return [(e.textContent.trim()||e.getAttribute('aria-label')||e.id||e.tagName).slice(0,30),Math.round(r.width),Math.round(r.height)]}).filter(x=>x[1]>0&&(x[1]<44||x[2]<44))"""
+FORMS = """()=>[...document.querySelectorAll('form')].map(f=>({id:f.id||f.className||'form',
+ fields:[...f.querySelectorAll('input:not([type=hidden]):not([type=submit]):not([type=button]),textarea,select')].map(e=>{
+  let name=(e.getAttribute('aria-label')||'').trim();
+  if(!name&&e.getAttribute('aria-labelledby'))name=e.getAttribute('aria-labelledby').split(' ').map(i=>(document.getElementById(i)||{}).textContent||'').join(' ').trim();
+  if(!name&&e.labels&&e.labels.length)name=[...e.labels].map(l=>l.textContent).join(' ').trim();
+  return {field:e.name||e.id||e.tagName,labelled:!!name,visible:e.getClientRects().length>0}}),
+ submit:!!f.querySelector('button[type=submit],button:not([type]),input[type=submit]')}))"""
+AXE_RUN = "axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice']}}).then(r=>r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length,targets:v.nodes.slice(0,3).map(n=>n.target.join(' ')),help:v.help})))"
+
+axe_src = Path(a.axe).read_text()
+pages = discover()
+res = {'base': base, 'pages': pages, 'ran': time.strftime('%Y-%m-%d %H:%M:%SZ', time.gmtime()),
+       'tag_set': 'wcag2a,wcag2aa,wcag21a,wcag21aa,wcag22aa,best-practice',
+       'floors': {'text_px': TEXT_MIN, 'tap_px': TAP_MIN, 'tap_wcag_px': TAP_WCAG, 'contrast': 4.5}, 'results': []}
+def add(browser, page, scheme, check, ok, detail=None):
+    res['results'].append({'browser': browser, 'page': page, 'scheme': scheme, 'check': check, 'pass': ok, 'detail': detail or []})
+
+with sync_playwright() as p:
+    for bn in a.browsers.split(','):
+        try: br = getattr(p, bn).launch()
+        except Exception as e:
+            res.setdefault('skipped_browsers', {})[bn] = str(e).splitlines()[0]; continue
+        for scheme in ('light', 'dark'):
+            for path in pages:
+                url = base + path
+                for w in (320, 195):
+                    ctx = br.new_context(viewport={'width': w, 'height': 800}, color_scheme=scheme, reduced_motion='reduce')
+                    pg = ctx.new_page(); r = pg.goto(url, wait_until='networkidle')
+                    if w == 320: add(bn, path, scheme, 'status', r.status == 200, [f'HTTP {r.status}'])
+                    sw = pg.evaluate('[document.documentElement.scrollWidth,document.documentElement.clientWidth]')
+                    add(bn, path, scheme, f'overflow{w}', sw[0] <= sw[1], [f'scrollWidth {sw[0]} > clientWidth {sw[1]}'] if sw[0] > sw[1] else [])
+                    ctx.close()
+                ctx = br.new_context(viewport={'width': 390, 'height': 800}, color_scheme=scheme, reduced_motion='reduce')
+                pg = ctx.new_page(); pg.goto(url, wait_until='networkidle')
+                small = pg.evaluate(SMALL_TEXT, TEXT_MIN)
+                add(bn, path, scheme, 'text_size', not small, small)
+                t = pg.evaluate(TARGETS)
+                add(bn, path, scheme, 'targets44', not t, [f'{x[0]} {x[1]}x{x[2]}' for x in t[:15]])
+                t24 = [x for x in t if x[1] < TAP_WCAG or x[2] < TAP_WCAG]
+                add(bn, path, scheme, 'targets24', not t24, [f'{x[0]} {x[1]}x{x[2]}' for x in t24[:15]])
+                pg.evaluate(axe_src)
+                v = pg.evaluate(AXE_RUN)
+                add(bn, path, scheme, 'axe', not v, [f"{x['id']} ({x['impact']}) x{x['nodes']}: {x['help']} | {' ; '.join(x['targets'])}" for x in v])
+                cr = [x for x in v if x['id'] == 'color-contrast']
+                add(bn, path, scheme, 'contrast', not cr, [f"x{x['nodes']}: {' ; '.join(x['targets'])}" for x in cr])
+                forms = pg.evaluate(FORMS)
+                if forms:
+                    bad = [f"{f['id']}: {fl['field']} " + ('unlabelled' if not fl['labelled'] else 'not rendered') for f in forms for fl in f['fields'] if not fl['labelled'] or not fl['visible']]
+                    bad += [f"{f['id']}: no submit button" for f in forms if not f['submit']]
+                    bad += [f"{f['id']}: no fields" for f in forms if not f['fields']]
+                    add(bn, path, scheme, 'form', not bad, bad or [f"{len(f['fields'])} fields labelled" for f in forms])
+                ctx.close()
+        br.close()
+if server: server.shutdown()
+Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+Path(a.out).write_text(json.dumps(res, indent=1))
+from collections import defaultdict
+tot = defaultdict(lambda: [0, 0])
+for r in res['results']: tot[r['page']][0 if r['pass'] else 1] += 1
+for pg_, (ok, bad) in tot.items(): print(f'{pg_}: {ok} pass, {bad} fail')
+if 'skipped_browsers' in res: print('skipped:', res['skipped_browsers'])
+sys.exit(1 if any(not r['pass'] for r in res['results']) else 0)

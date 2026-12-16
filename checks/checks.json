@@ -1,0 +1,1918 @@
+{
+ "base": "http://127.0.0.1:51137",
+ "pages": [
+  "/",
+  "/proofs/draw-on/",
+  "/proofs/field/",
+  "/proofs/",
+  "/proofs/inked/",
+  "/proofs/take-in/",
+  "/proofs/type-router/"
+ ],
+ "ran": "2026-12-16 03:24:31Z",
+ "tag_set": "wcag2a,wcag2aa,wcag21a,wcag21aa,wcag22aa,best-practice",
+ "floors": {
+  "text_px": 12,
+  "tap_px": 44,
+  "tap_wcag_px": 24,
+  "contrast": 4.5
+ },
+ "results": [
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": false,
+   "detail": [
+    "web 30x50"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "light",
+   "check": "form",
+   "pass": true,
+   "detail": [
+    "10 fields labelled"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": false,
+   "detail": [
+    "web 30x50"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/",
+   "scheme": "dark",
+   "check": "form",
+   "pass": true,
+   "detail": [
+    "10 fields labelled"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "chromium",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": false,
+   "detail": [
+    "web 30x50"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "light",
+   "check": "form",
+   "pass": true,
+   "detail": [
+    "10 fields labelled"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "light",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": false,
+   "detail": [
+    "web 30x50"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/",
+   "scheme": "dark",
+   "check": "form",
+   "pass": true,
+   "detail": [
+    "10 fields labelled"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/draw-on/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/field/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/inked/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/take-in/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "status",
+   "pass": true,
+   "detail": [
+    "HTTP 200"
+   ]
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "overflow320",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "overflow195",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "text_size",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "targets44",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "targets24",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "axe",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "browser": "webkit",
+   "page": "/proofs/type-router/",
+   "scheme": "dark",
+   "check": "contrast",
+   "pass": true,
+   "detail": []
+  }
+ ]
+}
