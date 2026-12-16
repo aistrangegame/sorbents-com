@@ -1,0 +1,847 @@
+[
+ {
+  "id": "rec08yCPzZSpyx8Yd",
+  "fields": {
+   "Notes": "Written 16 Dec 2026 from the second read in open-walk/copy/products.md section 7",
+   "Verdict": "Holds",
+   "Products": [
+    "recoOv1UC8HZXs9Iy"
+   ],
+   "Source": "Rag Rug catalog sheet (Drive 1mEKw-m9eVUpCpvdFdzFWBF-6md595LDd, Apr 2026) + Specs for RAG RUG, Style AK-1690 (Drive 1hih8vEdK4gdpMA25aFzDv-5blbJtz-6L)",
+   "Claim": "Rag Rug: holds up to 55 gal of oil, water and solvent-based liquids per 36 in × 150 ft roll."
+  }
+ },
+ {
+  "id": "rec0Vd1agwdZhzhCr",
+  "fields": {
+   "Notes": "Second read 2: catalog (1mssdq...) and LITE spec AK-3454 (1yzJ6v...): 15x18 in, 100 a box, light duty, routine maintenance, small leaks. Holds. The held 11 gal is confirmed by AK-3454 (up to 11 gal per box, 14.46 oz per pad); 'Mediumweight' on the catalog line is a typo, so 11 gal per box of 100 can be added.",
+   "Verdict": "Holds",
+   "Products": [
+    "rech9CgNLP42hoOQS"
+   ],
+   "Source": "Drive: Lite Weight Universal Meltblown Pads Catalog Sheet.docx (1mssdqAjveLMwg6H5rIZ6zb_wPSNN5Fd_). 11 gal per box held: the sheet labels it Mediumweight.",
+   "Pages": [
+    "Products Hub",
+    "Plants, shops and warehouses"
+   ],
+   "Claim": "Lite weight universal pads (W-618): 15 x 18 in, 100 a box, for small leaks and routine maintenance."
+  }
+ },
+ {
+  "id": "rec0tLBkGrJGK4dsl",
+  "fields": {
+   "Notes": "Scope widened 15 Dec from 'all six mats': every current catalog sheet says 'does not contain heavy metals' (drive-read-A).",
+   "Verdict": "Holds",
+   "Products": [
+    "recoOv1UC8HZXs9Iy",
+    "recAymExHeVvF2nbh",
+    "recSrauz5cIj5WhEu",
+    "recHBMxoHxfsaPEbG",
+    "recIejFJkP19HzhNs",
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Source": "Truth table Compliance Matrix: No Heavy Metals on all six.",
+   "Pages": [
+    "Home",
+    "Products Hub"
+   ],
+   "Claim": "No heavy metals: stated on every mat and pad spec sheet we publish."
+  }
+ },
+ {
+  "id": "rec28orrxoglCeEmK",
+  "fields": {
+   "Notes": "Added 16 Dec 2026 when a hold on this claim was reversed: it had been held for want of a Facts row, but the maker's own words are a record. The buyer's worry it answers: \"they all leave sticky residue on the floor\" (same thread). Say 'in our in-house testing', never as a lab result.",
+   "Verdict": "Holds",
+   "Products": [
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Source": "Sid's own words to a hospital-matting distributor, Feb 2024: \"We have done the in-house testing and it does not leave any residue.\" (info@supabsorb.com, thread 187fb021b38d4408). The maker's words, attributed as in-house testing (content-emergence: a claim backed by the makers' own words is kept, attributed as theirs).",
+   "Claim": "StickyBack surgical mat (W-401): in our in-house testing it does not leave any residue on the floor."
+  }
+ },
+ {
+  "id": "rec3BvuOXAatAIaxF",
+  "fields": {
+   "Notes": "Second read 15 Dec: AS Decision rec2l3aUD0LMoy4L7 (Rag Rug listing says Made in Canada) and STD-09 (felt produced in Quebec; provenance stated at product level). Truth table's W-278 'USA' row is superseded (supabsorb-tech skill). Keep no Made in USA or Berry chip beside the Rag Rug anywhere (STD-09: Berry extends to neither Canadian product).",
+   "Verdict": "Holds",
+   "Products": [
+    "recoOv1UC8HZXs9Iy"
+   ],
+   "Source": "STD-09 Canadian exception; AS Decision rec2l3aUD0LMoy4L7; truth table W-278 (felt produced in Quebec).",
+   "Pages": [
+    "Products Hub"
+   ],
+   "Claim": "Rag Rug: Made in Canada (on its own card, spec sheet and Wazoodle listing only)."
+  }
+ },
+ {
+  "id": "rec3Hwsx6vdIWnQED",
+  "fields": {
+   "Notes": "Second read 15 Dec: AS Decision recOhYN2MiJvJfJec (Sid named as the one who answers, team as support; does not mean Sid alone). Mail confirms: DJ Direct thread 1a1f5fc776ac39dd signed by Sid, Saltex thread 1a015d80a5811643 answered by Naiha.",
+   "Verdict": "Holds",
+   "Source": "AS Decision recOhYN2MiJvJfJec; mail shows Sid, Julie, Vivek and Naiha answering.",
+   "Pages": [
+    "Request a quote"
+   ],
+   "Claim": "Sid answers, with the team behind him."
+  }
+ },
+ {
+  "id": "rec7A4IpO1brzpDzi",
+  "fields": {
+   "Notes": "Written 16 Dec 2026 from the second read in open-walk/copy/oil-and-gas.md section 7",
+   "Verdict": "Holds",
+   "Products": [
+    "recFyToGpPI329qIN"
+   ],
+   "Source": "AK-3351 spec sheet (Drive 1MDnnReBF98TB3lL3JylNG9quBeCeiB6H) and AK-3352 spec sheet (Drive 14WSWf32_8_bRQ3RpHpAqr9MhY2OUEq2u)",
+   "Claim": "Oil-only pads, 15 × 19 in: heavyweight 33.40 gal and midweight 26.7 gal per box of 100."
+  }
+ },
+ {
+  "id": "rec8GfwetPQRxHqln",
+  "fields": {
+   "Notes": "Named the six products 15 Dec, since the site now carries 15 and 'all six of our mats' would read as all. No Drive file mentions PFAS; the record is STD-03 and the warehouse analysis, as the first read found.",
+   "Verdict": "Holds",
+   "Products": [
+    "recoOv1UC8HZXs9Iy",
+    "recAymExHeVvF2nbh",
+    "recSrauz5cIj5WhEu",
+    "recHBMxoHxfsaPEbG",
+    "recIejFJkP19HzhNs",
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Source": "STD-03 (recHGmxlbr1uJMPbP); Owl Storyline rec8XsKS8KyDG9YDn quotes a live listing line: 100% free of PFOS, PFOA, lead, dioxins, heavy metals and BPA. Which products it covers needs the reader's verdict.",
+   "Pages": [
+    "Home",
+    "Distributors"
+   ],
+   "Claim": "Forever-Chemicals-Free: our Rag Rug, BSM, outdoor mat, universal pads, StickyBack anti-slip and surgical mats contain no PFAS, PFOA, BPA, phthalates, lead, formaldehyde or heavy metals."
+  }
+ },
+ {
+  "id": "recAn1rxy8DY8Ik7d",
+  "fields": {
+   "Notes": "Second read 15 Dec: the line comes from recYlyQyO03wJpKmt (now Superseded, but recHqPMnSeZbMHssy names only its no-retail-pack line as replaced) and from map.md Private label; it sits inside STD-27 (names only as the record has them, intermediary buyers never as endorsers) and AS Decision reccJ5scSe43Hwzb5 (private-label buyers include competitors who are also customers). Fix the Source field to cite map.md and recYlyQyO03wJpKmt, since recHqPMnSeZbMHssy does not carry this line itself.",
+   "Verdict": "Holds",
+   "Source": "STD-27 (recjvstRZwrCpSbkq); map.md site-wide rule (customers named only with their yes).",
+   "Pages": [
+    "Private label"
+   ],
+   "Claim": "We don't name who we make for without their yes."
+  }
+ },
+ {
+  "id": "recBFEwe2aWlaMF88",
+  "fields": {
+   "Notes": "15 Dec, Drive read: no biodegradability record; the Rag Rug SDS says landfill or incinerate. Gap confirmed; claim stays out.",
+   "Verdict": "Gap: not backed",
+   "Products": [
+    "recoOv1UC8HZXs9Iy"
+   ],
+   "Source": "Said in a buyer reply, info@supabsorb.com thread 19e22537ca4eff8b (13 May 2026). Not in the truth table (W-278: 90% recycled; PP, polyester, acrylic, cellulose).",
+   "Claim": "The Rag Rug is biodegradable."
+  }
+ },
+ {
+  "id": "recBlH6RFFPGxKENA",
+  "fields": {
+   "Notes": "Second read 15 Dec: orders.csv shows track-mat roll orders from two short-line railroads (ST1013, ST1117) and a rail contractor (ST1005, ST1007, 55 rolls of 58 in x 80 ft). No railroad named on the page without a yes.",
+   "Verdict": "Holds",
+   "Source": "Store order export: short-line railroad orders for track mats. No railroad named without a yes.",
+   "Pages": [
+    "Railroad"
+   ],
+   "Claim": "Short-line railroads already buy our track mats by the roll."
+  }
+ },
+ {
+  "id": "recDC8CEP5UA4pdkm",
+  "fields": {
+   "Notes": "Second read 2: the W-428 catalog sheet (1WqXOE...) copies BSM, and its 36 in x 50/100 ft sizes are part of that copy. Drive's own Universal Absorbent Barrier Mats doc, AK-3328 (10XP8U0ozTeatt9I0keQ5qxcFSfbyLZWD, Feb 2025), the hanger's name, gives a different mat: green, fine-fibre PP, 30 in x 50 ft, up to 105 L a roll, light foot traffic, healthcare/scrub sinks/labs. Sizes are a sibling leak until Sid confirms which sheet is W-428. Reword: \"Universal barrier mat (W-428): soaks up oil and water-based fluids at the same time, on an impermeable non-skid backing.\"",
+   "Verdict": "Holds",
+   "Products": [
+    "recJtY9cgOV7fWMYi"
+   ],
+   "Source": "Drive: Universal Absorbent Leakproof Barrier Mats Catalog Sheet.docx (1WqXOEpZVkRiafAPMeL3UwUPVp6jVXjPF). Numbers held: identical to BSM.",
+   "Pages": [
+    "Products Hub",
+    "Plants, shops and warehouses"
+   ],
+   "Claim": "Universal barrier mat (W-428): soaks up oil and water-based fluids at the same time, on an impermeable non-skid backing."
+  }
+ },
+ {
+  "id": "recDPgHJQIyAb580H",
+  "fields": {
+   "Notes": "Second read 15 Dec: every figure matches truth table W-278 (oil 37.1, water 34.4 gL/gS; 90% recycled; spun-bond PP lint-free top; durability 'Moderate (<15 lbs). Compression-growth under load, densifies rather than tears'). The food-beverage deep dive adds that the lint-free top matters where fibre shedding is a foreign-material risk; that use is open to the page.\nReworded 15 Dec (Claude, from drive-read-B.md): the oil 37.1 and water 34.4 gL/gS factors removed from the claim. Their only source is a 2016 internal sheet (Specs for RAG RUG.docx 1hih8vEdK4gdpMA25aFzDv-5blbJtz-6L) with no lab or method named, and they do not agree with the same sheet's 55 gal per 36 in x 150 ft roll weighing 44 lb (about 9 g/g). Back on the page only with a test report; asked of Sid. The shortened claim goes back through a second read.",
+   "Verdict": "Holds",
+   "Products": [
+    "recoOv1UC8HZXs9Iy"
+   ],
+   "Source": "Truth table W-278.",
+   "Pages": [
+    "Products Hub",
+    "Mining",
+    "Plants, shops and warehouses",
+    "Automotive and fleet"
+   ],
+   "Claim": "Rag Rug: 90% recycled; lint-free top; densifies under load rather than tearing (rated moderate durability)."
+  }
+ },
+ {
+  "id": "recE4nlKTIG7n0qE1",
+  "fields": {
+   "Notes": "Second read 15 Dec: AS Decisions rec0dhSa8tzXiAHbx and recwL3L07fg1NhUYM. True only once the launch blocker in map.md clears (SupAbsorb mats and samples live on wazoodle.com); check every buy link before go-live.",
+   "Verdict": "Holds",
+   "Source": "AS Decisions rec0dhSa8tzXiAHbx, recwL3L07fg1NhUYM. True only once the launch blocker is cleared (mats live on Wazoodle).",
+   "Pages": [
+    "Site-wide",
+    "Products Hub",
+    "Request a quote"
+   ],
+   "Claim": "Single rolls and samples are bought on wazoodle.com."
+  }
+ },
+ {
+  "id": "recEbwWhChBZemX9E",
+  "fields": {
+   "Notes": "Second read 15 Dec: every item matches truth table W-401 (95 L/roll, 3 L per 31x40 in pad, perforations, flame resistant: melts and self-extinguishes, 51%+ recycled, Berry, the five applications and five floor types). Sibling check: no W-280 trait leaked in (no NFSI, ADA, forklift, Cal 117/FMVSS/Prop 65). Disposal and incineration lines stay out until Sid.",
+   "Verdict": "Holds",
+   "Products": [
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Source": "Truth table W-401 (Target Applications row names veterinary clinics).",
+   "Pages": [
+    "Products Hub",
+    "Healthcare and veterinary"
+   ],
+   "Claim": "StickyBack surgical mat (W-401): up to 95 L a roll; 3 L per 31 x 40 in pad; perforated; flame resistant (melts and self-extinguishes); 51% or more recycled; Berry; for operating rooms, surgical centers, veterinary clinics, scrub sinks and laboratories; on concrete, vinyl, linoleum, tile and laminate."
+  }
+ },
+ {
+  "id": "recFEGeHLWSHpWGap",
+  "fields": {
+   "Notes": "Second read 2 (16 Dec): checked against Current Specs for BSM 100 (12WWOJ..., 25 gal per 36x100 bale/roll, 8 gL/gS on ASTM F726 protocol) and BSM Catalog Sheet (1jbv2D..., 55% recycled, 3-mil impermeable non-skid backing, foot/forklift/vehicle traffic, wring out for fuels blending or incinerate). All BSM's own; no W-428 leak. Holds.",
+   "Verdict": "Holds",
+   "Products": [
+    "recAymExHeVvF2nbh"
+   ],
+   "Source": "Drive: Current Specs for BSM 100.docx (12WWOJCtNFChcnhXp0P7xUXtb2lHuo3qJ); BSM Catalog Sheet.docx (1jbv2DHlduqJlieifh7Gwn6iWK2sWXtaa, Apr 2026); truth table W-282. Roll size closed from Drive 15 Dec.",
+   "Pages": [
+    "Products Hub",
+    "Oil and gas",
+    "Automotive and fleet",
+    "Construction"
+   ],
+   "Claim": "BSM: 25 gal per 36 in x 100 ft roll; absorbency factor 8.0 (ASTM F726 protocol); 55% recycled; 3-mil impermeable non-skid barrier backing; for heavy foot, forklift and vehicle traffic; wring out for fuel blending or incinerate."
+  }
+ },
+ {
+  "id": "recFso5CfxkgqOvNz",
+  "fields": {
+   "Verdict": "Holds",
+   "Source": "Sid, thread 1a0ba6a70ac904ad (\"you can use a lower cost product\"). Carries the recognition: the maker matches the spill to the mat.",
+   "Pages": [
+    "Request a quote",
+    "Products Hub"
+   ],
+   "Claim": "We'll tell you when a lower-cost mat will do the job."
+  }
+ },
+ {
+  "id": "recGdGyUEAKNPgGSG",
+  "fields": {
+   "Notes": "Second read 2: 'thinnest commercial floor mat we know of' cut: the sheet's own caliper (>100 mils) equals BSM and W-428, so our numbers do not back it; 'low-profile' is backed (Installation & Maintenance 1kTftt...). 'Forklift-rated' implies a rating; sheet says takes forklift traffic. 'Without damaging the floor' goes past the sheet's 'comes off easily and cleanly'. Gallons resolved from Drive: current AK-2002 spec (1hUSA2..., Feb 2026) and catalog both give 12 gal per 36x100 roll (AK-2053: 6 per 36x50), superseding the truth table's 21. Reword: \"StickyBack anti-slip mat (W-280): 80% recycled; takes foot and forklift traffic; ADA-compliant for wheelchairs and walkers; low-profile, so it can stay down through daily cleaning; semi-permanent, repositionable adhesive that comes off easily and cleanly; up to 12 gal per 36 in x 100 ft roll.\"",
+   "Verdict": "Holds",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Source": "Drive: Specs of Grip Sorb-AK-2002.docx (1hUSA26f-RVfuowGaolS6s4CWqaWvmG72, current spec: 12 gal, replaces truth table's 21); Sticky Back Catalog Sheet.docx (1p7RmDfPk0RyPt-qqr8YLpqqt5Iqnd1TS); Installation & Maintenance of StickyBack Mat.docx (1kTfttcO5wOVRxxytYqAhbXoJ8XrqYU8l, 16 weeks).",
+   "Pages": [
+    "Products Hub",
+    "Plants, shops and warehouses",
+    "Railroad",
+    "Automotive and fleet"
+   ],
+   "Claim": "StickyBack anti-slip mat (W-280): 80% recycled; takes foot and forklift traffic; ADA-compliant for wheelchairs and walkers; low-profile, so it can stay down through daily cleaning; semi-permanent, repositionable adhesive that comes off easily and cleanly; up to 12 gal per 36 in x 100 ft roll; designed to last up to 16 weeks."
+  }
+ },
+ {
+  "id": "recHGKUgOgaoWxwnJ",
+  "fields": {
+   "Notes": "Second read 2: layers, 39 gal per 58x80 (TM Specs AK-1728), factor 9, widths 19/29/58 x 80 and rail placement all hold (catalog 1cjeU8...). Bare 'Berry, Cal Tech 117, FMVSS 302, Prop 65' drops the sheet's 'meets the requirements of' (a bare 'Prop 65' reads as a warning). Reword: \"Outdoor and track mat (W-281): three layers, a UV-resistant needle-punched top, a meltblown centre that holds oil while rainwater evaporates, and an impermeable bottom; 39 gal per 58 in x 80 ft roll, factor 9; rolls 19, 29 and 58 in x 80 ft (58 in between the rails, 19 in outside them); Berry compliant; meets the requirements of California TB 117, FMVSS 302 and Prop 65.\"",
+   "Verdict": "Holds",
+   "Products": [
+    "recSrauz5cIj5WhEu"
+   ],
+   "Source": "Drive: TM Specs.docx (1t6MohTtB1Dt3s5Q1xyY2U6u_EEwq-HrB); Ultra Heavy Duty Oil Absorbent Mats Catalog Sheet.docx (1cjeU8k-20q8moT5mqybNAn62Dkj2-67I, Jun 2026, newest). Widths ruled from the newest sheet over the truth table's 5 in.",
+   "Pages": [
+    "Products Hub",
+    "Oil and gas",
+    "Mining",
+    "Railroad",
+    "Construction"
+   ],
+   "Claim": "Outdoor and track mat (W-281): three layers, a UV-resistant needle-punched top, a meltblown centre that holds oil while rainwater evaporates, and an impermeable bottom; 39 gal per 58 in x 80 ft roll, 20 gal per 29 in x 80 ft roll, 26 gal per bag of two 19 in x 80 ft rolls; factor 9; 58 in between the rails, 19 in outside them; Berry compliant; meets the requirements of California TB 117, FMVSS 302 and Prop 65."
+  }
+ },
+ {
+  "id": "recHZeJQctcQ7hCFq",
+  "fields": {
+   "Notes": "Second read 15 Dec: Ashrey's ruling AS Decision recHqPMnSeZbMHssy (Active; supersedes the no-retail-pack line) plus DJ Direct thread 1a1f5fc776ac39dd, where Sid said yes to a private-label residential garage mat on W-282 in finished 17 ft and 20 ft x 7 ft 4 in sizes, quoted for finished units 'including individual packaging', made 'in continuous piece and not joing small pieces', and sent a free sample. Cut to size: thread 1a0ba6a70ac904ad. No minimum or lead time stated. Sid reviews the wording at the people walk (per the ruling).",
+   "Verdict": "Holds",
+   "Source": "AS Decision recHqPMnSeZbMHssy (Ashrey 15 Dec); thread 1a1f5fc776ac39dd (garage mat). Sid reviews at the people walk.",
+   "Pages": [
+    "Private label",
+    "Automotive and fleet"
+   ],
+   "Claim": "Private label: our mats under your name by the roll, cut to size, or as finished made-to-size mats with retail packing."
+  }
+ },
+ {
+  "id": "recHalAMtrv8Az5E1",
+  "fields": {
+   "Notes": "Second read 15 Dec: AS Decision reccJ5scSe43Hwzb5 (buyer names the part number, the page never does). Thread 19ac4000fdbd551b: Sid matched a buyer's named part to StickyBack and sent the specs, NFSI certificate and installation guide; Kelly Industrial (1a26185a2dafe553) asked for cross-references. No competitor name on the page.",
+   "Verdict": "Holds",
+   "Source": "AS Decision reccJ5scSe43Hwzb5; threads 1a26185a2dafe553, 19ac4000fdbd551b (Sid matched an equivalent).",
+   "Pages": [
+    "Request a quote",
+    "Distributors"
+   ],
+   "Claim": "Send the part number or product you use now and we match it."
+  }
+ },
+ {
+  "id": "recHkhzCKdnx5faum",
+  "fields": {
+   "Notes": "Second read 2: catalog (1EHUfv...) and Non-Skid Leakproof Surgical Mats.docx (1biC7p...): 31 in x 100 ft roll, up to 95 L per roll, up to 3 L per 31x40 pad, non-skid no-adhesive backing, leakproof, flame resistant (melts, self-extinguishes), perforated every 20 and 15 in. 'The same mat as our StickyBack surgical mat' is an identity claim no sheet states (backings differ); 95 L lacked roll size; 3 L lacked 'up to'. Reword: \"Non-skid surgical mat (W-649): a 31 in leakproof, waterproof mat held in place by a non-skid backing, no adhesive; up to 95 L per 31 in x 100 ft roll and up to 3 L per 31 x 40 in pad; perforated every 20 and 15 in; flame resistant (melts and self-extinguishes).\"",
+   "Verdict": "Holds",
+   "Products": [
+    "rec9oF9kbpZuCnJ6S"
+   ],
+   "Source": "Drive: Non-Skid Leakproof Surgical Mats Catalog Sheet.docx (1EHUfvT3qPhlU4jvPCWxoYABVZB-mSoMH); Non-Skid Leakproof Surgical Mats.docx (1biC7p-orCB-_9W1zzxz3wXh0VIyGyrZE).",
+   "Pages": [
+    "Products Hub",
+    "Healthcare and veterinary"
+   ],
+   "Claim": "Non-skid surgical mat (W-649): a 31 in leakproof, waterproof mat held in place by a non-skid backing, no adhesive; up to 95 L per 31 in x 100 ft roll and up to 3 L per 31 x 40 in pad; perforated every 20 and 15 in; flame resistant (melts and self-extinguishes)."
+  }
+ },
+ {
+  "id": "recHviWSEdUFY3I22",
+  "fields": {
+   "Notes": "Second read 15 Dec. Use on food-plant floors is backed (Owl SOR-008; skill ranks Food and Beverage among Sid's revenue industries; food-beverage deep dive places StickyBack at walkways and handwash stations, universal pads under equipment drips, the lint-free Rag Rug top where fibre shedding is a foreign-material risk). Nothing rules it out: STD-07 covers FoodSAFE fabrics only. But 'suited to' must not read as food-contact or food-grade. Reworded claim: \"On food-plant floors: StickyBack at walkways and handwash stations, universal pads under equipment drips, and the Rag Rug's lint-free top where loose fibre is a concern. For floors, not food contact.\" Never say food-grade, FDA or USDA approved.",
+   "Verdict": "Holds",
+   "Source": "Owl SOR-008 note (\"also covers food-plant floors\"); supabsorb-tech skill lists Food and Beverage among Sid's revenue industries. No food-contact certification on record: the reader decides how far this may be said.",
+   "Pages": [
+    "Plants, shops and warehouses"
+   ],
+   "Claim": "On food-plant floors: StickyBack at walkways and handwash stations, universal pads under equipment drips, and the Rag Rug's lint-free top where loose fibre is a concern. For floors, not food contact."
+  }
+ },
+ {
+  "id": "recJW0oK53nWAURgD",
+  "fields": {
+   "Notes": "Ruled 15 Dec by Ashrey: sorbents.com says \"Made in USA\", led on the Home page. All products are Made in USA except the Rag Rug, whose listing says \"Made in Canada\". No Pennsylvania, Bensalem or ship-from line in claims; the address only in contact and footer. STD-09 governs the fabric line and is not changed.\n\nSecond read 15 Dec: verdict changed from Holds to Conflicts with canon. The ruling holds, but this claim (the live store's \"Made in North America\" and \"orders ship from Canada or the USA\") is the wording the ruling replaces: AS Decision rec2l3aUD0LMoy4L7 (Made in USA; no ship-from line) and STD-09 (Made in USA absolute at brand level). It must not carry over to sorbents.com. The fixed claim is recps3wME6NS2lBGp.",
+   "Verdict": "Conflicts with canon",
+   "Source": "superabsorbentmats.com home page, read 15 Dec 2026. STD-09: Made in USA at brand level; the Rag Rug felt from Quebec stated on its own page.",
+   "Claim": "\"Made in North America\" and \"orders ship from Canada or the USA\" (live store)."
+  }
+ },
+ {
+  "id": "recJX4xrU36ierwTy",
+  "fields": {
+   "Notes": "Second read 2: checked every linked product's own sheet. NAFTA & Berry on W-280, 281, 282, 393, 401, 428, 445, 446, 490, 618, 649. W-713 Hippo's only Berry line is on the catalog sheet that copies W-280, which AS Decision recuTCzWBTRKKUT0A bars; Hippo Mat.docx and its hanger carry no Berry. So 'every mat and pad' over-claims by one. Rag Rug exclusion matches STD-09 and the catalog (NAFTA only). Socks/corn cob not covered (not mats/pads). Reword: \"Berry compliant: 11 of our 13 mats and pads, marked on each product's spec sheet.\" Hippo link should come off this claim until Sid reissues its sheet.",
+   "Verdict": "Holds",
+   "Products": [
+    "recIejFJkP19HzhNs",
+    "recJJP6nT8MLuO9Ll",
+    "recAymExHeVvF2nbh",
+    "recSrauz5cIj5WhEu",
+    "recHBMxoHxfsaPEbG",
+    "recFyToGpPI329qIN",
+    "rectNie5shg3gUnpq",
+    "rech9CgNLP42hoOQS",
+    "rec9oF9kbpZuCnJ6S",
+    "recJtY9cgOV7fWMYi",
+    "rec3XHaImBqt3KiHs"
+   ],
+   "Source": "Every current catalog sheet in Drive (Catalog Sheets folder, 2023-2026) says NAFTA & Berry Compliant, except Rag Rug (NAFTA only). Widened 15 Dec after the 15-product ruling (AS Decision recuTCzWBTRKKUT0A).",
+   "Pages": [
+    "Home",
+    "Distributors",
+    "Railroad",
+    "Healthcare and veterinary"
+   ],
+   "Claim": "Berry compliant: 11 of our 13 mats and pads, marked on each product's spec sheet."
+  }
+ },
+ {
+  "id": "recJz76VtaoRCSZGP",
+  "fields": {
+   "Notes": "Reworded 15 Dec: the NFSI certificate expired in Aug 2025 (AS Decision rec6285bVl0EtBmBE), so the data room carries it as the 2022 test result.\nReworded again 15 Dec (Claude, from the Data Room fill, checks/industries-dataroom-ledger.md): the only NFSI file is the expired certificate letter (StickyBack Mat NFSI Certification.docx, marked Internal). The 2022 test result goes back in the data room once a plain test-result sheet is written; asked of Sid. The pages may still say 'tested to NFSI 101-C High Traction (2022)' per recfVe8voCW0y7pux.",
+   "Verdict": "Holds",
+   "Source": "Ruling: distributors need a data room with no form in front (recognition-document.md, Rulings; Kelly 1a26185a2dafe553 asked for spec sheets, SDS and images). Which files are in it: Data Room tblk9Nx1NdMTugjSv, field Faces out.",
+   "Pages": [
+    "Distributors",
+    "Products Hub"
+   ],
+   "Claim": "The data room opens without a form, and carries every document marked Faces out = Yes in the Sorbents Data Room table, including the StickyBack NFSI 101-C High Traction test result (2022), presented as a 2022 test result, never as a current certificate."
+  }
+ },
+ {
+  "id": "recLGy6WmHFtcq7f4",
+  "fields": {
+   "Verdict": "Holds",
+   "Products": [
+    "recFyToGpPI329qIN",
+    "rectNie5shg3gUnpq"
+   ],
+   "Source": "Drive: AK-3351 and AK-3353 specs. Found by the second read.",
+   "Pages": [
+    "Products Hub"
+   ],
+   "Claim": "Oil-only and hazmat pads come 100 to a dispenser box, perforated into 7.5 x 19 in sections."
+  }
+ },
+ {
+  "id": "recMakF8a7vzmRujo",
+  "fields": {
+   "Verdict": "Holds",
+   "Products": [
+    "recSrauz5cIj5WhEu"
+   ],
+   "Source": "Drive: RailRoad Track Mat.docx (1wQPVeQ52NH3FomO-FLMJ8QgOUElpuNKa). Found by the second read.",
+   "Pages": [
+    "Oil and gas",
+    "Railroad",
+    "Environmental management"
+   ],
+   "Claim": "Track mats also serve refineries, pipelines, home heating oil, ports, marinas, military bases, aviation fuel areas, and utility and solar sites."
+  }
+ },
+ {
+  "id": "recOakLKkRAVn61ck",
+  "fields": {
+   "Verdict": "Holds",
+   "Products": [
+    "recoOv1UC8HZXs9Iy"
+   ],
+   "Source": "Truth table W-278.",
+   "Pages": [
+    "Products Hub",
+    "Our story"
+   ],
+   "Claim": "Rag Rug: its polypropylene is 100% reprocessed post-industrial textile waste."
+  }
+ },
+ {
+  "id": "recObMq35ng2XcHaf",
+  "fields": {
+   "Notes": "Second read 2: W-490's own catalog (1pcZCA...) and Track Mats no Barrier.docx (1zUErI..., Jun 2026): 2-ply, UV-protected needle-punched top, meltblown centre that traps oil and lets rainwater evaporate, 58x80 between the rails, custom. 'Rainwater passes through' is a mechanism no sheet states (both say evaporate). No W-281 numbers used: good. Reword: \"Track mat without barrier (W-490): two layers, a UV-protected needle-punched top over a meltblown centre that traps oil and lets rainwater evaporate; 58 in x 80 ft rolls to fit between the rails; custom sizes.\"",
+   "Verdict": "Holds",
+   "Products": [
+    "rec3XHaImBqt3KiHs"
+   ],
+   "Source": "Drive: Track Mats no Barrier Catalog Sheet.docx (1pcZCAEAgWgOK-nLk8zg7HA5s77CAyEuC). Weight, factor and gallons held: copied from W-281.",
+   "Pages": [
+    "Products Hub",
+    "Railroad",
+    "Mining"
+   ],
+   "Claim": "Track mat without barrier (W-490): two layers, a UV-protected needle-punched top over a meltblown centre that traps oil and lets rainwater evaporate; 58 in x 80 ft rolls to fit between the rails; custom sizes."
+  }
+ },
+ {
+  "id": "recQMDLukweMrzeRb",
+  "fields": {
+   "Notes": "Written 16 Dec 2026 from the second read in open-walk/copy/healthcare.md section 7",
+   "Verdict": "Holds",
+   "Products": [
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Source": "W-401 spec sheet (Data Room recYpMAQPZKLe6XaV)",
+   "Claim": "StickyBack surgical mat W-401: up to 95 L per 31 in × 100 ft roll, perforated into pads."
+  }
+ },
+ {
+  "id": "recQmcQAuyMJ580YZ",
+  "fields": {
+   "Notes": "Second read 15 Dec: thread 1a0ba6a70ac904ad (Sid pointed an overspray-under-a-car buyer to W-282 as the lower-cost fit); orders.csv shows auto, truck and EV shop orders of StickyBack, Rag Rug and samples (ST1067, ST1071, ST1124, ST1125); truth table W-281 lists automotive. No shop named without a yes.",
+   "Verdict": "Holds",
+   "Source": "Thread 1a0ba6a70ac904ad (Sid recommended W-282 for overspray under a car); store orders from auto and truck shops.",
+   "Pages": [
+    "Automotive and fleet"
+   ],
+   "Claim": "Garage and service-bay use: oil under lifts, undercoating overspray."
+  }
+ },
+ {
+  "id": "recSOBcejVHtk1Q2m",
+  "fields": {
+   "Notes": "Second read 15 Dec: thread 1a0ba6a70ac904ad, Sid's 'Sure!' to cutting mats to size (buyer then asked for 12x24 ft and 10x22 ft); DJ Direct 1a1f5fc776ac39dd, finished sizes in one continuous piece. Also in map.md site-wide and AS Decision recHqPMnSeZbMHssy.",
+   "Verdict": "Holds",
+   "Source": "info@supabsorb.com threads 1a0ba6a70ac904ad (\"Can you cut any to a size ... Sure!\") and 1a1f5fc776ac39dd.",
+   "Pages": [
+    "Products Hub",
+    "Request a quote",
+    "Private label"
+   ],
+   "Claim": "Cut to your size."
+  }
+ },
+ {
+  "id": "recTFvwkVbi4psZ7S",
+  "fields": {
+   "Notes": "Second read 2: 'our toughest floor mat' has a record (Hippo Mat.docx 1dlM6u..., 'Our toughest mat!') but our own sheets contradict it: Hippo is for heavy foot and light wheeled traffic, while BSM is for heavy foot, forklift and vehicle traffic. Superlative cut. Hippo Mat.docx (Jan 2025) is richer than the hanger and is Hippo's own. The parenthetical is an internal note and must not render. Reword: \"StickyBack Hippo Mat (W-713): built tough, with a chevron stitch in 100% high-tenacity yarn for traction under feet and wheels, even when wet; stands up to heavy foot traffic and light wheeled traffic and won't rip, tear or fray when saturated.\"",
+   "Verdict": "Holds",
+   "Products": [
+    "recfU84DZw2DOLQZ6"
+   ],
+   "Source": "Drive: Hippo Mat.docx (1dlM6uG-vCxew4FgUQbVFgsyi-PtZReMo); Hippo Mat Hanger Label.docx (1TftwtvPABSaitAs1VVd3RJajKZ4rdh99). Catalog sheet is a W-280 copy, not used.",
+   "Pages": [
+    "Products Hub",
+    "Plants, shops and warehouses",
+    "Automotive and fleet"
+   ],
+   "Claim": "StickyBack Hippo Mat (W-713): built tough, with a chevron stitch in 100% high-tenacity yarn for traction under feet and wheels, even when wet; stands up to heavy foot traffic and light wheeled traffic and won't rip, tear or fray when saturated."
+  }
+ },
+ {
+  "id": "recTiNvuKIEjaWAA5",
+  "fields": {
+   "Verdict": "Holds",
+   "Products": [
+    "recAymExHeVvF2nbh"
+   ],
+   "Source": "Truth table W-282.",
+   "Pages": [
+    "Products Hub",
+    "Automotive and fleet"
+   ],
+   "Claim": "BSM build: needle-punched with zigzag stitching and a dimpled wicking pattern; grab and strip tensile 250 to 300 lbf."
+  }
+ },
+ {
+  "id": "recU50c0Fdy33Nwit",
+  "fields": {
+   "Notes": "Second read 15 Dec: figures match truth table W-393, but as written '15 x 18 in pads, 100 a box, 20.6 gal' can be read as 20.6 gal a pad, and it drops the weights. Reworded claim: \"Universal meltblown: 15 x 18 in mediumweight pads, 20.6 gal per box of 100; heavyweight rolls 15 in x 150 ft (29.6 gal) and 30 in x 150 ft (50.5 gal); 100% polypropylene.\" No recycled or flame claims (skill: not on catalog). The 15 x 19 in pad has no capacity on record.",
+   "Verdict": "Holds",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Source": "Truth table W-393.",
+   "Pages": [
+    "Products Hub",
+    "Oil and gas",
+    "Construction",
+    "Plants, shops and warehouses"
+   ],
+   "Claim": "Universal meltblown: 15 x 18 in mediumweight pads, 20.6 gal per box of 100; heavyweight rolls 15 in x 150 ft (29.6 gal) and 30 in x 150 ft (50.5 gal); 100% polypropylene."
+  }
+ },
+ {
+  "id": "recXCrcKxJlPltv5A",
+  "fields": {
+   "Notes": "Second read 15 Dec: orders.csv, 135 orders: 16 to Canada, 1 to Japan (ST1128), 1 to Singapore (ST1093), all paid and fulfilled. Thread 19ac4000fdbd551b: 'we can ship to Japan'.",
+   "Verdict": "Holds",
+   "Source": "Store order export: 16 orders to Canada, 1 to Japan, 1 to Singapore.",
+   "Pages": [
+    "Request a quote"
+   ],
+   "Claim": "We ship outside the US."
+  }
+ },
+ {
+  "id": "recXzxtzDi2JKRQ9p",
+  "fields": {
+   "Notes": "Second read 15 Dec: orders.csv shows one construction company buying W-393 rolls (ST1091, ten 15 in x 150 ft rolls) and another buying 15 x 18 in pad boxes (ST1104, ST1105), so 'by the roll' covers only one of the two. Reworded claim: \"Contractors already buy our universal pads, by the box and by the roll.\" No company named without a yes.",
+   "Verdict": "Holds",
+   "Source": "Store order export: two construction companies bought Universal Meltblown. None named without a yes.",
+   "Pages": [
+    "Construction"
+   ],
+   "Claim": "Contractors already buy our universal pads, by the box and by the roll."
+  }
+ },
+ {
+  "id": "receB4yMjUJT0YNh2",
+  "fields": {
+   "Verdict": "Holds",
+   "Source": "Sid, thread 1a1f5fc776ac39dd (\"in continuous piece\"). Found by the second read.",
+   "Pages": [
+    "Private label",
+    "Automotive and fleet"
+   ],
+   "Claim": "Finished mats are made as one continuous piece, never joined from smaller pieces."
+  }
+ },
+ {
+  "id": "receFmBNdFyU3z2MQ",
+  "fields": {
+   "Verdict": "Holds",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Source": "Drive: AK-3233 Meltblown Pads write up.docx (1Y5lslQ5bq8pO5u6ZKeCc41L2MixjjaHG). Found by the second read.",
+   "Pages": [
+    "Products Hub",
+    "Plants, shops and warehouses"
+   ],
+   "Claim": "The 15 x 18 in universal pad is our most popular universal sorbent."
+  }
+ },
+ {
+  "id": "recfVe8voCW0y7pux",
+  "fields": {
+   "Notes": "Second read 2: now decided by AS Decision rec6285bVl0EtBmBE (say 'tested to NFSI 101-C High Traction (2022)', never 'certified', not renewed). NFSI letter (1aruC_...) and AK-2002/AK-2053 specs give TCOF 0.80. Claim lacks the year the decision requires. Reword: \"StickyBack anti-slip mat (W-280) tested to NFSI 101-C High Traction (2022), TCOF 0.80.\" W-280 only; never W-401 or W-713.",
+   "Verdict": "Holds",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Source": "Drive: StickyBack Mat NFSI Certification.pdf (1aruC_10NCNVqPKZS6tbQpRE3tkaGipxK): tested 9 Aug 2022, certificate ran to 9 Aug 2025, no renewal on file. 'Certified' may be said only once renewed.",
+   "Pages": [
+    "Home",
+    "Plants, shops and warehouses",
+    "Products Hub"
+   ],
+   "Claim": "StickyBack anti-slip mat (W-280) tested to NFSI 101-C High Traction (2022), TCOF 0.80."
+  }
+ },
+ {
+  "id": "recgo7RiCE8yLEduw",
+  "fields": {
+   "Notes": "Second read 15 Dec: Storyline rec8XsKS8KyDG9YDn: 2009 refusal (Beat 4), sorbent genesis ruled 2017 (C8, M6, not the telling's 2016), Sorbents LLC 2022 (CEN-05); former employer not named (AKAS-008 must_not_say). Cite Owl Storyline rec4DzU7m885Yu6y4 ('Trading to Manufacturing: The 2007 Founding Arc') for AKAS Tex 2007 in place of the profile. Keep SupAbsorb Tech registration (April 2022) apart from Sorbents LLC if both appear. 'Rolls sold on Wazoodle' depends on the launch blocker clearing.",
+   "Verdict": "Holds",
+   "Source": "Owl Storyline rec8XsKS8KyDG9YDn (rulings C8, M6; CEN-05); Owl Storyline rec4DzU7m885Yu6y4 (AKAS Tex 2007); AKAS-008 must_not_say (former employer never named).",
+   "Pages": [
+    "Our story"
+   ],
+   "Claim": "Our story: Sid saw chemical waste reach the ground (2009) and refused to accept it; sorbents from 2017; Sorbents LLC formed 2022; AKAS Tex founded 2007; Wazoodle is the sister store where rolls are sold."
+  }
+ },
+ {
+  "id": "recho6Fs3dXrfxhpv",
+  "fields": {
+   "Notes": "Second read 2: colour, aggressive/unknown liquids, handling caution all on catalog (1Yh6pE...). 29.1 gal is the heavyweight box only (AK-3353, 100 pads 15x19); midweight AK-3354 is 24.7. Number without its size. Reword: \"Hazmat pads (W-446): cautionary yellow, for aggressive chemicals and unknown liquids; up to 29.1 gal per box of 100 heavyweight 15 x 19 in pads; pads take on the properties of what they absorb, so handle and dispose of them with care.\"",
+   "Verdict": "Holds",
+   "Products": [
+    "rectNie5shg3gUnpq"
+   ],
+   "Source": "Drive: Hazmat Absorbent Fine Fiber Pads Catalog Sheet.docx (1Yh6pEqfyqV8Pve3rt1vKuQ8-O-fhhgwU); uses named: chemical and pharmaceutical plants, labs, hospitals, spill response.",
+   "Pages": [
+    "Products Hub",
+    "Plants, shops and warehouses",
+    "Healthcare and veterinary",
+    "Environmental management"
+   ],
+   "Claim": "Hazmat pads (W-446): cautionary yellow, for aggressive chemicals and unknown liquids; up to 29.1 gal per box of 100 heavyweight 15 x 19 in pads (24.7 gal midweight); pads take on the properties of what they absorb, so handle and dispose of them with care."
+  }
+ },
+ {
+  "id": "recjOE75PhItztlsB",
+  "fields": {
+   "Notes": "Second read 15 Dec: states no minimum or number, so it keeps AS Decision recHqPMnSeZbMHssy (minimums in conversation). Saltex thread 1a015d80a5811643: buyer planned full 53 ft trailer quantities, we answered that about 26 pallets fit a trailer and quoted FTL; store single-roll orders cover a first order. It describes what we offer, not a trailer already shipped under private label, which is how it should be read.",
+   "Verdict": "Holds",
+   "Source": "Saltex thread 1a015d80a5811643 (full 53 ft trailer quantities quoted); store single-roll orders.",
+   "Pages": [
+    "Private label"
+   ],
+   "Claim": "From a first order to full trailers."
+  }
+ },
+ {
+  "id": "recjue6rn1BLmgEon",
+  "fields": {
+   "Notes": "Second read 15 Dec: AS Decision recOhYN2MiJvJfJec (Active). A promise the team must keep. The records show past waits (Saltex quote took about four weeks), so the ARC Robin follow-through must be live before launch.",
+   "Verdict": "Holds",
+   "Source": "AS Decision recOhYN2MiJvJfJec (Ashrey 15 Dec).",
+   "Pages": [
+    "Request a quote"
+   ],
+   "Claim": "We reply within one business day."
+  }
+ },
+ {
+  "id": "reclbBnur9rZe4qVx",
+  "fields": {
+   "Notes": "15 Dec, Drive read: specs found and written into recu2HCpZpxzQcqXq. 'Bio-based' and 'biodegradable' still have no test (no ASTM D6866, no certifier named) and the sleeve is polypropylene, so neither word is used, including in the product names. Closes only with a test report.",
+   "Verdict": "Gap: not backed",
+   "Products": [
+    "recdphwX1dNsSU6Z2",
+    "rec6bhSX7Y26KJTfa"
+   ],
+   "Source": "Sold on superabsorbentmats.com; no catalog sheet on file.",
+   "Claim": "Socks and corn cob: every spec and claim."
+  }
+ },
+ {
+  "id": "recm8sokaFhWGrIa2",
+  "fields": {
+   "Notes": "Scope set 15 Dec: every catalog sheet says NAFTA, Rag Rug included; the Hippo mat's only NAFTA line sits on its copied W-280 sheet, so it is not counted (same rule as Berry).",
+   "Verdict": "Holds",
+   "Products": [
+    "recoOv1UC8HZXs9Iy",
+    "recAymExHeVvF2nbh",
+    "recSrauz5cIj5WhEu",
+    "recHBMxoHxfsaPEbG",
+    "recIejFJkP19HzhNs",
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Source": "Truth table Compliance rows.",
+   "Pages": [
+    "Distributors",
+    "Products Hub"
+   ],
+   "Claim": "NAFTA compliant: 12 of our 13 mats and pads, marked on each spec sheet."
+  }
+ },
+ {
+  "id": "recobSxWhL3axgWnM",
+  "fields": {
+   "Notes": "Second read 2: W-445's own catalog sheet (1Mw5K2...) and AK-3351/AK-3352 specs: bright white, oil only, repels water, floats when fully saturated, land and marine use, 15x19 medium and heavy, pads and rolls. Floating/on-water belongs to W-445 (W-393 and W-618 specs say does not float). Holds. Gallon 'conflict' in Source is not one: 26.7 gal is the midweight AK-3352 box, 33.40 the heavyweight AK-3351 box.",
+   "Verdict": "Holds",
+   "Products": [
+    "recFyToGpPI329qIN"
+   ],
+   "Source": "Drive: Oil-Only Absorbent Fine Fiber Pads Catalog Sheet.docx (1Mw5K23Qo766nEny2K208fXH4f-m9MHlR). Gallons held: sheet 26.7 vs AK-3351 spec 33.40 per box.",
+   "Pages": [
+    "Products Hub",
+    "Oil and gas",
+    "Environmental management",
+    "Railroad"
+   ],
+   "Claim": "Oil-only pads (W-445): bright white; soak up oil and repel water, and float even when full, so they work on land and on water; 15 x 19 in, medium and heavy weight, pads and rolls."
+  }
+ },
+ {
+  "id": "recol7r5YypxF2Q5G",
+  "fields": {
+   "Notes": "Second read 15 Dec: truth table SKUs: rolls on all six; cut pieces on W-278 (18x18, 36x36, 41x82 in packs), pad boxes on W-393, perforated 31x40 in pads on W-401.",
+   "Verdict": "Holds",
+   "Source": "Truth table Formats: rolls on all six; pads on W-278, W-393 and W-401.",
+   "Pages": [
+    "Home"
+   ],
+   "Claim": "Absorbent mats, rolls and pads."
+  }
+ },
+ {
+  "id": "recoyIaOxTHbL6AQ0",
+  "fields": {
+   "Verdict": "Holds",
+   "Products": [
+    "recAymExHeVvF2nbh",
+    "recIejFJkP19HzhNs"
+   ],
+   "Source": "Drive: SDS-BSM100.pdf (1Fk6YCwIqCrBs1UhDyuwuHJJnVb7hpZ24); SDS-AKAS GripSorb (1VB9P-BzqpXeIYBRHn-XQxnOx2QA3f0pX). Found by the second read.",
+   "Pages": [
+    "Distributors",
+    "Products Hub"
+   ],
+   "Claim": "BSM and the StickyBack coating are non-hazardous under OSHA 29 CFR 1910.1200 and for DOT shipping (SDS on request, in the data room)."
+  }
+ },
+ {
+  "id": "recps3wME6NS2lBGp",
+  "fields": {
+   "Notes": "Second read 15 Dec: AS Decision rec2l3aUD0LMoy4L7 (every product Made in USA, socks and corn cob included, except the Rag Rug); truth table origin rows for the five mats. No Pennsylvania, Bensalem or ship-from line. STD-09 untouched for fabrics.",
+   "Verdict": "Holds",
+   "Products": [
+    "recAymExHeVvF2nbh",
+    "recSrauz5cIj5WhEu",
+    "recHBMxoHxfsaPEbG",
+    "recIejFJkP19HzhNs",
+    "recJJP6nT8MLuO9Ll",
+    "recdphwX1dNsSU6Z2",
+    "rec6bhSX7Y26KJTfa"
+   ],
+   "Source": "AS Decision rec2l3aUD0LMoy4L7 (Ashrey 15 Dec); truth table Origin rows; Products Origin line.",
+   "Pages": [
+    "Site-wide",
+    "Home"
+   ],
+   "Claim": "Made in USA (every product except the Rag Rug)."
+  }
+ },
+ {
+  "id": "recqm0vm0WoRxgDsp",
+  "fields": {
+   "Notes": "Ruled by Ashrey 15 Dec 2026: BSM (barrier spill mat) is a universal industry name and we call ours BSM too. Spec sheets in the Data Room are relabelled under the SupAbsorb name; the BSM name stays.\n\nSecond read 15 Dec: Holds as a record of what was sent (attachment names checked in thread 1a0ba6a70ac904ad). For the site: the 'BSM100' code itself must not stay in file names or titles in the Data Room, since it is a customer and competitor's product code and AS Decision reccJ5scSe43Hwzb5 names no competitor. Relabel as SupAbsorb BSM (W-282).",
+   "Verdict": "Holds",
+   "Products": [
+    "recAymExHeVvF2nbh"
+   ],
+   "Source": "Thread 1a0ba6a70ac904ad (21 Sep 2026). BSM100 is also Brady's product code for the line AKAS makes for them.",
+   "Claim": "Spec files sent to buyers are titled BSM100 (SDS-BSM100, Current Specs for BSM 100, BSM100 Chemical Resistance, BSM100 Marketing Details)."
+  }
+ },
+ {
+  "id": "recrHDhqw9VOoUiT5",
+  "fields": {
+   "Notes": "Scope widened 15 Dec to every product whose own catalog sheet states the line (drive-read-A). W-490's sheet is partly copied from W-281, but this line is not one of its held numbers.",
+   "Verdict": "Holds",
+   "Products": [
+    "recoOv1UC8HZXs9Iy",
+    "recAymExHeVvF2nbh",
+    "recSrauz5cIj5WhEu",
+    "recIejFJkP19HzhNs"
+   ],
+   "Source": "Truth table Compliance rows for those four products.",
+   "Pages": [
+    "Products Hub",
+    "Plants, shops and warehouses"
+   ],
+   "Claim": "Meets the requirements of California TB 117, FMVSS 302 and Prop 65: Rag Rug, BSM, outdoor mat, StickyBack anti-slip, oil-only and hazmat pads, universal barrier mat and no-barrier track mat (as each spec sheet states)."
+  }
+ },
+ {
+  "id": "rectG9CKWB5U4oltY",
+  "fields": {
+   "Verdict": "Holds",
+   "Source": "Sid, thread 1a1f5fc776ac39dd.",
+   "Pages": [
+    "Products Hub",
+    "Request a quote"
+   ],
+   "Claim": "36 in is our standard stock width."
+  }
+ },
+ {
+  "id": "recu2HCpZpxzQcqXq",
+  "fields": {
+   "Notes": "Second read 2: Corn Cob Detailed Specs (1T-xki...) and Bio Based Detailed Specs (1s8xQb...) back 3x42 in, 40 a case, PP sleeve, 20 and 12 gal per case (saturated, medium-viscosity oil); Made in USA per both write-ups and the origin ruling; 1 lb absorbs 4 lb water per Biodegrade & Renewal doc (1oDdh8...). No bio-based/biodegradable wording: good. Gallons lose their fluid; granules lose their pack. Reword: \"Sorbent socks, 3 x 42 in, 40 a case, in a polypropylene sleeve: corn cob fill takes up to 20 gal of medium-viscosity oil a case; recycled paper and cellulose fill takes up to 12 gal a case. Made in USA. Corn cob granules also sold loose in 40 lb bags: 1 lb absorbs about 4 lb of water.\"",
+   "Verdict": "Holds",
+   "Products": [
+    "recdphwX1dNsSU6Z2",
+    "rec6bhSX7Y26KJTfa"
+   ],
+   "Source": "Drive: Corn Cob Detailed Specs.docx (1T-xkive-Z17mcb4Yc6m-JXs7Af9-bHqd); Bio Based Detailed Specs.docx (1s8xQbkEj-zQAKab-YXnzm8pF1sSy2LN8); Corn Cob Catalog Sheet. Specs closed from Drive 15 Dec.",
+   "Pages": [
+    "Products Hub",
+    "Environmental management"
+   ],
+   "Claim": "Sorbent socks, 3 x 42 in, 40 a case, in a polypropylene sleeve: corn cob fill takes up to 20 gal of medium-viscosity oil a case; recycled paper and cellulose fill takes up to 12 gal a case. Made in USA. Corn cob granules also sold loose in 40 lb bags: 1 lb absorbs about 4 lb of water."
+  }
+ },
+ {
+  "id": "recvX1YtluW3LGLxs",
+  "fields": {
+   "Notes": "Second read 15 Dec. The check cuts both ways: 'up to 80%' says less than the record allows. Truth table: Rag Rug W-278 is 90% recycled (the PP part 100% reprocessed post-industrial textile waste), StickyBack W-280 80%, BSM 55%, surgical mat 51%+. Reworded claim: \"Up to 90% recycled content: Rag Rug 90%, StickyBack anti-slip mat 80%, BSM 55%, surgical mat 51% or more.\" No % for W-281 (partial, unspecified) or W-393 (not on catalog).",
+   "Verdict": "Holds",
+   "Products": [
+    "recoOv1UC8HZXs9Iy",
+    "recIejFJkP19HzhNs",
+    "recAymExHeVvF2nbh",
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Source": "Truth table W-280 Recycled Content 80%.",
+   "Pages": [
+    "Home"
+   ],
+   "Claim": "Up to 90% recycled content: Rag Rug 90%, StickyBack anti-slip mat 80%, BSM 55%, surgical mat 51% or more."
+  }
+ }
+]

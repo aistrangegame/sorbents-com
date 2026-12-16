@@ -1,0 +1,1122 @@
+{
+ "_note": "Rebuilt 16 Dec 2026 from files in /home/claude/sorbents/media (untrusted data folder). 'drive:<id>' = May 2025 Drive library; https URLs = superabsorbentmats.com Shopify product images. store-* images carry the SupAbsorb logo burned in, plus NFSI badges on StickyBack and Amazon/eBay/URL marks on two corn cob banners; Drive files are clean except the corn cob sock (printed brand on the product itself). The store reuses corn cob pictures on the W-431 listing, so W-431 has no photo of its own. Competitor-marked file W-394-socks-competitor-comparison-sample.jpg must not be used. | 16 Dec 2026: added media/goose/<W>/ from Airtable base V2 Goose Images Manager > Images Planner (Original Images = clean, no logo; Final 1000 px = SupAbsorb Tech logo burned in bottom right). Goose has none for W-430 corn cob socks (records 1693/1707 empty), nor for W-280 3333/3334, W-281 3335, W-278 3331.",
+ "photos": {
+  "W-278": [
+   {
+    "path": "/home/claude/sorbents/media/W-278/W-278-oil-pour.jpg",
+    "source": "drive:1fADiSVz_vmLk_RDiRo-ErSHwxcH7GoMB",
+    "what it shows": "Black oil pouring onto Rag Rug and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/W-278-rag-rug-foldover-corner.jpg",
+    "source": "drive:1B0038fMwKLTviWDwRjYYVtAzhZnl7phJ",
+    "what it shows": "Rag Rug corner folded over on white, mottled grey recycled-fibre surface",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/W-278-rag-rug-roll-standing.jpg",
+    "source": "drive:18FCDM5JTDxKtzzaS3cEsPGJRihmF0fdu",
+    "what it shows": "Rag Rug roll standing on white with end folded over",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/W-278-rag-rug-roll-unrolled.jpg",
+    "source": "drive:12-zWxI3o2DKPpIA8Jgj4XwwjIbazr3Zy",
+    "what it shows": "Rag Rug roll lying with a length unrolled, on white",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/store-ragrug-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1690spillmin.jpg?v=1631390051",
+    "what it shows": "Oil pour onto Rag Rug",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/store-ragrug-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1690rollmin.jpg?v=1631390051",
+    "what it shows": "Rag Rug corner folded over, showing mottled grey recycled-fibre surface",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/store-ragrug-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1690verticalmin.jpg?v=1631390051",
+    "what it shows": "Rag Rug roll standing with end unrolled",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/store-ragrug-04.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1696stackmin.jpg?v=1631390051",
+    "what it shows": "Stack of Rag Rug pads",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/store-ragrug-05.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1690foldmin.jpg?v=1631390051",
+    "what it shows": "Rag Rug roll lying and unrolled",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/store-rag-rug-absorbent-mats-buy-in-bulk-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1690spillmin_25acbf1f-4d9d-43f0-bccd-c0f994495020.jpg?v=1636607390",
+    "what it shows": "Oil pour onto Rag Rug",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/store-rag-rug-absorbent-mats-buy-in-bulk-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1690rollmin_ba7357ad-8a7c-44fe-9818-179d5099f594.jpg?v=1636607390",
+    "what it shows": "Rag Rug corner folded over",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/store-rag-rug-absorbent-mats-buy-in-bulk-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1690verticalmin_3d0d892e-e54f-4da1-afe3-c7c97bbacdcd.jpg?v=1636607390",
+    "what it shows": "Rag Rug roll standing with end unrolled",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/store-rag-rug-absorbent-mats-buy-in-bulk-04.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1696stackmin_4e42a944-2ffc-4fc4-a497-cc2273340538.jpg?v=1636607390",
+    "what it shows": "Stack of Rag Rug pads",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-278/store-rag-rug-absorbent-mats-buy-in-bulk-05.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1690foldmin_2346cc47-1cb5-4382-89e8-9b3903d4b24d.jpg?v=1636607390",
+    "what it shows": "Rag Rug roll lying and unrolled",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-278/AK-1696-original-1.jpg",
+    "source": "V2 Goose 1289 - (AK-1696) - RAG1818 - RAG Rug Pads Original Images (AK1696Stack.jpg)",
+    "what it shows": "Rag Rug pads 18x18 (RAG1818): stack of pads",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-278/AK-1696-final-1.jpg",
+    "source": "V2 Goose 1289 - (AK-1696) - RAG1818 - RAG Rug Pads Final 1000 px (AK-1696 stack.jpg)",
+    "what it shows": "Rag Rug pads 18x18 (RAG1818): stack of pads",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-278/AK-1690-original-1.jpg",
+    "source": "V2 Goose 1288 - (AK-1690) - RAG36150 - RAG Rug Rolls - 36\" x 150' Original Images (AK1690Roll.jpg)",
+    "what it shows": "Rag Rug roll 36\" x 150' (RAG36150): roll partly unrolled in front",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-278/AK-1690-original-2.jpg",
+    "source": "V2 Goose 1288 - (AK-1690) - RAG36150 - RAG Rug Rolls - 36\" x 150' Original Images (AK1690Spill.jpg)",
+    "what it shows": "Rag Rug roll 36\" x 150' (RAG36150): oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-278/AK-1690-original-3.jpg",
+    "source": "V2 Goose 1288 - (AK-1690) - RAG36150 - RAG Rug Rolls - 36\" x 150' Original Images (AK1690VerticalFoldOver.jpg)",
+    "what it shows": "Rag Rug roll 36\" x 150' (RAG36150): standing roll with the top layer folded down to show the back",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-278/AK-1690-original-4.jpg",
+    "source": "V2 Goose 1288 - (AK-1690) - RAG36150 - RAG Rug Rolls - 36\" x 150' Original Images (AK1690FoldOver.jpg)",
+    "what it shows": "Rag Rug roll 36\" x 150' (RAG36150): corner folded over to show the back side",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-278/AK-1690-final-1.jpg",
+    "source": "V2 Goose 1288 - (AK-1690) - RAG36150 - RAG Rug Rolls - 36\" x 150' Final 1000 px (AK-1690 fold.jpg)",
+    "what it shows": "Rag Rug roll 36\" x 150' (RAG36150): corner folded over to show the back side",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-278/AK-1690-final-2.jpg",
+    "source": "V2 Goose 1288 - (AK-1690) - RAG36150 - RAG Rug Rolls - 36\" x 150' Final 1000 px (AK-1690 vertical.jpg)",
+    "what it shows": "Rag Rug roll 36\" x 150' (RAG36150): standing roll with the top layer folded down to show the back",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-278/AK-1690-final-3.jpg",
+    "source": "V2 Goose 1288 - (AK-1690) - RAG36150 - RAG Rug Rolls - 36\" x 150' Final 1000 px (AK-1690 spill.jpg)",
+    "what it shows": "Rag Rug roll 36\" x 150' (RAG36150): oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-278/AK-1690-final-4.jpg",
+    "source": "V2 Goose 1288 - (AK-1690) - RAG36150 - RAG Rug Rolls - 36\" x 150' Final 1000 px (AK-1690 roll.jpg)",
+    "what it shows": "Rag Rug roll 36\" x 150' (RAG36150): roll partly unrolled in front",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   }
+  ],
+  "W-282": [
+   {
+    "path": "/home/claude/sorbents/media/W-282/W-282-bsm-use-forklift-lifting-corner.png",
+    "source": "drive:1EkyvIQ3cUtDLM7OPp6h2uYPluI327VSm",
+    "what it shows": "In use: hand lifting black barrier backing of a grey mat beside a forklift wheel on a warehouse floor",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/W-282-bsm-use-on-workbench.jpg",
+    "source": "drive:19fmvkZyeXmfgCCBCNURQaK57jT-zgSfr",
+    "what it shows": "In use: grey mat on a wooden workbench with an oil can, hand lifting the barrier backing",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/W-282-bsm-use-peeling-back-over-spill.jpg",
+    "source": "drive:1ym8P-NAO6tJDzMLXfSUO8t4gx6tH6-c1",
+    "what it shows": "In use: hand peeling a grey mat back from a wet, stained floor (small, low resolution)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/W-282-bsm-use-under-backhoe.png",
+    "source": "drive:1a5MKUWds6w0A_VdpZIzonp-sWDTKVQp9",
+    "what it shows": "In use: dark mat on pavement under a John Deere backhoe loader",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/W-282-bsm-use-under-press-machine.jpg",
+    "source": "drive:1NSEH5TvVSeCvO9jN9UyxClyORVa0WTAI",
+    "what it shows": "In use: man kneeling lifting a corner of a mat in front of a green press machine (small, low resolution; a person is visible)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/store-bsm-barrier-spill-absorbent-mats-buy-in-bulk-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1897spillmin_3eee9961-a509-41de-97c4-375257f82aa9.jpg?v=1636607311",
+    "what it shows": "Oil pour onto BSM dark top",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/store-bsm-barrier-spill-absorbent-mats-buy-in-bulk-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1897Foldmin_53902433-d97f-4d45-9312-9c0b50df1bd4.jpg?v=1636607311",
+    "what it shows": "BSM corner folded to show black barrier backing",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/store-bsm-barrier-spill-absorbent-mats-buy-in-bulk-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1897verticalmin_cbe67e9b-c35e-4d82-a30e-71976cb97c15.jpg?v=1636607311",
+    "what it shows": "BSM roll standing, black barrier film outside, corner showing dark top",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/store-bsm-barrier-spill-absorbent-mats-buy-in-bulk-04.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1897rollmin_2f486d09-34cd-41af-a9fb-ac9fa70eac0e.jpg?v=1636607311",
+    "what it shows": "BSM roll lying with black barrier film outside, unrolled",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/store-spill-matting-w-barrier-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1897spillmin.jpg?v=1631390341",
+    "what it shows": "Oil pour onto BSM dark top",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/store-spill-matting-w-barrier-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1897Foldmin.jpg?v=1631390341",
+    "what it shows": "BSM corner folded to show black barrier backing",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/store-spill-matting-w-barrier-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1897verticalmin.jpg?v=1631390341",
+    "what it shows": "BSM roll standing, black barrier film outside, corner showing dark top",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-282/store-spill-matting-w-barrier-04.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1897rollmin.jpg?v=1631390341",
+    "what it shows": "BSM roll lying with black barrier film outside, unrolled",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-282/AK-1897-original-1.jpg",
+    "source": "V2 Goose 1290 - (AK-1897) - Barrier Spill Mats BSM36-50 Original Images (AK1897Spill.jpg)",
+    "what it shows": "BSM Barrier Spill Mat roll 36\" x 50' (black, barrier back): oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-282/AK-1897-original-2.jpg",
+    "source": "V2 Goose 1290 - (AK-1897) - Barrier Spill Mats BSM36-50 Original Images (AK1897FoldOver.jpg)",
+    "what it shows": "BSM Barrier Spill Mat roll 36\" x 50' (black, barrier back): corner folded over to show the back side",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-282/AK-1897-original-3.jpg",
+    "source": "V2 Goose 1290 - (AK-1897) - Barrier Spill Mats BSM36-50 Original Images (AK1897Roll.jpg)",
+    "what it shows": "BSM Barrier Spill Mat roll 36\" x 50' (black, barrier back): roll partly unrolled in front",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-282/AK-1897-original-4.jpg",
+    "source": "V2 Goose 1290 - (AK-1897) - Barrier Spill Mats BSM36-50 Original Images (AK1897VerticalFoldOver.jpg)",
+    "what it shows": "BSM Barrier Spill Mat roll 36\" x 50' (black, barrier back): standing roll with the top layer folded down to show the back",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-282/AK-1897-final-1.jpg",
+    "source": "V2 Goose 1290 - (AK-1897) - Barrier Spill Mats BSM36-50 Final 1000 px (AK-1897 vertical.jpg)",
+    "what it shows": "BSM Barrier Spill Mat roll 36\" x 50' (black, barrier back): standing roll with the top layer folded down to show the back",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-282/AK-1897-final-2.jpg",
+    "source": "V2 Goose 1290 - (AK-1897) - Barrier Spill Mats BSM36-50 Final 1000 px (AK-1897 roll.jpg)",
+    "what it shows": "BSM Barrier Spill Mat roll 36\" x 50' (black, barrier back): roll partly unrolled in front",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-282/AK-1897-final-3.jpg",
+    "source": "V2 Goose 1290 - (AK-1897) - Barrier Spill Mats BSM36-50 Final 1000 px (AK-1897 spill.jpg)",
+    "what it shows": "BSM Barrier Spill Mat roll 36\" x 50' (black, barrier back): oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-282/AK-1897-final-4.jpg",
+    "source": "V2 Goose 1290 - (AK-1897) - Barrier Spill Mats BSM36-50 Final 1000 px (AK-1897 Fold.jpg)",
+    "what it shows": "BSM Barrier Spill Mat roll 36\" x 50' (black, barrier back): corner folded over to show the back side",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   }
+  ],
+  "W-280": [
+   {
+    "path": "/home/claude/sorbents/media/W-280/W-280-oil-pour.jpg",
+    "source": "drive:1DjPCqbLFgK59XbPS6U0zEUI2gxqdUNJW",
+    "what it shows": "Black oil pouring onto StickyBack dark mat",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/W-280-stickyback-foldover-adhesive-backing.jpg",
+    "source": "drive:1lKhA6p3RsI4DAsX3a5dW1D1gPjf2Itko",
+    "what it shows": "StickyBack dark mat corner folded to show clear adhesive backing, on white",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/W-280-stickyback-roll-standing.jpg",
+    "source": "drive:1bE4rCL9O7H3DeMamerO79h_3x0h59xrV",
+    "what it shows": "StickyBack roll standing with corner peeled to show adhesive",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/W-280-stickyback-roll-unrolled.jpg",
+    "source": "drive:1xuZaZexRoJxh8eMp0Iv9wcThb0BaOMr1",
+    "what it shows": "StickyBack roll lying with a length unrolled, on white",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/store-stickyback-anti-slip-absorbent-mats-buy-in-bulk-01.png",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/2_d13487cd-5463-4fbe-9797-1127f454992d.png?v=1708378816",
+    "what it shows": "Oil pour onto StickyBack dark mat; NFSI badges burned in",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/store-stickyback-anti-slip-absorbent-mats-buy-in-bulk-02.png",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/3_afedddd5-1994-45b3-93c3-cde9e20ac01d.png?v=1708378816",
+    "what it shows": "StickyBack corner peeled to show adhesive backing; NFSI badges burned in",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/store-stickyback-anti-slip-absorbent-mats-buy-in-bulk-03.png",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/1_1a51a696-e05e-4a0a-b6bd-5299ea989903.png?v=1708378816",
+    "what it shows": "StickyBack roll lying and unrolled; NFSI badges burned in",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/store-stickyback-anti-slip-absorbent-mats-buy-in-bulk-04.png",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/4_423e198e-742e-4ae6-a738-3587ee96b1c6.png?v=1708378771",
+    "what it shows": "StickyBack roll standing, corner peeled; NFSI badges burned in",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/store-sticky-back-01.png",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/2.png?v=1707770597",
+    "what it shows": "Oil pour onto StickyBack dark mat; NFSI badges burned in",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/store-sticky-back-02.png",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/1.png?v=1707770597",
+    "what it shows": "StickyBack corner peeled to show adhesive backing; NFSI badges burned in",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/store-sticky-back-03.png",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/3.png?v=1707770592",
+    "what it shows": "StickyBack roll lying and unrolled; NFSI badges burned in",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-280/store-sticky-back-04.png",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/4.png?v=1707770590",
+    "what it shows": "StickyBack roll standing, corner peeled; NFSI badges burned in",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-280/AK-2002-original-1.jpg",
+    "source": "V2 Goose 1287 - (AK-2002) - StickyBack Sorbent Original Images (AK2002FoldOver.jpg)",
+    "what it shows": "StickyBack sorbent roll (grey, adhesive back): corner folded over to show the back side",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-280/AK-2002-original-2.jpg",
+    "source": "V2 Goose 1287 - (AK-2002) - StickyBack Sorbent Original Images (AK2002Spill.jpg)",
+    "what it shows": "StickyBack sorbent roll (grey, adhesive back): oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-280/AK-2002-original-3.jpg",
+    "source": "V2 Goose 1287 - (AK-2002) - StickyBack Sorbent Original Images (AK2002Roll.jpg)",
+    "what it shows": "StickyBack sorbent roll (grey, adhesive back): roll partly unrolled in front",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-280/AK-2002-original-4.jpg",
+    "source": "V2 Goose 1287 - (AK-2002) - StickyBack Sorbent Original Images (AK2002VerticalFoldOver.jpg)",
+    "what it shows": "StickyBack sorbent roll (grey, adhesive back): standing roll with the top layer folded down to show the back",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-280/AK-2002-final-1.jpg",
+    "source": "V2 Goose 1287 - (AK-2002) - StickyBack Sorbent Final 1000 px (AK-2002 vertical.jpg)",
+    "what it shows": "StickyBack sorbent roll (grey, adhesive back): standing roll with the top layer folded down to show the back",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-280/AK-2002-final-2.jpg",
+    "source": "V2 Goose 1287 - (AK-2002) - StickyBack Sorbent Final 1000 px (AK-2002 roll.jpg)",
+    "what it shows": "StickyBack sorbent roll (grey, adhesive back): roll partly unrolled in front",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-280/AK-2002-final-3.jpg",
+    "source": "V2 Goose 1287 - (AK-2002) - StickyBack Sorbent Final 1000 px (AK-2002 spill.jpg)",
+    "what it shows": "StickyBack sorbent roll (grey, adhesive back): oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-280/AK-2002-final-4.jpg",
+    "source": "V2 Goose 1287 - (AK-2002) - StickyBack Sorbent Final 1000 px (AK-2002.jpg)",
+    "what it shows": "StickyBack sorbent roll (grey, adhesive back): product view",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   }
+  ],
+  "W-401": [
+   {
+    "path": "/home/claude/sorbents/media/W-401/store-stickyback-leakproof-universal-absorbent-mats-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3257-Perf-min.jpg?v=1710358014",
+    "what it shows": "Surgical mat corner peeled to show silver adhesive backing",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-401/store-stickyback-leakproof-universal-absorbent-mats-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3257-FoldOver-min.jpg?v=1710358014",
+    "what it shows": "Surgical mat corner peeled showing foil-like backing",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-401/store-stickyback-leakproof-universal-absorbent-mats-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3257-Detail-min.jpg?v=1710358014",
+    "what it shows": "Close-up of perforated surface of surgical mat",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-401/store-stickyback-leakproof-universal-absorbent-mats-04.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3257-Roll-min.jpg?v=1710358001",
+    "what it shows": "Surgical mat rolled and unrolled on grey ground",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-401/store-stickyback-leakproof-universal-absorbent-mats-05.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3257-WaterSpill2-min.jpg?v=1710357999",
+    "what it shows": "Water pour onto perforated surgical mat",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-401/store-stickyback-leakproof-universal-absorbent-mats-06.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3257-WaterSpill-min.jpg?v=1710358000",
+    "what it shows": "Water pour onto perforated surgical mat, dark liquid ring",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-original-1.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Original Images (AK3257Roll.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): roll partly unrolled in front",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-original-2.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Original Images (AK3257Perf.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): close-up of the perforation/dimple pattern",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-original-3.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Original Images (AK3257WaterSpill2.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): water being poured onto the mat (second angle)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-original-4.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Original Images (AK3257Detail.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): close-up of the surface texture",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-original-5.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Original Images (AK3257FoldOver.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): corner folded over to show the back side",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-original-6.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Original Images (AK3257WaterSpill.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): water being poured onto the mat",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-final-1.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Final 1000 px (AK-3257-Roll.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): roll partly unrolled in front",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-final-2.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Final 1000 px (AK-3257-WaterSpill2.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): water being poured onto the mat (second angle)",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-final-3.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Final 1000 px (AK-3257-WaterSpill.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): water being poured onto the mat",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-final-4.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Final 1000 px (AK-3257-FoldOver.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): corner folded over to show the back side",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-final-5.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Final 1000 px (AK-3257-Detail.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): close-up of the surface texture",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-401/AK-3257-final-6.jpg",
+    "source": "V2 Goose 1670 - (AK-3257) - StickyBack Universal Absorbent Mats 31\" x 50' Final 1000 px (AK-3257-Perf.jpg)",
+    "what it shows": "StickyBack Universal mat 31\" x 50' (grey, foil/adhesive back): close-up of the perforation/dimple pattern",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   }
+  ],
+  "W-649": [],
+  "W-281": [
+   {
+    "path": "/home/claude/sorbents/media/W-281/W-281-oil-pour.jpg",
+    "source": "drive:1dIetIqWfhs2BD8kDBcVN_Ot5lYM9P8ar",
+    "what it shows": "Black oil pouring onto dark top of track mat",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/W-281-track-mat-19in-foldover-corner.jpg",
+    "source": "drive:1I3l9ZY7-llDJTxYithWpopHSiIz5ZisA",
+    "what it shows": "Track mat (AK-1831, 19 in) corner folded to show white perforated underside",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/W-281-track-mat-19in-roll-standing.jpg",
+    "source": "drive:1xPE9PtkPxOl3gSeSbvUkAWPoOtDBAmkQ",
+    "what it shows": "Track mat (AK-1831, 19 in) roll standing with corner folded back to dark top",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/W-281-track-mat-19in-roll-unrolled.jpg",
+    "source": "drive:189qDauBf74gk2Tvgy5HvWbDjEkGNHoMl",
+    "what it shows": "Track mat (AK-1831, 19 in) roll lying with dark top unrolled",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/W-281-track-mat-29in-roll-standing.jpg",
+    "source": "drive:1iraD5yP_31JhAm0OdtDoVffJyrjkmOd_",
+    "what it shows": "Track mat (AK-1730, 29 in) roll standing with corner folded back to dark top",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/W-281-track-mat-29in-roll-unrolled.jpg",
+    "source": "drive:1AhTrM7alwn1cBA-kbmo7VABzvnZfav_V",
+    "what it shows": "Track mat (AK-1730, 29 in) roll lying, white perforated side out, dark top unrolled",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/store-rail-road-track-oil-absorbent-mats-buy-in-bulk-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1831spillmin_286a1446-18e3-455f-a405-f50f8d85e8f0.jpg?v=1636607452",
+    "what it shows": "Oil pour onto dark top of track mat",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/store-rail-road-track-oil-absorbent-mats-buy-in-bulk-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1831foldmin_c6fb6737-2b85-42c5-acc6-c46b4dde467c.jpg?v=1636607452",
+    "what it shows": "Track mat corner folded to show white perforated underside",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/store-rail-road-track-oil-absorbent-mats-buy-in-bulk-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1730verticalmin_97d62f4e-69cd-4574-b660-3d9b2481542e.jpg?v=1636607452",
+    "what it shows": "Track mat roll standing with corner folded back to dark top",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/store-rail-road-track-oil-absorbent-mats-buy-in-bulk-04.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1730rollmin_e2694ed8-1245-4e65-a9a6-b5088b71b5fb.jpg?v=1636607452",
+    "what it shows": "Track mat roll lying and unrolled, white perforated side out",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/store-rail-road-track-oil-absorbent-mats-buy-in-bulk-05.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1831verticalmin_aa404232-9924-4c5e-a8dd-31183d68ae34.jpg?v=1636607452",
+    "what it shows": "Wider track mat roll standing with corner folded back",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/store-railroad-mat-track-rug-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1831spillmin.jpg?v=1631390310",
+    "what it shows": "Oil pour onto dark top of track mat",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/store-railroad-mat-track-rug-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1831foldmin.jpg?v=1631390310",
+    "what it shows": "Track mat corner folded to show white perforated underside",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/store-railroad-mat-track-rug-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1730verticalmin.jpg?v=1631390310",
+    "what it shows": "Track mat roll standing with corner folded back to dark top",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/store-railroad-mat-track-rug-04.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1730rollmin.jpg?v=1631390310",
+    "what it shows": "Track mat roll lying and unrolled, white perforated side out",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-281/store-railroad-mat-track-rug-05.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/products/AK-1831verticalmin.jpg?v=1631390310",
+    "what it shows": "Wider track mat roll standing with corner folded back",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1831-original-1.jpg",
+    "source": "V2 Goose 1291 - (AK-1831) - Universal Sorbent, Washable Spill Mat Original Images (AK1831Spill.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1831-original-2.jpg",
+    "source": "V2 Goose 1291 - (AK-1831) - Universal Sorbent, Washable Spill Mat Original Images (AK1831FoldOver.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): corner folded over to show the back side",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1831-original-3.jpg",
+    "source": "V2 Goose 1291 - (AK-1831) - Universal Sorbent, Washable Spill Mat Original Images (AK1831Roll.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): roll partly unrolled in front",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1831-original-4.jpg",
+    "source": "V2 Goose 1291 - (AK-1831) - Universal Sorbent, Washable Spill Mat Original Images (AK1831VerticalFoldOver.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): standing roll with the top layer folded down to show the back",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1831-final-1.jpg",
+    "source": "V2 Goose 1291 - (AK-1831) - Universal Sorbent, Washable Spill Mat Final 1000 px (AK-1831 vertical.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): standing roll with the top layer folded down to show the back",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1831-final-2.jpg",
+    "source": "V2 Goose 1291 - (AK-1831) - Universal Sorbent, Washable Spill Mat Final 1000 px (AK-1831 roll.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): roll partly unrolled in front",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1831-final-3.jpg",
+    "source": "V2 Goose 1291 - (AK-1831) - Universal Sorbent, Washable Spill Mat Final 1000 px (AK-1831 spill.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1831-final-4.jpg",
+    "source": "V2 Goose 1291 - (AK-1831) - Universal Sorbent, Washable Spill Mat Final 1000 px (AK-1831 fold.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): corner folded over to show the back side",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1730-original-1.jpg",
+    "source": "V2 Goose 1292 - (AK-1730) - Universal Sorbent, Washable Spill Mat Original Images (AK1730VerticalFoldOver.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): standing roll with the top layer folded down to show the black back",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1730-original-2.jpg",
+    "source": "V2 Goose 1292 - (AK-1730) - Universal Sorbent, Washable Spill Mat Original Images (AK1730Roll.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): roll partly unrolled in front",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1730-final-1.jpg",
+    "source": "V2 Goose 1292 - (AK-1730) - Universal Sorbent, Washable Spill Mat Final 1000 px (AK-1730 roll.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): roll partly unrolled in front",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-281/AK-1730-final-2.jpg",
+    "source": "V2 Goose 1292 - (AK-1730) - Universal Sorbent, Washable Spill Mat Final 1000 px (AK-1730 vertical.jpg)",
+    "what it shows": "Ultra Heavy Duty barrier roll (white top, black barrier side): standing roll with the top layer folded down to show the black back",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   }
+  ],
+  "W-490": [],
+  "W-393": [
+   {
+    "path": "/home/claude/sorbents/media/W-393/W-393-foldover-corner.jpg",
+    "source": "drive:1Mrj0f80R9l2mDxCIIgtMBpsTLdk6VjVv",
+    "what it shows": "Grey meltblown sheet with corner folded over (AK-3234)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/W-393-meltblown-perforation-corner.jpg",
+    "source": "drive:11SlSzij46zBGC3BypyBRx4awIOZFXEUK",
+    "what it shows": "Grey meltblown sheet with corner peeled and perforated edge (AK-3233)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/W-393-meltblown-surface-detail.jpg",
+    "source": "drive:1gSbJeXSakSo7R6wuXJXGB_9UkzVYy08f",
+    "what it shows": "Close-up of perforated grey meltblown surface (AK-3233)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/W-393-oil-pour.jpg",
+    "source": "drive:16XNlikHnt33gBCD3m4lykplbROfcMqtH",
+    "what it shows": "Oil pouring onto grey meltblown (AK-3233)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/W-393-pads-pile.jpg",
+    "source": "drive:1tS_-qzuyFlpgCPS0hNagYXdbZbmsaKI9",
+    "what it shows": "Pile of grey meltblown pads on grey studio ground (AK-3233)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/W-393-roll-lying.jpg",
+    "source": "drive:1qcIxHevwQm_e_rtCGZ8oc6s-UuMyo_xQ",
+    "what it shows": "Grey meltblown roll lying with a length unrolled (AK-3234)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/W-393-roll-standing.jpg",
+    "source": "drive:1gFIfjGajfr5Mwe-bMlUzzKJi0Ihs8XJB",
+    "what it shows": "Grey meltblown roll standing with sheet draped (AK-3234)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3234-StandingRoll-min.jpg?v=1710358135",
+    "what it shows": "Meltblown grey roll standing, corner peeled back",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3234-Detail-min.jpg?v=1710358135",
+    "what it shows": "Close-up of the perforated meltblown surface",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3234-FoldOver-min.jpg?v=1710358135",
+    "what it shows": "Corner fold of perforated grey meltblown sheet",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-04.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3234-LyingRoll-min.jpg?v=1710358135",
+    "what it shows": "Grey meltblown roll lying, unrolled",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-05.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3234-OilSpill-min.jpg?v=1710358135",
+    "what it shows": "Oil pour soaking into grey meltblown",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-06.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3234-WaterSpill-min.jpg?v=1710358130",
+    "what it shows": "Water pour onto grey meltblown",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-07.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3235-Detail-min.jpg?v=1710358170",
+    "what it shows": "Close-up of perforation pattern on grey meltblown",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-08.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3235-FoldOver-min.jpg?v=1710358169",
+    "what it shows": "Grey meltblown sheet with corner peeled, two-panel perforation",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-09.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3235-LyingRoll-min.jpg?v=1710358171",
+    "what it shows": "Grey meltblown roll lying and unrolled with perforation lines",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-10.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3235-OilSpill-min.jpg?v=1710358171",
+    "what it shows": "Oil pour soaking into grey meltblown",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-11.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3235-Perf-min.jpg?v=1710358172",
+    "what it shows": "Grey meltblown sheet with corner peeled back and torn-off strip",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-12.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3235-StandingRoll-min.jpg?v=1710358173",
+    "what it shows": "Grey meltblown roll standing, corner unrolled",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-rolls-13.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3235-WaterSpill-min.jpg?v=1710358173",
+    "what it shows": "Water pour splashing onto grey meltblown",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-pads-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3233-Pile-min.jpg?v=1710358065",
+    "what it shows": "Stack of grey meltblown pads",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-pads-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3233-Detail-min.jpg?v=1710358065",
+    "what it shows": "Close-up of perforated meltblown surface",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-pads-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3233-OilSpill-min.jpg?v=1710358065",
+    "what it shows": "Oil pour soaking into grey meltblown",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-pads-04.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3233-Perf-min.jpg?v=1710358065",
+    "what it shows": "Grey meltblown sheet with corner peeled back",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-393/store-universal-fine-fiber-pads-05.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3233-WaterSpill-min.jpg?v=1710358060",
+    "what it shows": "Water pour splashing onto grey meltblown",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-original-1.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Original Images (AK3235OilSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-original-2.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Original Images (AK3235Perf.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: close-up of the perforation/dimple pattern",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-original-3.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Original Images (AK3235StandingRoll.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: roll standing upright with corner folded",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-original-4.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Original Images (AK3235Detail.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: close-up of the surface texture",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-original-5.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Original Images (AK3235FoldOver.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: corner folded over to show the back side",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-original-6.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Original Images (AK3235LyingRoll.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: roll lying on its side, unrolled in front",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-original-7.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Original Images (AK3235WaterSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-final-1.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Final 1000 px (AK-3235-StandingRoll.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: roll standing upright with corner folded",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-final-2.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Final 1000 px (AK-3235-LyingRoll.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: roll lying on its side, unrolled in front",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-final-3.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Final 1000 px (AK-3235-WaterSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-final-4.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Final 1000 px (AK-3235-FoldOver.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: corner folded over to show the back side",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-final-5.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Final 1000 px (AK-3235-Detail.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: close-up of the surface texture",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-final-6.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Final 1000 px (AK-3235-OilSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3235-final-7.jpg",
+    "source": "V2 Goose 1663 - (AK-3235) - Meltblown Sorbent Final 1000 px (AK-3235-Perf.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: close-up of the perforation/dimple pattern",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-original-1.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Original Images (AK3234OilSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-original-2.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Original Images (AK3234StandingRoll.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: roll standing upright with corner folded",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-original-3.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Original Images (AK3234WaterSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-original-4.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Original Images (AK3234Detail.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: close-up of the surface texture",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-original-5.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Original Images (AK3234FoldOver.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: corner folded over to show the back side",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-original-6.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Original Images (AK3234LyingRoll.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: roll lying on its side, unrolled in front",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-final-1.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Final 1000 px (AK-3234-StandingRoll.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: roll standing upright with corner folded",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-final-2.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Final 1000 px (AK-3234-LyingRoll.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: roll lying on its side, unrolled in front",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-final-3.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Final 1000 px (AK-3234-WaterSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-final-4.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Final 1000 px (AK-3234-FoldOver.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: corner folded over to show the back side",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-final-5.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Final 1000 px (AK-3234-OilSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3234-final-6.jpg",
+    "source": "V2 Goose 1662 - (AK-3234) - Meltblown Sorbent Final 1000 px (AK-3234-Detail.jpg)",
+    "what it shows": "Meltblown grey dimpled roll: close-up of the surface texture",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3233-original-1.jpg",
+    "source": "V2 Goose 1661 - (AK-3233) - Meltblown Sorbent Original Images (AK3233WaterSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled pads: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3233-original-2.jpg",
+    "source": "V2 Goose 1661 - (AK-3233) - Meltblown Sorbent Original Images (AK3233Detail.jpg)",
+    "what it shows": "Meltblown grey dimpled pads: close-up of the surface texture",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3233-original-3.jpg",
+    "source": "V2 Goose 1661 - (AK-3233) - Meltblown Sorbent Original Images (AK3233OilSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled pads: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3233-original-4.jpg",
+    "source": "V2 Goose 1661 - (AK-3233) - Meltblown Sorbent Original Images (AK3233Perf.jpg)",
+    "what it shows": "Meltblown grey dimpled pads: close-up of the perforation/dimple pattern",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3233-original-5.jpg",
+    "source": "V2 Goose 1661 - (AK-3233) - Meltblown Sorbent Original Images (AK3233Pile.jpg)",
+    "what it shows": "Meltblown grey dimpled pads: pile of pads",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3233-final-1.jpg",
+    "source": "V2 Goose 1661 - (AK-3233) - Meltblown Sorbent Final 1000 px (AK-3233-Pile.jpg)",
+    "what it shows": "Meltblown grey dimpled pads: pile of pads",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3233-final-2.jpg",
+    "source": "V2 Goose 1661 - (AK-3233) - Meltblown Sorbent Final 1000 px (AK-3233-OilSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled pads: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3233-final-3.jpg",
+    "source": "V2 Goose 1661 - (AK-3233) - Meltblown Sorbent Final 1000 px (AK-3233-WaterSpill.jpg)",
+    "what it shows": "Meltblown grey dimpled pads: oil being poured onto the mat and soaking in",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3233-final-4.jpg",
+    "source": "V2 Goose 1661 - (AK-3233) - Meltblown Sorbent Final 1000 px (AK-3233-Perf.jpg)",
+    "what it shows": "Meltblown grey dimpled pads: close-up of the perforation/dimple pattern",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   },
+   {
+    "path": "/home/claude/sorbents/media/goose/W-393/AK-3233-final-5.jpg",
+    "source": "V2 Goose 1661 - (AK-3233) - Meltblown Sorbent Final 1000 px (AK-3233-Detail.jpg)",
+    "what it shows": "Meltblown grey dimpled pads: close-up of the surface texture",
+    "badges_or_logos_burned_in": "SupAbsorb Tech logo bottom right"
+   }
+  ],
+  "W-618": [],
+  "W-445": [
+   {
+    "path": "/home/claude/sorbents/media/W-445/W-445-oil-only-pads-stack.jpg",
+    "source": "drive:1hX1L0WpoZPT5cPA44lw6JMJsUTPUPMwZ",
+    "what it shows": "Stack of white oil-only pads on white (small, 300 px)",
+    "badges_or_logos_burned_in": false
+   }
+  ],
+  "W-446": [
+   {
+    "path": "/home/claude/sorbents/media/W-446/W-446-hazmat-pads-stack.jpg",
+    "source": "drive:1LSwedCwEAkf4h0MnhbjGOZcv_WrOgMl7",
+    "what it shows": "Stack of yellow hazmat pads on white (small, 300 px)",
+    "badges_or_logos_burned_in": false
+   }
+  ],
+  "W-431": [
+   {
+    "path": "/home/claude/sorbents/media/W-431/store-bio-based-sorbent-socks-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/AK-3309.jpg?v=1736300563",
+    "what it shows": "Grey sorbent socks coiled on white, large SupAbsorb logo",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-431/store-bio-based-sorbent-socks-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/SupAbsorb_Tech_corncob_main_7af453d2-3a24-4e01-a29b-3eb612f49279.jpg?v=1737684656",
+    "what it shows": "Corn cob sorbent socks coiled on white, no logo (clean); shown on the bio-based socks listing",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-431/store-bio-based-sorbent-socks-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/SupAbsorb_Tech_corncob1_4dba2d0b-74c9-431e-9500-482a4581e415.jpg?v=1737684662",
+    "what it shows": "Collage banner: corn cob granules and sock, SupAbsorb logo, Amazon/eBay marks and website URL; on the bio-based socks listing",
+    "badges_or_logos_burned_in": true
+   }
+  ],
+  "W-394": [
+   {
+    "path": "/home/claude/sorbents/media/W-394/W-394-corncob-socks-supabsorb-printed.webp",
+    "source": "drive:1WYY68wqSgTxHrG8_zi7RrJjvnTzIFDeC",
+    "what it shows": "Corn cob sorbent socks coiled on white; SupAbsorb Tech name printed along the sock sleeves",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-394/W-394-socks-competitor-comparison-sample.jpg",
+    "source": "drive:1UGoZGcTnysH37F2AfX_kE6NSyOZfAfRO",
+    "what it shows": "NOT USABLE: four socks with handwritten fill-weight notes, competitors' marks visible (PIG Original, SPC SlikWik); an internal comparison snapshot",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-394/store-biodegradable-corn-cob-sorbents-01.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/SupAbsorb_Tech_corncob.jpg?v=1737684555",
+    "what it shows": "Corn cob sorbent socks coiled on white, SupAbsorb logo corner",
+    "badges_or_logos_burned_in": true
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-394/store-biodegradable-corn-cob-sorbents-02.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/SupAbsorb_Tech_corncob_main.jpg?v=1737684562",
+    "what it shows": "Corn cob sorbent socks coiled on white, no logo (clean)",
+    "badges_or_logos_burned_in": false
+   },
+   {
+    "path": "/home/claude/sorbents/media/W-394/store-biodegradable-corn-cob-sorbents-03.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0583/6046/3550/files/SupAbsorb_Tech_corncob1.jpg?v=1737684568",
+    "what it shows": "Collage banner: corn cob granules and sock, SupAbsorb logo, Amazon/eBay marks and website URL",
+    "badges_or_logos_burned_in": true
+   }
+  ],
+  "W-713": [],
+  "W-428": []
+ }
+}

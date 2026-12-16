@@ -1,0 +1,414 @@
+{
+ "W-280": {
+  "matched": true,
+  "product_id": "gid://shopify/Product/6643722322054",
+  "title": "StickyBack Anti-Slip Absorbent Mats (W-280)",
+  "handle": "sticky-back",
+  "url": "https://wazoodle.com/products/sticky-back",
+  "status": "active",
+  "vendor": "SupAbsorb Tech",
+  "image": "https://cdn.shopify.com/s/files/1/0281/0583/4630/products/AK-2002spillmin.jpg?v=1667825692",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/39582058348678",
+    "title": "30\" x 100' Roll",
+    "sku": "AK-1746-Roll",
+    "price": "138.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/sticky-back?variant=39582058348678"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39582058315910",
+    "title": "30\" x 50' Roll",
+    "sku": "AK-1750-Roll",
+    "price": "80.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/sticky-back?variant=39582058315910"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39582058414214",
+    "title": "36\u201d x 100\u2019 Roll",
+    "sku": "AK-2002-Roll",
+    "price": "164.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/sticky-back?variant=39582058414214"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39582058381446",
+    "title": "36\" x 50' Roll",
+    "sku": "AK-2053-Roll",
+    "price": "95.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/sticky-back?variant=39582058381446"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/41629902766214",
+    "title": "6\u201d x 100\u2019 Roll",
+    "sku": "AK-3333-Roll",
+    "price": "28.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/sticky-back?variant=41629902766214"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/41629906731142",
+    "title": "3\u201d x 50\u2019 Roll",
+    "sku": "AK-3334-Roll",
+    "price": "10.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/sticky-back?variant=41629906731142"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39582058283142",
+    "title": "StickyBack Mat Sample",
+    "sku": "SB-Sample",
+    "price": "5.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/sticky-back?variant=39582058283142"
+   }
+  ]
+ },
+ "W-278": {
+  "matched": true,
+  "product_id": "gid://shopify/Product/6643722420358",
+  "title": "Rag Rug Industrial Absorbent Mats (W-278)",
+  "handle": "ragrug",
+  "url": "https://wazoodle.com/products/ragrug",
+  "status": "active",
+  "vendor": "SupAbsorb Tech",
+  "image": "https://cdn.shopify.com/s/files/1/0281/0583/4630/products/AK-1690spillmin.jpg?v=1667825697",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/39582058578054",
+    "title": "36\" x 150' Roll",
+    "sku": "AK-1690-Roll",
+    "price": "66.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39582058578054"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917776306310",
+    "title": "27\" x 150' Roll",
+    "sku": "AK-1691-Roll",
+    "price": "57.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39917776306310"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917776273542",
+    "title": "24\" x 150' Roll",
+    "sku": "AK-1692-Roll",
+    "price": "51.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39917776273542"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917776339078",
+    "title": "54\" x 150' Roll",
+    "sku": "AK-1693-Roll",
+    "price": "105.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39917776339078"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917776240774",
+    "title": "18\" x 150' Roll",
+    "sku": "AK-1694-Roll",
+    "price": "76.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39917776240774"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917776437382",
+    "title": "18\" x 55\" x 50 Piece Bag",
+    "sku": "AK-1695-Roll",
+    "price": "87.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39917776437382"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917776371846",
+    "title": "18\" x 18\" x 50 Piece Bag",
+    "sku": "AK-1696-Roll",
+    "price": "27.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39917776371846"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917776470150",
+    "title": "36\" x 36\" x 50 Piece Bag",
+    "sku": "AK-1697-Roll",
+    "price": "113.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39917776470150"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917776404614",
+    "title": "18\" x 18\" x 100 Piece Bag",
+    "sku": "AK-2001-Roll",
+    "price": "54.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39917776404614"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917776502918",
+    "title": "41\" x 82\" x 75 Piece Bag",
+    "sku": "AK-2991-Roll",
+    "price": "320.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39917776502918"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/41629888020614",
+    "title": "18\" x 50' Roll",
+    "sku": "AK-3331-Roll",
+    "price": "26.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=41629888020614"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39582058545286",
+    "title": "Rag Rug Sample",
+    "sku": "RR-Sample",
+    "price": "5.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/ragrug?variant=39582058545286"
+   }
+  ]
+ },
+ "W-282": {
+  "matched": true,
+  "product_id": "gid://shopify/Product/6643722518662",
+  "title": "BSM Barrier Spill Absorbent Mats (W-282)",
+  "handle": "spill-matting-w-barrier",
+  "url": "https://wazoodle.com/products/spill-matting-w-barrier",
+  "status": "active",
+  "vendor": "SupAbsorb Tech",
+  "image": "https://cdn.shopify.com/s/files/1/0281/0583/4630/products/AK-1897spillmin.jpg?v=1635529195",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/41629897425030",
+    "title": "19\" x 50' Roll",
+    "sku": "AK-3332-Roll",
+    "price": "31.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/spill-matting-w-barrier?variant=41629897425030"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/41158995312774",
+    "title": "36\" x 50' Roll",
+    "sku": "AK-3294-Roll",
+    "price": "57.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/spill-matting-w-barrier?variant=41158995312774"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/40894025662598",
+    "title": "34\" x 100' Roll",
+    "sku": "AK-3263-Roll",
+    "price": "94.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/spill-matting-w-barrier?variant=40894025662598"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39582058741894",
+    "title": "36\" x 100' Roll",
+    "sku": "AK-1700-Roll",
+    "price": "99.50",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/spill-matting-w-barrier?variant=39582058741894"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39582058676358",
+    "title": "Barrier Spill Mats Sample",
+    "sku": "BSM-Sample",
+    "price": "5.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/spill-matting-w-barrier?variant=39582058676358"
+   }
+  ]
+ },
+ "W-281": {
+  "matched": true,
+  "product_id": "gid://shopify/Product/6643722682502",
+  "title": "Ultra Heavy Duty Oil Absorbent Barrier Mats (W-281)",
+  "handle": "railroad-mat-track-rug",
+  "url": "https://wazoodle.com/products/railroad-mat-track-rug",
+  "status": "active",
+  "vendor": "SupAbsorb Tech",
+  "image": "https://cdn.shopify.com/s/files/1/0281/0583/4630/products/AK-1831spillmin.jpg?v=1667825703",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/39582058905734",
+    "title": "TM58-80 - 58\" x 80' Roll",
+    "sku": "AK-1728-Roll",
+    "price": "329.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/railroad-mat-track-rug?variant=39582058905734"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39582058872966",
+    "title": "TM29-80 - 29\" x 80' Roll",
+    "sku": "AK-1730-Roll",
+    "price": "192.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/railroad-mat-track-rug?variant=39582058872966"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39582058840198",
+    "title": "TM19-80 - 19\" x 80' Roll",
+    "sku": "AK-1831-Roll",
+    "price": "124.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/railroad-mat-track-rug?variant=39582058840198"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917628162182",
+    "title": "TM19-48 - 19\" x 48' Roll",
+    "sku": "AK-3123-Roll",
+    "price": "75.50",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/railroad-mat-track-rug?variant=39917628162182"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39917628653702",
+    "title": "TM19-60 - 19\" x 60' Roll",
+    "sku": "AK-3124-Roll",
+    "price": "94.50",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/railroad-mat-track-rug?variant=39917628653702"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/41629913219206",
+    "title": "TM5-80 - 5\" x 80' Roll",
+    "sku": "AK-3335-Roll",
+    "price": "30.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/railroad-mat-track-rug?variant=41629913219206"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/39582058807430",
+    "title": "Ultra HD Barrier Mat Sample",
+    "sku": "TM-Sample",
+    "price": "5.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/railroad-mat-track-rug?variant=39582058807430"
+   }
+  ]
+ },
+ "W-393": {
+  "matched": true,
+  "product_id": "gid://shopify/Product/7027515064454",
+  "title": "Universal Meltblown Polypropylene Absorbent Mats (W-393)",
+  "handle": "universal-absorbent-fine-fiber",
+  "url": "https://wazoodle.com/products/universal-absorbent-fine-fiber",
+  "status": "active",
+  "vendor": "SupAbsorb Tech",
+  "image": "https://cdn.shopify.com/s/files/1/0281/0583/4630/files/AK-3234-OilSpill-min.jpg?v=1710366260",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/40661361885318",
+    "title": "15\" x 18\" - 100 Pads Box",
+    "sku": "AK-3233-Roll",
+    "price": "80.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/universal-absorbent-fine-fiber?variant=40661361885318"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/40661361819782",
+    "title": "30\" x 150' Roll",
+    "sku": "AK-3234-Roll",
+    "price": "108.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/universal-absorbent-fine-fiber?variant=40661361819782"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/40661361852550",
+    "title": "15\" x 150' Roll",
+    "sku": "AK-3235-Roll",
+    "price": "62.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/universal-absorbent-fine-fiber?variant=40661361852550"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/40893934108806",
+    "title": "15\" x 19\" - 100 Pads Box",
+    "sku": "AK-3297-Roll",
+    "price": "85.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/universal-absorbent-fine-fiber?variant=40893934108806"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/40661361787014",
+    "title": "Sample",
+    "sku": "UA-Sample",
+    "price": "5.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/universal-absorbent-fine-fiber?variant=40661361787014"
+   }
+  ]
+ },
+ "W-401": {
+  "matched": true,
+  "product_id": "gid://shopify/Product/7027599212678",
+  "title": "StickyBack Leakproof Universal Absorbent Mats (W-401)",
+  "handle": "stickyback-leakproof-absorbent-surgical-mats",
+  "url": "https://wazoodle.com/products/stickyback-leakproof-absorbent-surgical-mats",
+  "status": "active",
+  "vendor": "SupAbsorb Tech",
+  "image": "https://cdn.shopify.com/s/files/1/0281/0583/4630/files/AK-3257-Perf-min.jpg?v=1713804870",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/40661397241990",
+    "title": "31\" x 50' Roll",
+    "sku": "AK-3257-Roll",
+    "price": "150.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/stickyback-leakproof-absorbent-surgical-mats?variant=40661397241990"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/40661397209222",
+    "title": "Sample",
+    "sku": "SLB-Sample",
+    "price": "5.00",
+    "compareAtPrice": null,
+    "url": "https://wazoodle.com/products/stickyback-leakproof-absorbent-surgical-mats?variant=40661397209222"
+   }
+  ]
+ },
+ "W-394": {
+  "matched": false,
+  "note": "No Wazoodle product found by W-number, SKU or title keyword (checked 16 Dec 2026)"
+ },
+ "W-428": {
+  "matched": false,
+  "note": "No Wazoodle product found by W-number, SKU or title keyword (checked 16 Dec 2026)"
+ },
+ "W-430/431": {
+  "matched": false,
+  "note": "No Wazoodle product found by W-number, SKU or title keyword (checked 16 Dec 2026)"
+ },
+ "W-445": {
+  "matched": false,
+  "note": "No Wazoodle product found by W-number, SKU or title keyword (checked 16 Dec 2026)"
+ },
+ "W-446": {
+  "matched": false,
+  "note": "No Wazoodle product found by W-number, SKU or title keyword (checked 16 Dec 2026)"
+ },
+ "W-490": {
+  "matched": false,
+  "note": "No Wazoodle product found by W-number, SKU or title keyword (checked 16 Dec 2026)"
+ },
+ "W-618": {
+  "matched": false,
+  "note": "No Wazoodle product found by W-number, SKU or title keyword (checked 16 Dec 2026)"
+ },
+ "W-649": {
+  "matched": false,
+  "note": "No Wazoodle product found by W-number, SKU or title keyword (checked 16 Dec 2026)"
+ },
+ "W-713": {
+  "matched": false,
+  "note": "No Wazoodle product found by W-number, SKU or title keyword (checked 16 Dec 2026)"
+ }
+}

@@ -1,0 +1,988 @@
+[
+ {
+  "id": "rec04SmyJXPqnRw2I",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Certificate",
+   "Notes": "File not uploaded (File left empty). Drive id 14y6TKJmIC823dh7wup_za9QwCDTRbLDe, modified 2019-11-12. Lab report on a competitor's mat; competitor data, internal.",
+   "Document": "261731-Phillips Roll Chair-CP.pdf"
+  }
+ },
+ {
+  "id": "rec10J2g3DovQs2OT",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1jmqqR32N433HYKdp8YyIc74lLTf36CgT, modified 2023-01-18. 30 x 150 ft roll, 8.8 oz, 50.5 gal +/- 7 per roll. No prices. Relabel under SupAbsorb at upload.",
+   "Document": "AK-3234.docx"
+  }
+ },
+ {
+  "id": "rec1OfLf0NBWNuIaT",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Certificate",
+   "Notes": "File not uploaded (File left empty). Drive id 1LL7vCewZsw1nYPJ-9hMbrqpwrrZFZgw0, modified 2019-11-12. Lab report on a competitor's mat (test 0261731, kind Certificate = nearest option). Competitor data, never faces out; no product link.",
+   "Document": "261731-Surface Flammability-CP.pdf"
+  }
+ },
+ {
+  "id": "rec1QI69ZlHMatzxk",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "rech9CgNLP42hoOQS"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1yzJ6vqzuBZxPY42plgXaoS7-AE5CXhC8, modified 2026-04-02. INTERNAL PRICING: prices present. AK-3454: 11 gal per box of 100, 14.46 oz per pad.",
+   "Document": "LITE Universal Absorbent Fine Fiber Pads.docx"
+  }
+ },
+ {
+  "id": "rec1XbHwvIrigdtTI",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recJtY9cgOV7fWMYi"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 10XP8U0ozTeatt9I0keQ5qxcFSfbyLZWD, modified 2025-02-20. AK-3328 Universal Absorbent Barrier Mat (green, 30 x 50 ft, healthcare, brand BSM). INTERNAL PRICING: prices present in the file. Linked to W-428 provisionally: whether W-428 is this mat is open with Sid.",
+   "Document": "Universal Absorbemt Mat W_ Barrier.docx"
+  }
+ },
+ {
+  "id": "rec1fFcIMhyeWtjVt",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1x8141zS3ZB__r6r61AfPavywAXTYD8eT, modified 2023-01-05 (identical copy 17uuCRJH9JyxpuMT3f_DgSndCFogSZvMe). Supplier data sheet, 15 x 150 ft roll, 29.6 gal; internal.",
+   "Document": "GFMF150S-1-PDS.pdf"
+  }
+ },
+ {
+  "id": "rec2cb7k2B3CITjbz",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recoOv1UC8HZXs9Iy",
+    "recAymExHeVvF2nbh",
+    "recSrauz5cIj5WhEu",
+    "recIejFJkP19HzhNs",
+    "recHBMxoHxfsaPEbG",
+    "rec6bhSX7Y26KJTfa",
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Kind": "Catalog",
+   "Notes": "File not uploaded. Drive id 1OjlhTAbX-d5kwRNcmsiOU_gUsB1NC-hM, modified 2024-03-18. Re-sort 16 Dec (was Internal): Internal: true duplicate, superseded 7-product list. Kept twin: Sorbents Cover Sheet on SupAbsorb Header.docx (rec2j0cxWO6DNhbMz).",
+   "Document": "Sorbents Cover Sheet on AKAS Header.docx"
+  }
+ },
+ {
+  "id": "rec2hglWlG0A3nV7R",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "SDS",
+   "Notes": "File not uploaded. Drive id 1VB9P-BzqpXeIYBRHn-XQxnOx2QA3f0pX, modified 2019-06-28. Re-sort 16 Dec (was Needs ruling): Fix at upload: retitle 'SDS, SupAbsorb StickyBack coating (revision 06/20/2016)', not 'GripSorb'; state on the cover line that the physical data describe the liquid latex coating, not the finished mat; replace the AKAS maker block with the SupAbsorb Tech block; keep 'non-hazardous (OSHA, DOT)' (Facts recoyIaOxTHbL6AQ0). Sid may refresh it, and a finished-mat SDS can replace it later.",
+   "Document": "SDS-AKAS GripSorb.docx"
+  }
+ },
+ {
+  "id": "rec2j0cxWO6DNhbMz",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recoOv1UC8HZXs9Iy",
+    "recAymExHeVvF2nbh",
+    "recSrauz5cIj5WhEu",
+    "rec3XHaImBqt3KiHs",
+    "recIejFJkP19HzhNs",
+    "recJJP6nT8MLuO9Ll",
+    "recfU84DZw2DOLQZ6",
+    "recFyToGpPI329qIN",
+    "rectNie5shg3gUnpq",
+    "recHBMxoHxfsaPEbG",
+    "rech9CgNLP42hoOQS",
+    "rec9oF9kbpZuCnJ6S",
+    "recJtY9cgOV7fWMYi",
+    "recdphwX1dNsSU6Z2",
+    "rec6bhSX7Y26KJTfa"
+   ],
+   "Kind": "Catalog",
+   "Notes": "File not uploaded. Drive id 1djnjiEu0o62Rh1Y8mqrLXy8TKyM_ZiS3, modified 2026-07-02. Re-sort 16 Dec (was Needs ruling): Fix at upload: reissue with the ruled names: W-431 as 'Sorbent Socks' (never bio-based), W-401 under its ruled Owl name (not 'Universal'); otherwise the July 2026 list of 15 plus custom stands.",
+   "Document": "Sorbents Cover Sheet on SupAbsorb Header.docx"
+  }
+ },
+ {
+  "id": "rec3lXixm1JRsGXWl",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1aKEwXtBvHrb0K1nUVKjkkFaYAkcxfpoj, modified 2023-01-05 (identical copy 1CJRkHDCbxYGEfjZpfRn1JDGcOSK2Ezus). Supplier product data sheet (MeltBlown Technologies, 4/29/2022) for the 15 x 18 pad; supplier name and warranty, so internal.",
+   "Document": "GFMFL100-PDS.pdf"
+  }
+ },
+ {
+  "id": "rec47aCzzCIsNjFSX",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "recoOv1UC8HZXs9Iy"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1mEKw-m9eVUpCpvdFdzFWBF-6md595LDd, modified 2026-04-01. Re-sort 16 Dec (was Needs ruling): Question for Sid: the Rag Rug's own sheet says Country of Origin USA, but the ruling puts Made in Canada on it. Which line stands? (Once settled, also at upload: give the 55 gal with its roll size, 36 x 150 ft per the spec; use the fibre line from the spec, not the cellulose / 100% reprocessed PP paragraph.)",
+   "Document": "Rag Rug Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "rec4J1fyelbb7dg0J",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recAymExHeVvF2nbh"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1sgZj0UbL5MCZQ2UG6p8OyUTQ8QcBikNL, modified 2022-09-12. Re-sort 16 Dec (was Needs ruling): Fix at upload: retitle 'Polypropylene resin chemical resistance (resin supplier reference data, 2005, ASTM D543)'; show as the resin's data, credited to the resin maker, never as a test of the mat; drop the BSM100 code.",
+   "Document": "BSM100 Chemical Resistance.pdf"
+  }
+ },
+ {
+  "id": "rec4oQYq5bXjpAhxy",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1YhdzH1v7PG1JXGfQ3h7y2QIxMXWBNlBY, modified 2024-03-05. Re-sort 16 Dec (was Needs ruling): Fix at upload: delete 'peels up without leaving a residue' (the 2019 roll-chair test shows about 10% adhesive transfer); swap the AKAS brand block for SupAbsorb Tech; keep 31 x 100 ft, 95 L, 51%+ recycled.",
+   "Document": "StickyBack Leakproof Surgical Mats-AKAS Brand.docx"
+  }
+ },
+ {
+  "id": "rec4z9zXJ0mGzADBM",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "recfU84DZw2DOLQZ6"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1dlM6uG-vCxew4FgUQbVFgsyi-PtZReMo, modified 2025-01-29. Re-sort 16 Dec (was Needs ruling): Question for Sid: what are the Hippo's own numbers (recycled content 65 or 90, weight 11-12 oz, adhesive or none)? This sheet, the hanger, the 90% write-up and the copied W-280 sheet all differ.",
+   "Document": "Hippo Mat.docx"
+  }
+ },
+ {
+  "id": "rec67KJlAksvUCnTl",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "rec6bhSX7Y26KJTfa"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1piJCyioMsjjrxzQpKNT4rpjI07MuTNAu, modified 2023-10-10. Re-sort 16 Dec (was Needs ruling): Fix at upload: delete 'biobased', 'biodegradable' and 'rapidly renewable' (no test; ruling); add an origin line only as ruled in Owl for W-394; refresh to the 2026 W-394 listing.",
+   "Document": "Corn Cob Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "rec6AoY5oA9s7Rp7j",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "rectNie5shg3gUnpq"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1Yh6pEqfyqV8Pve3rt1vKuQ8-O-fhhgwU, modified 2026-03-31; PDF twin 1wHOJzWf_neuoUYFh9Tb_cQAISo8WNaY6 (2026-04-02). Own facts only; carries the handling and disposal caution. 29.1 gal per box given without weight (heavy). No certifier wording.",
+   "Document": "Hazmat Absorbent Fine Fiber Pads Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "rec7kxG0iB7u6h4U8",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "rectNie5shg3gUnpq"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1HwiBauQDtMCXTGp-LFSy7WaQMOX9yFzw, modified 2025-09-19 (identical copy 1XAHTpUxIQzIvxlrPZQFg7834n3ndBXF8). INTERNAL PRICING: prices present; category mislabelled 'Oil Only Absorbent Pad'. Midweight, 24.7 gal per box.",
+   "Document": "AK-3354 Hazmat MidWeight Absorbent Fine Fiber Pads.docx"
+  }
+ },
+ {
+  "id": "rec8ACbtwG8OKlTAl",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recAymExHeVvF2nbh"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1dq3p22yuqX6T77wNu98KJLiboayWNEW2, modified 2023-04-26. Re-sort 16 Dec (was Internal): Internal: duplicate of an old spec (the 4/13/2015 BSM100 spec sheet under an SDS name, 9.5 oz vs 10.5). Kept twin for the BSM spec: Current Specs for BSM 100.docx (recHrxWUIdgfdA07s); the real SDS is SDS-BSM100.pdf (recQ2VatKdVEydmD4).",
+   "Document": "SDS-BSM100.docx"
+  }
+ },
+ {
+  "id": "rec8MCC8diK14ZXBR",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1vYY3VV6REP2MhtYJBieBjZWyI3w1pzIb, modified 2024-03-13. INTERNAL PRICING: prices present. AK-3234 and AK-3235 rolls.",
+   "Document": "Universal Absorbent Fine Fiber Rolls.docx"
+  }
+ },
+ {
+  "id": "rec8zQ9iu2PsxrHAa",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recFyToGpPI329qIN"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1MDnnReBF98TB3lL3JylNG9quBeCeiB6H, modified 2025-09-18 (identical copy 1Uf2e_aty6lmGrT3vRqDuBHQmhrKL_n1l). INTERNAL PRICING: prices present. Heavyweight oil-only, 33.40 gal per box of 100.",
+   "Document": "AK-3351-Oil Only Heavy Absorbent Fine Fiber Pads.docx"
+  }
+ },
+ {
+  "id": "rec9OjGQ2aDbgbCBO",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1il0DAi37vWrAW48D8IcKHseHsta2ip2o, modified 2023-01-18. 15 x 18 in pad, 7.2 oz, 20.6 gal +/- 7 per bale of 100 (ASTM F726 protocol), matches supplier sheet; backs Facts recU50c0Fdy33Nwit. No prices. Relabel under SupAbsorb at upload.",
+   "Document": "AK-3233.docx"
+  }
+ },
+ {
+  "id": "recADts3MY5XNrsDi",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recFyToGpPI329qIN"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1Mw5K23Qo766nEny2K208fXH4f-m9MHlR, modified 2026-03-31. Re-sort 16 Dec (was Needs ruling): Fix at upload: remove the 'Strong, Impermeable Protection' heading (floating pad, no barrier); attach weight to capacity: 'Midweight AK-3352: 26.7 gal per box; Heavyweight AK-3351: 33.40 gal per box'; 34.18 oz belongs to the heavyweight only if the spec says so, otherwise drop it.",
+   "Document": "Oil-Only Absorbent Fine Fiber Pads Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "recAvHJEfhjMxIIF7",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Certificate",
+   "Notes": "File not uploaded (File left empty). Drive id 1k2f-BCmHucdudC33c5Vqs2Fd7YIacVc0, modified 2019-11-12. Lab report on a competitor's mat; competitor data, internal.",
+   "Document": "261731-ASTM D3167-CP.pdf"
+  }
+ },
+ {
+  "id": "recBNjY2sWTyloW9B",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1R_cP-f-YRRGVwskRBgHyvavxDWQdz3Dj, modified 2024-04-24. Re-sort 16 Dec (was Needs ruling): Fix at upload: delete 'Lasts 3X longer than ordinary mats' (no test); use 15 x 18 in as in the W-393 spec and Facts; keep 21 gal per box of 100, 51%+ recycled; note AK-3297 replaces AK-3233 on the title.",
+   "Document": "AK-3297 Universal Absorbent Pads.docx"
+  }
+ },
+ {
+  "id": "recBo9BsdI7vb7wFb",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "rectNie5shg3gUnpq"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1WUrFUipQypkTHZC0bCUXLkFgzOvqcLqy, modified 2026-04-01. Heavyweight hazmat pad package data (15 x 19, 100 per package, 29.1 gal, 13 lbs, 30 per pallet, ship class 175). No price noted; matches AK-3353.",
+   "Document": "HazMat Pads.docx"
+  }
+ },
+ {
+  "id": "recCVaUBuk4rCc02G",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "rec3XHaImBqt3KiHs"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1zUErIdSeuXBO11Ue0yw4tNYsmlLiuOSH, modified 2026-06-02. Re-sort 16 Dec (was Internal): Question for Sid: what are W-490's own numbers? This sheet repeats the 3-ply 18 oz AK-1728 (39 gal per 58 x 80 roll). Compliance wording (Cal 117, FMVSS 302, Prop 65, Berry) is copied from the 2016 Rag Rug list; strip it at upload unless a report backs it.",
+   "Document": "Track Mats no Barrier.docx"
+  }
+ },
+ {
+  "id": "recCYFXvC9VcR8LkF",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "recJtY9cgOV7fWMYi"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1WqXOEpZVkRiafAPMeL3UwUPVp6jVXjPF, modified 2025-03-15. Re-sort 16 Dec (was Internal): Question for Sid: is W-428 the BSM copy this sheet matches to the decimal (11.70 oz, factor 8.0, 25 gal, 55% recycled) or the green 30 x 50 ft AK-3328 healthcare mat? Needs its own numbers.",
+   "Document": "Universal Absorbent Leakproof Barrier Mats Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "recDv3DJnQQcH6r1A",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "recdphwX1dNsSU6Z2"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1s8xQbkEj-zQAKab-YXnzm8pF1sSy2LN8, modified 2024-09-27. Re-sort 16 Dec (was Internal): Question for Sid: what are the AK-3312 sock's own capacity numbers? This sheet is the corn cob sheet copied (same density, 500%, 3.0 gL/gS) with gallons changed and no test. Once settled, strip 'bio-based' and 'biodegradable' at upload.",
+   "Document": "Bio Based Detailed Specs.docx"
+  }
+ },
+ {
+  "id": "recETZ8R9LDRKEVRm",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Installation guide",
+   "Notes": "File not uploaded. Drive id 1kTfttcO5wOVRxxytYqAhbXoJ8XrqYU8l, modified 2022-10-06. Re-sort 16 Dec (was Needs ruling): Fix at upload: rewrite the installation text in our own words (it was adapted from a competitor's); delete the 'up to 16 weeks' life claim; title 'SupAbsorb StickyBack installation and care'.",
+   "Document": "Installation & Maintainence of StickyBack Mat.docx"
+  }
+ },
+ {
+  "id": "recEop26DWrH1rFyB",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Certificate",
+   "Notes": "File not uploaded (File left empty). Drive id 1gL4ULf5OHPDEkbOd03yrnV-VH_j_M3cD, modified 2019-11-12. Lab report on a competitor's mat; competitor data, internal.",
+   "Document": "261731-ASTM D3936 Delamination Strength-CP.pdf"
+  }
+ },
+ {
+  "id": "recEu9htkaTnjtYp8",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1N02Np2jj3Q5ApmTjn5e2ZgPx3h2y0Gn3, modified 2019-05-02. Supplier raw-material (film) spec; internal.",
+   "Document": "Specs of Film used in SM-Chemtex.doc"
+  }
+ },
+ {
+  "id": "recFJ5k3biUwlKEyW",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "recoOv1UC8HZXs9Iy"
+   ],
+   "Kind": "SDS",
+   "Notes": "File not uploaded. Drive id 1fQ35nGqlG9tPmDlMaszNiS3zjWFqhTzp, modified 2019-06-12. Re-sort 16 Dec (was Needs ruling): Question for Sid: what is the Rag Rug's true fibre composition? The SDS says 50% cellulosic (CAS numbers garbled), the spec says polyester/acrylic/PP/low-melt. Once settled, the SDS is corrected at upload (maker block to SupAbsorb Tech, remove the Canadian WHMIS/TDG template wording).",
+   "Document": "SDS RAGRUG.pdf"
+  }
+ },
+ {
+  "id": "recFKKFC1qmzi0wIM",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "recoOv1UC8HZXs9Iy"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1N5JvmlXAJOvah41EnZh-tKBcTonzRuvr, modified 2019-08-14. Re-sort 16 Dec (was Internal): Question for Sid: which Rag Rug roll weight is right, 47.5 lb and 15.2 osy (this summary) or 44 lb (spec)? Has no lab or method, so if kept it faces out only as 'AKAS measurements (2019)', never as a test result.",
+   "Document": "Test Results for RAG RUG.docx"
+  }
+ },
+ {
+  "id": "recGb3cloPB2UBYUa",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1AXYIntt1k3B05v-SWKwNCXg6f0WY3Phf, modified 2024-02-09. Re-sort 16 Dec (was Internal): Internal: priced, and a true duplicate of the AKAS-brand text. Kept twin: StickyBack Leakproof Surgical Mats-AKAS Brand.docx (rec4oQYq5bXjpAhxy), which faces out with a fix.",
+   "Document": "StickyBack Leakproof Surgical Mats.docx"
+  }
+ },
+ {
+  "id": "recHrxWUIdgfdA07s",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recAymExHeVvF2nbh"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 12WWOJCtNFChcnhXp0P7xUXtb2lHuo3qJ, modified 2025-06-19. Re-sort 16 Dec (was Needs ruling): Fix at upload: retitle 'SupAbsorb BSM (W-282) specifications', not 'BSM100'; remove the SPCTM test codes (they follow a competitor's code format); give colour as on the live W-282 record in Owl, or omit the colour line; keep 25 gal per 36 x 100 ft roll with the ASTM F726 protocol named.",
+   "Document": "Current Specs for BSM 100.docx"
+  }
+ },
+ {
+  "id": "recIPxy2y5qe2F8BV",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 15lnxEbLVAP7dhhY01GGc1cDkUfNfxOxz, modified 2019-04-29; spreadsheet copy SM Specs.xlsx 15lTpN35YUbuQi_UI7t_3FPGHjfPstAKu. Supplier spunbond-meltblown raw-material spec (style 167); internal.",
+   "Document": "SM Specs.docx"
+  }
+ },
+ {
+  "id": "recK7GCgWvjuVPqq9",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recfU84DZw2DOLQZ6"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1wlFfZMT1AzW9jImaPMcos42gZofWBi3F, modified 2025-01-14. Re-sort 16 Dec (was Internal): Internal: true duplicate, earlier shorter version of Hippo Mat.docx. Kept twin: Hippo Mat.docx (rec4z9zXJ0mGzADBM).",
+   "Document": "Hippo Matt.docx"
+  }
+ },
+ {
+  "id": "recKIPtpbhmgR1Pc0",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Installation guide",
+   "Notes": "File not uploaded (File left empty). Drive id 1dF80hYn5PRAyK1KOeSgYsfMUUtTj2NYY, modified 2022-10-06. A competitor's product instructions (English and Spanish), reference only; no competitor is named on the site.",
+   "Document": "GRIPPY MAT INSTRUCTIONS.docx"
+  }
+ },
+ {
+  "id": "recLX7oXU34tT9RVo",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1akWCJrpk0Dn5zbFCG5AxK6QwOMYaV9fn, modified 2024-04-24. Re-sort 16 Dec (was Internal): Fix at upload: retitle under SupAbsorb StickyBack as an earlier generation (11.5 oz, 30 x 50 ft, replaced by AK-2053 and AK-2002 at 13 oz); NFSI line becomes 'tested to NFSI 101-C High Traction (2022)', not 'meets standard / passed'; delete the roll-weight line that does not reconcile; remove old AKAS maker block.",
+   "Document": "Specs of AK-1750.docx"
+  }
+ },
+ {
+  "id": "recMIoZazyKNDywrD",
+  "fields": {
+   "Faces out": "Yes",
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1-GQbz9kfCHWTmgMmFv4pb1mIg_K8QUji, modified 2026-07-01. Twin Custom Order Page.docx 1I8aZkJlaYKs0iNXdnAlnUrtuVlOhtXV_. Re-sort 16 Dec (was Needs ruling): Fix at upload: face out as the custom and private-label offer as issued under Sorbents LLC, with no minimums or prices stated; Sid may refresh the wording at the people walk (Custom Order Page.docx is the same text, kept as twin).",
+   "Document": "Custom Mat.docx"
+  }
+ },
+ {
+  "id": "recMhDmgsqs4uuEA1",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recAymExHeVvF2nbh"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 13hQfmDDhH-odU7i_vgkpKcr83Cz2CJ1Q, modified 2024-04-01. Re-sort 16 Dec (was Internal): Internal: true duplicate, older (4/13/2015) version of the same BSM spec. Kept twin: Current Specs for BSM 100.docx (recHrxWUIdgfdA07s).",
+   "Document": "Specs for BSM 100.docx"
+  }
+ },
+ {
+  "id": "recNOjc3VPhMq2XGu",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recAymExHeVvF2nbh"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1jbv2DHlduqJlieifh7Gwn6iWK2sWXtaa, modified 2026-04-03; PDF twin 1L57J7Y6tO4XkYeqFJX34LsmONyetlCui (2026-04-03). BSM is the original; the W-428 sheet copies these specs. 25 gal per roll given without roll size (settled 36 x 100). Origin USA, Berry, no certified or certifier wording.",
+   "Document": "BSM Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "recO6fGr2VV4wjB2l",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Certificate",
+   "Notes": "File not uploaded. Drive id 1ZZ968GlfutdO9QDylaPfgiBy5I6Y5a3T, modified 2020-02-24. Re-sort 16 Dec (was Internal): Fix at upload: retitle 'StickyBack laboratory test summary (Professional Testing Laboratory, Oct-Nov 2019, earlier 11.5 oz generation)'; show only our StickyBack columns, remove the named competitor's name and results; no 'certified' word. The six 261729 lab reports carry the same tests individually.",
+   "Document": "Comparative Report.xlsx"
+  }
+ },
+ {
+  "id": "recPKiVkh1IzBmG5h",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "rec6bhSX7Y26KJTfa"
+   ],
+   "Kind": "Image",
+   "Notes": "File not uploaded (File left empty). Drive id 1z7_Su7oe6TtXkOMyaqW7nAk1Zl5XEFnm, modified 2025-09-25. Image set: nine photos and no text (socks along machinery, a sock ringing a drum spill). No claims; captions to be written from Facts.",
+   "Document": "Corn Cob Uses.docx"
+  }
+ },
+ {
+  "id": "recQ2VatKdVEydmD4",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recAymExHeVvF2nbh"
+   ],
+   "Kind": "SDS",
+   "Notes": "File not uploaded. Drive id 1Fk6YCwIqCrBs1UhDyuwuHJJnVb7hpZ24, modified 2021-09-20. Re-sort 16 Dec (was Needs ruling): Fix at upload: retitle 'SDS, SupAbsorb BSM (W-282), prepared 24 Aug 2017', not 'BSM100'; remove the 'cellulose dust' line (the mat is polypropylene); change 'Hazardous Polymerization: May Occur' to 'Will not occur'; replace the AKAS Bensalem maker block with the SupAbsorb Tech block; keep 'not a hazardous chemical under OSHA 1910.1200, DOT non-hazardous'. Sid may refresh it (already sent to a buyer).",
+   "Document": "SDS-BSM100.pdf"
+  }
+ },
+ {
+  "id": "recQPVCRpFdGuFZKB",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1V8qfqey-VJGG7veEhmVo5s7otdI245uD, modified 2019-12-05. INTERNAL PRICING: supplier quotes (MBT, Chemtex) with prices. Not a product document.",
+   "Document": "Quote from MBT & Chemtex.docx"
+  }
+ },
+ {
+  "id": "recQozRnoCIgvU6zW",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1XLC5N5-vb4ZIN9UNgBx4BYTO1vSMCMG9, modified 2022-10-25. INTERNAL PRICING: prices present. Not one of the 15 products, so no product link.",
+   "Document": "StickyBack Urinal Mats.docx"
+  }
+ },
+ {
+  "id": "recRnuhMwMznOZpch",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1V4FFSCAyjsqEsygT52RWRl3jYttX7jgn, modified 2023-01-05 (identical copy 14ELQEdukks1ydlRytodkbYgp56jQe7u-). Supplier data sheet, 30 x 150 ft roll, 50.5 gal, supplier 90-day warranty; internal.",
+   "Document": "GFMF150-PDS.pdf"
+  }
+ },
+ {
+  "id": "recSaLuyhBn9i35U8",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1kuXjKqHdoJs0OkdNxQiZYH8NBo5jb6rn, modified 2026-07-02. Re-sort 16 Dec (was Needs ruling): Fix at upload: replace '30 gallons per roll' with the two lines it already gives: 29.6 gal on the 15 in x 150 ft roll, 50.5 gal on the 30 in x 150 ft roll; drop the word 'single-layer' or '3-ply', whichever the W-393 spec does not use (keep the spec's).",
+   "Document": "Universal Meltblown Pads Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "recTsolxaHWO57Uev",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1QnfJOQ878oCcLQxdg782pOQ_DDD4bXt1, modified 2019-05-31. Re-sort 16 Dec (was Internal): Fix at upload: retitle 'SupAbsorb StickyBack AK-1746, earlier generation (11.5 oz, 30 x 100 ft, 8 gal)', not 'Grip Sorb'; say it is replaced by the 13 oz AK-2002/AK-2053; old maker block replaced with SupAbsorb Tech block.",
+   "Document": "Specs of Grip Sorb-AK-1746.pdf"
+  }
+ },
+ {
+  "id": "recUg3G5VzOQmpvIe",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1EuQYgGAgXlDb34sO5MJ_CkE1DGuEYQp6, modified 2025-03-15. Re-sort 16 Dec (was Internal): Question for Sid: is AKASoak-BioBase a current product (W-431?) or retired? It is on neither cover list and no document ties it to a W-number. Whatever it is, strip '100% natural' and 'biodegradable' and the recycled-paper title at upload.",
+   "Document": "AKASoak-BioBase Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "recUkOZOSS6n3IiPo",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "rec6bhSX7Y26KJTfa"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1T-xkive-Z17mcb4Yc6m-JXs7Af9-bHqd, modified 2024-09-27. Re-sort 16 Dec (was Needs ruling): Fix at upload: strip '100% natural' and 'biodegradable' (the PP sleeve is neither); keep AK-3309: 3 x 42 in, 40 per case, 20 gal per case, PP sleeve.",
+   "Document": "Corn Cob Detailed Specs.docx"
+  }
+ },
+ {
+  "id": "recWvUulIFrJMU2zz",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1wIVUBNWFnOWnipr2inH_ZV2P0595dieJ, modified 2019-05-31. Re-sort 16 Dec (was Internal): Fix at upload: retitle 'SupAbsorb StickyBack AK-1747, earlier generation (11.5 oz, 36 x 100 ft, 10 gal)', not 'Grip Sorb'; say it is replaced by the 13 oz generation; old maker block replaced.",
+   "Document": "Specs of Grip Sorb-AK-1747.docx"
+  }
+ },
+ {
+  "id": "recY7fZpMG1JNymBg",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Certificate",
+   "Notes": "File not uploaded. Drive id 1HeN-7MsdW1xu8CtdsMDCyr5VRkI6zJvt, modified 2020-02-24. Re-sort 16 Dec (was Needs ruling): Fix at upload: retitle 'SupAbsorb StickyBack topical absorption (ml per sq ft), tested 2019 (earlier 11.5 oz generation, not the current 13 oz mat)', not 'Grip Sorb'; present as a lab result with its date, never certified; title says 'by weight' but the method measures volume per area, so retitle to the method; keep 162 ml per sq ft (10-28-2019).",
+   "Document": "261729-Moisture Absorption by Weight-AK.docx"
+  }
+ },
+ {
+  "id": "recYkr4sgPNCkcFlX",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Certificate",
+   "Notes": "File not uploaded. Drive id 17vBoOCRQcUYEwEBhkmBxVjNBIw6IrJyb, modified 2019-11-12. Re-sort 16 Dec (was Needs ruling): Fix at upload: retitle 'SupAbsorb StickyBack ASTM D5252 hexapod heavy test, tested 2019 (earlier 11.5 oz generation, not the current 13 oz mat)', not 'Grip Sorb'; present as a lab result with its date, never certified; keep 12,000 cycles, appearance 5.0, colour 5.0 as reported.",
+   "Document": "261729-ASTM D5252 Hexapod-Heavy-AK.pdf"
+  }
+ },
+ {
+  "id": "recYpMAQPZKLe6XaV",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recJJP6nT8MLuO9Ll"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1-FeGxUSNH0XfqIDBPh_lya1Bc2QzYpYZ, modified 2026-04-01. Re-sort 16 Dec (was Needs ruling): Fix at upload: replace the pasted opening paragraph (from the universal pads) with a W-401 StickyBack surgical opening; use the 2026-list name; give '95 L per 31 x 100 ft roll' (add the roll size).",
+   "Document": "StickyBack Leakproof Surgical Mats Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "recYq4ougFfmZvpha",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "recoOv1UC8HZXs9Iy"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1hih8vEdK4gdpMA25aFzDv-5blbJtz-6L, modified 2023-08-16. Re-sort 16 Dec (was Needs ruling): Question for Sid: what is the Rag Rug's oil factor? The sheet's 37.1 g/g does not fit 55 gal on a 44 lb roll (about 9 g/g), and Facts recDPgHJQIyAb580H holds 37.1. Origin line also open (ruling: Made in Canada). Once settled, add a Berry line only if backed.",
+   "Document": "Specs for RAG RUG.docx"
+  }
+ },
+ {
+  "id": "recZvzL4ccunVzxpy",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "rec6bhSX7Y26KJTfa"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 18yYMhAZ8NS0kz9eXse_8gWm02mJnhJi8, modified 2024-06-27. Re-sort 16 Dec (was Needs ruling): Fix at upload: use case about 40 lb and sock 1.0 lb as on the later Corn Cob Detailed Specs (replacing 45-50 lb and 1.1 lb); keep AK-3309, 3 gL/gS, ASTM F726 protocol named; no biodegradable wording.",
+   "Document": "Corn Cob Socks Specs.docx"
+  }
+ },
+ {
+  "id": "reccRrLnsQrvGMh2S",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "rec9oF9kbpZuCnJ6S"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1EHUfvT3qPhlU4jvPCWxoYABVZB-mSoMH, modified 2026-03-31. Re-sort 16 Dec (was Needs ruling): Fix at upload: replace the opening paragraph (pasted from the universal meltblown sheet: industrial oils, solvents) with a W-649 surgical-mat opening using its own facts only; no adhesive, no recycled-content line unless the spec carries one.",
+   "Document": "Non-Skid Leakproof Surgical Mats Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "recdKSTi1RCheZQxo",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1r9crzuFBp5sVMcsMNGaohwYbSN_ZaqXG, modified 2020-02-24. Re-sort 16 Dec (was Internal): Question for Sid: is the 36 x 50 ft heavier BSM variant a current product, and is it 16 oz or 20 oz per sq yd (title says 16, weight line says 20)? It is on no product list.",
+   "Document": "Specs for 16 oz. Spill Mat With Barrier.docx"
+  }
+ },
+ {
+  "id": "recdsRSU3uE6pwZbO",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "rec9oF9kbpZuCnJ6S"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1biC7p-orCB-_9W1zzxz3wXh0VIyGyrZE, modified 2026-03-31. Re-sort 16 Dec (was Needs ruling): Fix at upload: delete 'with a medium tack adhesive' (W-649 has no adhesive); swap AKAS Tex LLC brand block for SupAbsorb Tech; keep 31 x 100 ft, 95 L per roll, perforated 15 x 20. Only W-649's own facts.",
+   "Document": "Non-Skid Leakproof Surgical Mats.docx"
+  }
+ },
+ {
+  "id": "recffIK5Fugwuj6xc",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "rectNie5shg3gUnpq"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1YITjxTuexKmGvbKEhYNjNsr69vozbBuO, modified 2025-09-19 (identical copy 1Wy8lyUuTITXO0XfqIDBPh_lya1Bc2QzYpYZ). INTERNAL PRICING: prices present; category mislabelled 'Oil Only Absorbent Pad'.",
+   "Document": "AK-3353 Hazmat Heavy Weight Absorbent Fine Fiber Pads.docx"
+  }
+ },
+ {
+  "id": "recgwJlaNURYl1vHg",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "recfU84DZw2DOLQZ6"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1z7DjYkxL-zdqkO0rLy_mDS_RXNklX1sx, modified 2024-01-08. Re-sort 16 Dec (was Needs ruling): Question for Sid: what is the Hippo's recycled content (hanger 65, this sheet 90% / 100% post-consumer, copied sheet 80)? Same Hippo question as Hippo Mat.docx. Rest of the sheet (chevron stitch, repositionable adhesive) stands.",
+   "Document": "The StickyBack Hippo Mat.docx"
+  }
+ },
+ {
+  "id": "rechEKfcX637Tpqjs",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1p7RmDfPk0RyPt-qqr8YLpqqt5Iqnd1TS, modified 2023-10-10. Re-sort 16 Dec (was Needs ruling): Fix at upload: change the NFSI 101-C line to 'tested to NFSI 101-C High Traction (2022), TCOF 0.80', no 'certified' and no mark; state '12 gal per 36 x 100 ft roll'; delete unbacked superlatives; use SupAbsorb StickyBack title.",
+   "Document": "Sticky Back Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "rechMt8I2cdDQRrMJ",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Certificate",
+   "Notes": "File not uploaded (File left empty). Drive id 1aDqb6iukQi0y-ZCClyBaiF9En8Du7SB8, modified 2019-11-12. Lab report on a competitor's mat; competitor data, internal.",
+   "Document": "261731-ASTM D5252 Hexapod-Heavy-CP.pdf"
+  }
+ },
+ {
+  "id": "recheHMJ60jsKxpJl",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Certificate",
+   "Notes": "File not uploaded. Drive id 1ZR36xRhFEvOvV8N17h4ZFolRIsSEqIVk, modified 2019-11-12. Re-sort 16 Dec (was Needs ruling): Fix at upload: retitle 'SupAbsorb StickyBack ASTM D3936 delamination strength, tested 2019 (earlier 11.5 oz generation, not the current 13 oz mat)', not 'Grip Sorb'; present as a lab result with its date, never certified; keep the 4.5 lbs/inch average as reported.",
+   "Document": "261729-ASTM D3936 Delamination Strength-AK.pdf"
+  }
+ },
+ {
+  "id": "reci2EEHZGBuGkb5N",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Certificate",
+   "Notes": "File not uploaded. Drive id 1nNoiyNEgFoNKvPLA6TiyZ_Ynl0Y2zvk5, modified 2019-11-12. Re-sort 16 Dec (was Needs ruling): Fix at upload: retitle 'SupAbsorb StickyBack Phillips roll chair test, tested 2019 (earlier 11.5 oz generation, not the current 13 oz mat)', not 'Grip Sorb'; present as a lab result with its date, never certified; show the result as reported (20,000 cycles, peel 2.3 lbs/inch, about 10% adhesive transfer); never pair it with any 'peels without residue' wording.",
+   "Document": "261729-Phillips Roll Chair-AK.pdf"
+  }
+ },
+ {
+  "id": "reciP1rEtduy6hrsE",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "rec3XHaImBqt3KiHs"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1pcZCAEAgWgOK-nLk8zg7HA5s77CAyEuC, modified 2026-04-02. Re-sort 16 Dec (was Internal): Question for Sid: what are W-490's own numbers (13 oz, factor 9, 39 gal match the 3-ply W-281 despite one layer fewer; hanger says 19/29/58 widths, sheet lists 58 only)? Twin sheets Track Mats Catalog Sheet.docx and PDF follow the same answer.",
+   "Document": "Track Mats no Barrier Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "recjdsTNHjQhedFzi",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recAymExHeVvF2nbh"
+   ],
+   "Kind": "Certificate",
+   "Notes": "File not uploaded (File left empty). Drive id 1SgljwVoM2PgQzNVyn_omsCbdDJV9r1xh, modified 2020-02-24; same mill data as BSM100 Nonwoven Test Data.pdf 1PjdqtuVNeJe1pgxUgQ6BA1T6WGsVyQgJ (2019-12-03). Kind Certificate is the nearest option for a supplier mill test report. Supplier lot data for PO 34347: supplier-side, not a product claim.",
+   "Document": "Nonwoven Test data for 8 osy used for SBM.docx"
+  }
+ },
+ {
+  "id": "recjpnNxOrisRLW42",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1hUSA26f-RVfuowGaolS6s4CWqaWvmG72, modified 2026-02-13; same sheet as Specs of StickyBack-AK-2002.pdf 1uNnsXVYwMtMOSSS2qvM8qs4aG8fxNohR. Current StickyBack 36 x 100 spec (13 oz, 12 gal per roll, 80% recycled). NFSI line is a TCOF test value, no 'certified' wording. Retitle Grip Sorb to StickyBack at upload.",
+   "Document": "Specs of Grip Sorb-AK-2002.docx"
+  }
+ },
+ {
+  "id": "reckOk7dhaocyzQDR",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "recfU84DZw2DOLQZ6"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1kggCYbOv7tdneOM6rf-UGhDBYXpflPrO, modified 2025-03-15. Re-sort 16 Dec (was Internal): Question for Sid: write the Hippo's (W-713) own numbers. Every line here is a copy of the W-280 StickyBack sheet (13 oz, 12 gal, 80% recycled, ADA, NFSI TCOF 0.80). Once he gives them, the sheet faces out with only the Hippo's facts.",
+   "Document": "Sticky Back Hippo Mat Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "reckSCxqTlAhU2oZA",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1J9drtrHp_ByYBWMNRi4YtyHJdt2vjwrz, modified 2024-04-04. Re-sort 16 Dec (was Needs ruling): Fix at upload: swap the AKAS Tex brand for SupAbsorb Tech; update code AK-3233 to the current AK-3297; use 15 x 18 in as in Facts (not 19). No prices.",
+   "Document": "Universal Absorbent Fine Fiber Pads-AKAS Brand.docx"
+  }
+ },
+ {
+  "id": "reckkyGLiG12JrfMD",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1_jH1hYpbUy9DTWelEl2-zjFuVmCufIli, modified 2025-01-31. Current StickyBack 36 x 50 spec (13 oz, 6 gal per roll). NFSI line is a test value only. Retitle Grip Sorb to StickyBack at upload.",
+   "Document": "Specs of Grip Sorb-AK-2053.docx"
+  }
+ },
+ {
+  "id": "recnqXpnqY9gfooGS",
+  "fields": {
+   "Faces out": "Needs ruling",
+   "Products": [
+    "recSrauz5cIj5WhEu"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1t6MohTtB1Dt3s5Q1xyY2U6u_EEwq-HrB, modified 2024-04-01. Twin RailRoad_Track Mat Specs.pdf 1aCxhs8vy3Sg2hwaDymxe38-vLxiIivVS. Re-sort 16 Dec (was Needs ruling): Question for Sid: is the W-281 Railroad Mat 18 oz / 600 GSM (this sheet, AK-1728 39 gal, AK-1730 20 gal, AK-1831 26 gal per bag of 2) or 13 oz (2026 catalog sheet)? Twin: RailRoad_Track Mat Specs.pdf.",
+   "Document": "TM Specs.docx"
+  }
+ },
+ {
+  "id": "reco0P9SZrVz7DTpK",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "rech9CgNLP42hoOQS"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 1mssdqAjveLMwg6H5rIZ6zb_wPSNN5Fd_, modified 2026-04-02. Re-sort 16 Dec (was Needs ruling): Fix at upload: correct the typo 'Mediumweight pads, 11 gallons per box' to 'Lightweight pads, 11 gallons per box of 100' (AK-3454 confirms 11 gal).",
+   "Document": "Lite Weight Universal Meltblown Pads Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "recpxu7Dje4QsHXEq",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "rec6bhSX7Y26KJTfa"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded. Drive id 177mYMx5S3fllSfySSRqV33iRQN40ih5V, modified 2023-12-01. Re-sort 16 Dec (was Needs ruling): Fix at upload: delete the biodegradable wording; add an origin line only as ruled in Owl; keep 500%, density 22-34 lb per cu ft and the sieve table.",
+   "Document": "Corn Cob Specs.docx"
+  }
+ },
+ {
+  "id": "recqhEKTvar4jUwcl",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Certificate",
+   "Notes": "File not uploaded. Drive id 1Vrq3AK9bf3RpvOYqwVlzWI8mxPmwiNLI, modified 2025-01-31. PDF copy 1aruC_10NCNVqPKZS6tbQpRE3tkaGipxK. Re-sort 16 Dec (was Internal): Fix at upload: retitle as 'NFSI 101-C High Traction test result (2022)'; present as a 2022 test result, never as a current certificate. (AS Decision rec6285bVl0EtBmBE; Facts recJz76VtaoRCSZGP says the data room carries it.) Also: drop the certifier mark and 'NFSI Certified' wording, drop the 'good through 9 Aug 2025' line, state 'tested 9 Aug 2022, TCOF 0.80, High-Traction'. Use the letter PDF twin 1aruC_10NCNVqPKZS6tbQpRE3tkaGipxK.",
+   "Document": "StickyBack Mat NFSI Certification.docx"
+  }
+ },
+ {
+  "id": "recsUwBPF0Ac5sKZW",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recSrauz5cIj5WhEu"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1cjeU8k-20q8moT5mqybNAn62Dkj2-67I, modified 2026-06-26 (newest W-281 sheet; widths 19/29/58 x 80 ft); PDF twin 16kSAv9UiljVMZC5-AP0M70Q4ii11iDYJ (2026-04-02). Names differ across documents. 39 gal given without roll size (settled 58 x 80). No certifier wording.",
+   "Document": "Ultra Heavy Duty Oil Absorbent Mats Catalog Sheet.docx"
+  }
+ },
+ {
+  "id": "rectDhlQ0rO0zbZLP",
+  "fields": {
+   "Faces out": "Internal",
+   "Kind": "Certificate",
+   "Notes": "File not uploaded (File left empty). Drive id 1O2F3-xSfXvqA-lUgD1LXs_e-YRSgUtgp, modified 2019-11-12. Lab report on a competitor's mat; competitor data, internal.",
+   "Document": "261731-Moisture Absorption by Weight-CP.pdf"
+  }
+ },
+ {
+  "id": "recuOoVtbtpQ6Jnlm",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recFyToGpPI329qIN"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 14WSWf32_8_bRQ3RpHpAqr9MhY2OUEq2u, modified 2026-04-01 (identical copy 1ULSL7Dpb0voAE9XOos4g2WMNwM_bh7Ww). INTERNAL PRICING: prices present. Midweight oil-only, 26.7 gal per box.",
+   "Document": "AK-3352 Oil Only MidWeight Absorbent Fine Fiber Pads.docx"
+  }
+ },
+ {
+  "id": "recuzgtQhBm3FxhQK",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Certificate",
+   "Notes": "File not uploaded. Drive id 1Bg9FqCMhpaUiLJgjukJvgtGnqw4vFufO, modified 2019-11-12. Re-sort 16 Dec (was Needs ruling): Fix at upload: retitle 'SupAbsorb StickyBack ASTM D3167 floating roller peel, tested 2019 (earlier 11.5 oz generation, not the current 13 oz mat)', not 'Grip Sorb'; present as a lab result with its date, never certified; keep the 1.4 ambient and 1.5 / 3.0 lbs/inch heat-aged figures as reported.",
+   "Document": "261729-ASTM D3167 -AK.pdf"
+  }
+ },
+ {
+  "id": "recvtnAT6RQii7xXv",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1KdGPSlRHbnGZb5j1ZMytxvIV59RrLFZt, modified 2023-01-18. 15 x 150 ft roll, 8.8 oz, 29.6 gal +/- 7 per roll. No prices. Relabel under SupAbsorb at upload.",
+   "Document": "AK-3235.docx"
+  }
+ },
+ {
+  "id": "recxHzS2w584yL8C3",
+  "fields": {
+   "Faces out": "Internal",
+   "Products": [
+    "recHBMxoHxfsaPEbG"
+   ],
+   "Kind": "Spec sheet",
+   "Notes": "File not uploaded (File left empty). Drive id 1DDr9_QlIBZmnoN5ZkR0_w8030j06fbhQ, modified 2024-04-04. INTERNAL PRICING: prices present. Same pad under the older code AK-3233.",
+   "Document": "Universal Absorbent Fine Fiber Pads.docx"
+  }
+ },
+ {
+  "id": "recxbLf2spGe5RMP3",
+  "fields": {
+   "Faces out": "Yes",
+   "Products": [
+    "recIejFJkP19HzhNs"
+   ],
+   "Kind": "Certificate",
+   "Notes": "File not uploaded. Drive id 1-hmnJNH8Y8qAgDO6SQI8TYJbv3ZqthpP, modified 2019-11-12. Re-sort 16 Dec (was Needs ruling): Fix at upload: retitle 'SupAbsorb StickyBack surface flammability, tested 2019 (earlier 11.5 oz generation, not the current 13 oz mat)', not 'Grip Sorb'; present as a lab result with its date, never certified; state 'passes DOC FF 1-70 (16 CFR 1630), report 11-8-2019' for that generation only; make no fire-standard claim for current sheets (reports for them are still wanted from Sid).",
+   "Document": "261729-Surface Flammability-AK.pdf"
+  }
+ }
+]
