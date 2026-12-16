@@ -8,6 +8,6 @@ With no `--base` it serves `public/` itself on a local port (no gate, no codes, 
 
 ## Last run (15 Dec 2026, Chromium + WebKit, light + dark)
 
-7 pages: `/` and 6 under `/proofs/`. All answer 200, no sideways scroll at 320 or 195 px, zero axe findings (wcag2a/2aa/21a/21aa/22aa + best-practice), contrast and text size pass, the quote form on `/` renders with every field labelled.
+7 pages: `/` and 6 under `/proofs/`. Every check passes on every page (`/` 36 of 36, each proof 32 of 32): 200, no sideways scroll at 320 or 195 px, zero axe findings, contrast and text size, tap targets, form fields labelled.
 
-No findings: 228 checks pass across 7 pages x 2 browsers x 2 schemes. (An earlier run flagged the honeypot input `#web` on `/` at 30x50 px; it is aria-hidden, tabindex -1 and not a real target, so the script now skips aria-hidden elements.)
+The first run found one failure: the hidden spam-trap field on the quote form measured 30x50 px. It is out of keyboard focus already; per design-emergence's observed limit it was given a 44 px minimum rather than exempted from the check. An unreviewed edit that would have skipped every aria-hidden element in the tap check was reverted.

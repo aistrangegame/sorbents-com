@@ -1,5 +1,5 @@
-# sorbents.com walk file
-The single source for where this build stands. A new session starts here. Updated 15 Dec 2026.
+# superabsorbentmats.com walk file (repo and Worker: sorbents-com)
+The single source for where this build stands. A new session starts here. Updated 15 Dec 2026, after the audit (checks/audit-stages-0-4.md) and the stage 1 second read (checks/stage1-second-read.md).
 
 ## How a stage closes
 A stage closes only when all four are true:
@@ -9,6 +9,14 @@ A stage closes only when all four are true:
 4. It is recorded: Action Center project (State Now, Next Step, one task per next step), rulings as AS Decisions, this file updated.
 
 Before every gate: ask "is everything done?" and run the outside read and the live tests.
+
+## How every step is reported (from 15 Dec, Ashrey's rule)
+No step's output reaches Ashrey until a second reader who did not make it has checked it against that skill step's own definition of done. Every step ends with a ledger entry in the step ledger below, and the same four lines go to Ashrey before the next step starts:
+- **Done:** what was made, with paths or record ids.
+- **Skipped:** what the skill asks for that was not done, and why.
+- **Checked by:** who read it, against what, and what they found and what was fixed.
+- **Next:** the next step and what it reads first.
+A claim in this file ("written", "closed", "nothing skipped") is only made after the artifact is opened and seen.
 Before every build: read the decided-but-not-built list below.
 Every miss goes to the harvest log below.
 
@@ -19,26 +27,36 @@ Made in USA on every page, Home leads with it; Rag Rug says Made in Canada on it
 
 | # | Stage | Skill and files read in full before starting | Ends with | State |
 |---|---|---|---|---|
-| 0 | Ground and set up | app-emergence day-0 kit; arc-sites (register, checks, publish lane); the last build's check scripts | Repo with CLAUDE.md and this file; staging subdomain behind personal codes, noindex; notes button writing to one table; one live save to ARC Robin proven and marked OLD; project record and decisions log | Ground done. Set-up NOT done (slipped). |
-| 1 | Recognize | atlas-emergence | Recognition Document, six sections | Written and corrected. Second reader NOT done. Not in project record. |
-| 1b | The reader and the turn | experience-emergence steps 1-2; w01, w11 | Reader cards with verbatim lines and sources; belief turn | Five cards in Sorbents base Readers; turn written. Second reader NOT done. |
-| 2 | Ground truth | content-emergence canon check; supabsorb-tech truth table; Owl Standards and Numbers (arc-knowledge) | Fact register: every claim on every page, its source, a verdict from a reader who did not research it | Partial: 8 products, 4 facts. Per-page claim list NOT done. Socks and corn cob specs owed by Sid. |
-| 3 | Map | experience-emergence steps 3-9; w03 to w10 | Every page: reader, job, proof, picture, one motion; labels in readers' words; being-found plan; living-page plan (site reads the Sorbents base by snapshot); measurement plan | 14 pages drafted and marked; path, being found, living pages, estate and measurement written into map.md (w06, w10 read in full). Second reader done (37 findings), fixes applied 15 Dec. NOT written to Owl Sitemap. |
-| 3b | Open walk | design-emergence shelves/open.md first; app-emergence "the open walk" | Fields named; projects surveyed, read, proven in our stack; rows proposed for the open shelf | NOT started. |
-| 4 | Design system: GATE | design-emergence full pass: Inhabit, Open wide, Blink (seats.md, 3+ candidates per seat, one with no seed), Converge (score.md: numbers, pieces table, Claims list), the design system; Refine steps 2-6 | Ground and ink light and dark, type, one illustration style and its art source, one icon set, a motion language, 2-3 signature moments; one live sample page on Ashrey's phone beside the old store and two benchmarks; approved | NOT started. (Was about to be skipped.) |
-| 5 | Words | content-emergence; voice rows from Owl Voice Library (SupAbsorb recExUjgWegUSS8ks, Sid, Arch); references/voice.md | Every page's words as data, each claim cited to the register; second reader; voice pass | Not started. |
-| 6 | Build | design-emergence; words as data, one renderer | Every page in the approved system; share cards from each page's own art | Not started. |
-| 7 | Systems | app-emergence | Request-a-quote into ARC Robin; every write path sent live as TEST, resent to prove it updates the same row; TEST rows hidden from owners | Not started. |
-| 8 | Outside read | design- and content-emergence | Strangers: a safety manager, a distributor buyer, an access and claims reviewer; every finding fixed or ruled | Not started. |
+| 0 | Ground and set up | app-emergence day-0 kit; arc-sites | Repo with README and this file; staging behind personal codes, noindex; notes button to one table; one live save proven and marked OLD; project record and decisions | Closed 15 Dec. Working site sorbents-com.ashreys.workers.dev (main only); gate, noindex, one note and one quote proven live, all marked OLD. Open: tools/checks.py being made to run here (it called a missing lint step; no 195 px or dark-mode pass); origin/staging not yet deleted (Ashrey, GitHub); resend-same-row test owed before stage 7. |
+| 1 | Recognize | atlas-emergence | Recognition Document, six sections, every claim with evidence | Revised 15 Dec after its first true second read (checks/stage1-second-read.md: 14 findings): domain, evidence on every claim, seed reversal, manifest, readers pointer. Volume claim checked (checks/private-label-volume.md, INTERNAL) and reworded: steady volume is a few factory buyers over years; private label is not an order field, so the private-label account list goes to Sid. Re-read of changed lines: pending. Link from the project record: pending. |
+| 1b | The reader and the turn | experience-emergence steps 1-2; w01, w11 | Reader cards, every force sourced, verbatim lines; task count; belief turn | Cards rewritten 15 Dec (sources on every force or marked inferred; healthcare voice from Amco 187fb021b38d4408; retail packing; price anxiety). Belief turn WRITTEN 15 Dec in recognition-document.md (it had been claimed written and was not). Task count: running (checks/task-count.md). Re-read: pending. |
+| 2 | Ground truth | content-emergence canon check | Fact register: every claim, its source, an independent verdict | Closed 15 Dec: 52 Facts rows (49 Holds, 2 Gap, 1 Conflicts) across all 14 pages; 15 products (3 Needs truth). Industries and Data Room tables: being filled. Sid: 10 items (recZj5oWAe1hwZHJW). |
+| 3 | Map | experience-emergence steps 3-9 | Every page: reader, job, proof, picture, one motion; plans for path, being found, living pages, estate, measurement | Closed 15 Dec. 14 rows in Owl Sitemap (SOR-001 to SOR-014). Second reader ran (recXhjMIPJ4J6PuWZ, 37 findings fixed) but after Ashrey had seen the map. Labels untested: a tree or first-click test goes into the measurement plan's first round. |
+| 3b | Open walk | design-emergence open shelf; app-emergence "the open walk" | Fields named; surveyed, read, proven in our stack; shelf rows | Closed 15 Dec. 5 proofs; Ashrey's iPhone (iOS 18) motion test passed; shelf rows saved in design-emergence's open shelf. Not yet tested and carried to the sample page: 200% zoom, Dynamic Type, VoiceOver, dark mode, Android. |
+| 4 | Design system: GATE | design-emergence full pass; seats.md; score.md; prove.md | Ground and ink light and dark, type, illustration style and art source, icons, motion language, signature moments, photography and film, components, page patterns, house vs brand; one live sample page on Ashrey's phone beside the old store and two in-field benchmarks; approved | In progress. Inhabit and Open wide written (second read running now; never read before Ashrey saw them). Blink INCOMPLETE: it covered colour, moments and some components; type, motion and photography had one candidate each; illustration, art source, icons, film and house-vs-brand had none; four seats had no no-seed candidate; the benchmarks are outside the sorbent field. The open walk's technique choices (Atkinson and Barlow, inked plans) were recorded as decisions without being put as system choices; decision recFqZMz1pBh9Lnye is being re-scoped. Converge not started. Design-work plan to be discussed with Ashrey before any design work. |
+| 5 | Words | content-emergence; Owl Voice Library | Every page's words as data, each claim cited; second reader; voice pass | Not started. |
+| 6 | Build | design-emergence | Every page in the approved system; share cards | Not started. |
+| 7 | Systems | app-emergence | Quote into ARC Robin; every write path sent live as TEST and resent to the same row; TEST rows hidden | Not started. |
+| 8 | Outside read | design- and content-emergence | Strangers' reads; every finding fixed or ruled | Not started. |
 | 9 | People walk: GATE | the people | Sid, Vivek and Ashrey on their phones, notes left | Not started. |
-| 10 | Launch (asks first) | arc-sites publish lane; arc-shopify for Wazoodle listings (store push asks first); arc-people for the 88 store buyers into Pigeon | sorbents.com live; mats listed on wazoodle.com; old store URLs redirected to the Wazoodle product pages; buyer outreach drafted for people to send; Shopify store cancelled last | Not started. |
-| 11 | Keep true and close | the-works | Works page, guide, System Book, map sheet, the face; harvest into the skills | Not started. |
+| 10 | Launch (asks first) | arc-sites; arc-shopify; arc-people | Live on superabsorbentmats.com; all 15 products and samples on wazoodle.com first; old store URLs redirected; buyer outreach drafted; Shopify cancelled last; _headers noindex scoped to staging | Not started. |
+| 11 | Keep true and close | the-works | Works pages, harvest | Not started. |
+
+## Step ledger
+| Date | Step | Done | Skipped, and why | Checked by |
+|---|---|---|---|---|
+| 15 Dec | Audit of stages 0-4 | checks/audit-stages-0-4.md (56 findings, 28 corrections) | — | Opus auditor, independent |
+| 15 Dec | Stage 1 second read | checks/stage1-second-read.md (14 findings) | — | Sonnet reader, independent |
+| 15 Dec | Volume claim check | checks/private-label-volume.md; Document reworded | Private-label status not in any record: asked of Sid | Sonnet reader, independent |
+| 15 Dec | Reader cards fixed | 5 Readers rows rewritten, every force sourced or marked | Healthcare has a distributor's voice, not a clinic's: no clinic words exist in mail | Re-read pending |
+| 15 Dec | Recognition Document revised; belief turn written | recognition-document.md | — | Re-read pending |
 
 ## Decided but not built
 - LAUNCH BLOCKER: all 15 SupAbsorb products and samples live on wazoodle.com before sorbents.com goes live.
 - The store move covers 87 outside buyers (the 88 include AKAS Tex's own order).
-- The 14-page map and its rulings (stage 3) are not in Owl Sitemap.
-- Owl rows for Private label, Automotive and fleet, Healthcare and veterinary do not exist yet.
+- Before launch: public/_headers noindex scoped to staging only (the Worker's staging branch), or the live site stays out of search.
+- Industries and Data Room tables filled before stage 5.
+- Belief turn carried into every page's job at stage 5 (start belief → breach → leave-with).
 - supabsorb-tech skill routing to the Sorbents base (proposed at harvest).
 
 ## Harvest log (misses, for the skills)
@@ -100,20 +118,30 @@ Made in USA on every page, Home leads with it; Rag Rug says Made in Canada on it
 
 ## The open walk — started 15 Dec 2026
 - README branch lines updated (Ashrey renamed CLAUDE.md back to README.md). staging branch: Ashrey said delete; this session's GitHub connection drops branch deletes, so Ashrey deletes it on GitHub (Branches page).
-- On-track check: stages 0-3 closed and recorded; nothing skipped; open with Sid (not blocking design).
+- On-track check (15 Dec): said "stages 0-3 closed and recorded; nothing skipped". FALSE, corrected 15 Dec by the audit: stage 1 not in the project record, belief turn missing, check script not working, project record stale.
 - Brief: open-walk/BRIEF.md (14 picture/motion slots → 8 fields; F1 liquid on a surface is the signature, 9 of 14 pages).
 - Plan, per app-emergence: (1) survey field by field — one Sonnet agent, sequential (GitHub's unauthenticated search limit is per address, so parallel searchers would collide); (2) read the strongest — parallel Sonnet readers by field group, licence files read; (3) prove in our stack — proof pages on the working site behind the gate, built and looked at as stills (Opus); (4) phone-test the adopted ones on Ashrey's iPhone; (5) shelve every row (Proven/Read/Listed) as a save card for design-emergence's open shelf; credits block for anything shipped.
 - Read step done (3 Sonnet readers, all licence files read): READ-liquid-motion.md, READ-drawn-imagery.md, READ-ui-type-build.md. Key: no library models absorption or oil/water separation (ours, from Facts); SVG/CSS first, canvas 2D only where two liquids differ, no WebGL; no animated SVG filters on iOS; keep draw-on paths short (WebKit 258897); "inked plans" illustration language (flat fills, rough.js outlines, per-element seeds, mat as the one accent); Atkinson Hyperlegible Next + Barlow Semi Condensed (OFL, ~56 KB subset); Tabler outline icons (~8 to draw ourselves); GOV.UK patterns for router and form; keep Turnstile, load on first form focus; no search at launch; Python build + snapshot + JSON Schema; Product structured data with no Offer (no prices); budget ≤250 KB content pages, ≤400 KB signature pages.
 - Proof step running (one Opus agent): inked plans, SVG take-in, canvas absorption field, scroll draw-on + pin drop, type + router.
 - DECIDED, NOT BUILT (launch item): public/_headers sets noindex on every path; at stage 10 noindex must come only from the Worker's staging branch, or the live site stays out of search.
 - Proofs live (Opus builder, 98c973f + d7afed3): /proofs/ inked, take-in, field, draw-on, type-router. All pass axe/overflow/tap targets in Chrome and WebKit 26.6; field worst frame 20.8 ms at 4x CPU. I reviewed the six key stills: all hold; floor-vs-mat is the strongest; marker 4 sits on the oil in take-in (fix at design).
-- Ruled (AS Decision, 15 Dec): medium roughness (0.8) single stroke; plain zero in Atkinson; timeline draws once and stays.
+- Ruled (AS Decision recFqZMz1pBh9Lnye, 15 Dec): medium roughness (0.8) single stroke; plain zero (later: digits from Barlow, since Atkinson has none); timeline draws once and stays. Re-scoped 15 Dec: these answer how a technique is tuned IF it is chosen; typeface and illustration language are not chosen yet and go to Blink as candidates.
 - Sid's list now 10 items (adds rail mat edges vs rail bases, where rain collects in the outdoor mat, rolls per pallet / pallets per trailer).
 - Waiting: Ashrey's iPhone test of all five proofs, with Reduce Motion on and off. Then shelf rows (save card / .skill package for design-emergence open shelf) and the design pass.
 - Phone test (Ashrey's iPhone, 15 Dec): proofs 1, 2, 3 and 5 worked; proof 4 did not draw or drop pins. Cause (most likely): CSS scroll-driven animation needs Safari 26; older iOS shows the finished fallback. Rebuilt to play once on entering view (IntersectionObserver + CSS transitions), which also fits the "draw once, stay drawn" ruling; verified in WebKit 26.6 (draws, stays, still under reduced motion). Awaiting Ashrey's re-test and iOS version.
 - Harvest 17: desktop WebKit passing is not a phone pass; the motion shelf should say scroll-driven animations are progressive enhancement only until the readers' iOS is ≥ 26, and a play-once-in-view motion should use IntersectionObserver.
-- Open walk CLOSED 15 Dec: proof 4 re-tested on Ashrey's iPhone (iOS 18) and works. Shelf rows filed as design-emergence.skill (open shelf: website section, 5 Proven-on-phone rows + Read rows; SKILL.md observed limits: scroll-driven fails silently on iOS 18; Atkinson has no plain zero). Sent to Ashrey to save.
+- Open walk CLOSED 15 Dec: proof 4 re-tested on Ashrey's iPhone (iOS 18) and works. Shelf rows filed as design-emergence.skill (open shelf: website section, 5 Proven-on-phone rows + Read rows; SKILL.md observed limits: scroll-driven fails silently on iOS 18; Atkinson has no plain zero). Saved in design-emergence's open shelf (sorbents section).
 - Ashrey holds a colour idea back on purpose until after Blink (to test it fairly against the candidates).
 - Design pass started: Inhabit (Opus: walk superabsorbentmats.com as the five readers on a phone) and Open wide (Opus: first principles + 8-12 outside sites, two gate benchmarks) running in parallel. Then Blink (seats, 3+ candidates each, one from no seed) brought to Ashrey to mark.
 - Inhabit done (INHABIT.md, 26 shots at 500 px: cloud browser floor) and Open wide done (OPEN-WIDE.md: 8 sites, 17 mechanisms; gate benchmarks Thorlabs item page MB1824 and GORE-TEX membrane page).
 - Blink written: open-walk/BLINK.md (10 seats, 3+ candidates each, ◇ no-seed marked, meetings marked). Board shown to Ashrey to mark: Home first screen (proof / router / person), ground and ink (4), moments and pieces (8). My picks: proof first; paper and safety orange; layer reveal; named Wazoodle handoff; thumb bar. After his marks: his held-back colour idea, then Converge.
+
+## Harvest log, continued (from the 15 Dec audit)
+18. A stage's "turn written" was claimed with no artifact; the belief turn did not exist until the audit found it missing.
+19. A copied check script was listed as working without ever being run.
+20. Technique answers in proofs (roughness, zero, draw-once) were recorded as system decisions (typeface, drawing style).
+21. Blink skipped the icon, illustration, art-source, film and house-versus-brand layers, gave type, motion and photography one candidate each, and missed the no-seed rule in four seats; then the board reduced the system to colour and moments.
+22. Gate benchmarks were taken from outside the field (an optics catalogue, a membrane brand).
+23. arc-sites still says sorbents.com (11 pages) replaces a retired superabsorbentmats.com; the domain ruling reverses it (with harvest 13).
+24. The status table was not kept true: six of eight rows were wrong while work went on. Rule added: no claim in this file without opening the artifact.
+25. The One Book figure "23 accounts" was 22, one of them our own record; "every one a factory-door buyer" had no field behind it.

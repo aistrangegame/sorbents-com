@@ -23,6 +23,9 @@ Built on the emergence walk (app-emergence). **WALK.md is the live record: read 
 - `public/`: what the Worker serves. `public/index.html` is the day-0 proof page until the design system passes its gate.
 - `public/assets/js/notes.js` + `css/notes.css`: the notes button; it shows on staging hosts only and fills the name from the gate.
 - `tools/checks.py`: the day-0 checks over `public/index.html` and every `public/proofs/**/index.html`, in Chromium and WebKit, light and dark: status 200, no sideways scroll at 320 and 195 px, text size, tap targets (44 px, 24 px WCAG minimum), contrast, axe (zero findings), form fields labelled. No scripts-off or 390/768/1440 overflow check. Run and results: `checks/README.md`, `checks/checks.json`.
+- `public/proofs/`: the five open-walk proofs (inked plans, take-in, floor vs mat, draw-on, type and router), behind the gate. Techniques only, not chosen design.
+- `docs/`: the Recognition Document, the 14-page map and the proofs notes (copies of the walk's working files; WALK.md is the live record).
+- `public/_headers`: noindex on every path while staging. LAUNCH ITEM: at stage 10 noindex must come only from the Worker's staging branch, or the live site stays out of search.
 
 ## Branches and hosts
 
