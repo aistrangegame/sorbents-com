@@ -97,3 +97,9 @@ Made in USA on every page, Home leads with it; Rag Rug says Made in Canada on it
 - Harvest 16: day-0 kit, for a site whose real domain is not yet attached, the main Worker's own address IS staging; no branch previews. Owner-asked, owner-right.
 - Open: CLAUDE.md branch lines still describe the staging preview (auto mode blocked the edit; Ashrey to choose).
 - NEXT: the open walk (design-emergence shelves/open.md first), then the design pass to the stage 4 gate.
+
+## The open walk — started 15 Dec 2026
+- README branch lines updated (Ashrey renamed CLAUDE.md back to README.md). staging branch: Ashrey said delete; this session's GitHub connection drops branch deletes, so Ashrey deletes it on GitHub (Branches page).
+- On-track check: stages 0-3 closed and recorded; nothing skipped; open with Sid (not blocking design).
+- Brief: open-walk/BRIEF.md (14 picture/motion slots → 8 fields; F1 liquid on a surface is the signature, 9 of 14 pages).
+- Plan, per app-emergence: (1) survey field by field — one Sonnet agent, sequential (GitHub's unauthenticated search limit is per address, so parallel searchers would collide); (2) read the strongest — parallel Sonnet readers by field group, licence files read; (3) prove in our stack — proof pages on the working site behind the gate, built and looked at as stills (Opus); (4) phone-test the adopted ones on Ashrey's iPhone; (5) shelve every row (Proven/Read/Listed) as a save card for design-emergence's open shelf; credits block for anything shipped.
