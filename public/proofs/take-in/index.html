@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Proof 2: Take-in, outdoor mat</title>
+<script>document.documentElement.classList.add('js');</script><style>
+:root{color-scheme:light dark;--paper:#f6f4ef;--ink:#1b1d1f;--soft:#e7e3da;--line:#8a8f94;
+--mat:#d4500f;--mat-t:#ee7a3e;--mat-s:#a83d08;
+--steel:#7d8792;--steel-t:#a3acb6;--steel-s:#5d6670;--timber:#a27a52;--timber-t:#c39b70;--timber-s:#7c5a39;
+--ground:#c9c1b3;--stone:#a59c8d;--floor:#e9e5dc;--wall:#3a3f44;--machine:#a9b1ba;--rack:#d3cec4;
+--shell:#dcd8cf;--shell-s:#bdb8ad;--tyre:#2e3236;--pin:#1b1d1f;--oil:#2a1d12;--water:#2f7fd0}
+@media (prefers-color-scheme:dark){:root{--paper:#141617;--ink:#eceae4;--soft:#23272a;--line:#7d848b;
+--mat:#f06a28;--mat-t:#ff9257;--mat-s:#c24d12;
+--steel:#6c7681;--steel-t:#8c96a1;--steel-s:#4f5862;--timber:#8d6844;--timber-t:#a9805a;--timber-s:#6b4d31;
+--ground:#4c4740;--stone:#5f584e;--floor:#2a2d30;--wall:#c9ccd0;--machine:#59626c;--rack:#3a3e42;
+--shell:#33373b;--shell-s:#272a2d;--tyre:#0c0d0e;--pin:#eceae4;--oil:#0d0905;--water:#5aa2ea}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.1875rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{width:min(42rem,100%);margin:0 auto;padding:1.5rem 1rem 5rem}
+h1{font-size:1.6rem;line-height:1.2;margin:0 0 1rem}
+h2{font-size:1.25rem;line-height:1.25;margin:2.5rem 0 .75rem}
+a{color:inherit}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+/* inked scenes */
+.inked{display:block;width:100%;height:auto}
+.inked .k{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.inked .k.heavy{stroke-width:2.6}.inked .k.light{stroke-width:1.4}.inked .k.hair{stroke-width:1}
+.inked .k.dash{stroke-dasharray:6 5}
+.inked .mat{fill:var(--mat)}.inked .mat.t{fill:var(--mat-t)}.inked .mat.s{fill:var(--mat-s)}
+.inked .steel{fill:var(--steel)}.inked .steel.t{fill:var(--steel-t)}.inked .steel.s{fill:var(--steel-s)}
+.inked .timber{fill:var(--timber)}.inked .timber.t{fill:var(--timber-t)}.inked .timber.s{fill:var(--timber-s)}
+.inked .ground{fill:var(--ground)}.inked .stone{fill:var(--stone)}.inked .floor{fill:var(--floor)}
+.inked .wall{fill:var(--wall)}.inked .machine{fill:var(--machine)}.inked .rack{fill:var(--rack)}
+.inked .shell{fill:var(--shell)}.inked .shell.s{fill:var(--shell-s)}.inked .tyre{fill:var(--tyre)}
+.inked .pin{fill:var(--pin)}.inked .paper{fill:var(--paper)}
+.inked .oil{fill:var(--oil)}.inked .water{fill:var(--water)}
+.scene{margin:0 0 1rem}
+.pic{position:relative}
+.mk{position:absolute;transform:translate(-50%,-50%);width:1.75rem;height:1.75rem;border-radius:50%;
+background:var(--ink);color:var(--paper);font-weight:700;font-size:1rem;line-height:1.75rem;text-align:center;
+box-shadow:0 0 0 2px var(--paper);font-variant-numeric:tabular-nums}
+.labels{margin:.75rem 0 0;padding:0;list-style:none;display:grid;gap:.35rem}
+.labels li{display:flex;gap:.6rem;align-items:baseline}
+.labels .n{flex:none;width:1.75rem;height:1.75rem;border-radius:50%;background:var(--ink);color:var(--paper);
+font-weight:700;font-size:1rem;line-height:1.75rem;text-align:center}
+.swatch{display:inline-block;width:1.1em;height:.8em;background:var(--mat);border:2px solid var(--ink);vertical-align:-.05em;border-radius:2px}
+
+.inked .fibre{fill:none;stroke:var(--mat-s);stroke-width:1.1;stroke-linecap:round;opacity:.7}
+.inked .stain{opacity:.92}
+.inked .trace{opacity:.6}
+.inked .water-all{opacity:0}
+.inked .water.soak{opacity:.8}.inked .water.film{opacity:.9}
+.inked .wisp{fill:none;stroke:var(--water);stroke-width:2.8;stroke-linecap:round;opacity:0}
+.inked .drop{opacity:0}
+.inked .a{transform-box:fill-box}
+.replay{display:none;min-height:48px;font:inherit;font-weight:600;border:0;border-radius:8px;background:var(--ink);color:var(--paper);padding:0 1.25rem;margin-top:.5rem}
+@media (prefers-reduced-motion:no-preference){
+ .js .replay{display:inline-block}
+ .js .take .a{animation:var(--k) var(--d,1s) var(--e,ease) var(--t,0s) 1 both;animation-play-state:paused}
+ .js .take.go .a{animation-play-state:running}
+ .js .take .drop{--k:fall;--d:.75s;--e:cubic-bezier(.55,0,1,.45);transform-origin:50% 100%}
+ .js .take .grow-oil{--k:grow;--d:1.5s;--t:.8s;--e:cubic-bezier(.16,1,.3,1);transform-origin:center}
+ .js .take .trace{--k:appear;--d:.3s;--t:.7s}
+ .js .take .grow-water{--k:grow;--d:.7s;--t:.95s;--e:cubic-bezier(.16,1,.3,1);transform-origin:center}
+ .js .take .water-all{--k:evaporate;--d:4s;--t:.95s;--e:linear}
+ .js .take .wisp{--k:rise;--d:1.9s;--e:cubic-bezier(.22,.61,.36,1)}
+}
+@keyframes fall{0%{transform:translateY(-112px);opacity:1}86%{transform:translateY(0);opacity:1}100%{transform:translateY(0) scale(1.6,.35);opacity:0}}
+@keyframes grow{from{transform:scale(.04)}}
+@keyframes appear{from{opacity:0}}
+@keyframes evaporate{0%{opacity:0}12%{opacity:1}40%{opacity:1}100%{opacity:0}}
+@keyframes rise{0%{opacity:0;transform:translateY(0)}35%{opacity:.85}100%{opacity:0;transform:translateY(-30px)}}
+.spacer{height:0}</style>
+</head>
+<body>
+<main>
+<a class="back" href="/proofs/">All proofs</a>
+<h1>Proof 2: Take-in, outdoor mat</h1>
+<p><span class="swatch" aria-hidden="true"></span> Mat</p>
+<div class="spacer" aria-hidden="true"></div>
+<div class="take" id="take"><figure class="scene "><div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="outdoor-t outdoor-d" class="inked section"><title id="outdoor-t">Cross-section of the outdoor mat on the ground: oil held in its centre layer, rainwater gone.</title><desc id="outdoor-d">The outdoor mat lies on the ground. It has three layers: a UV-resistant top, a meltblown centre and an impermeable bottom. A drop of oil and drops of rain fall on it. The oil passes the top layer and stays as a dark stain in the meltblown centre. The rainwater collects in the mat and then evaporates, so at the end only the oil stain remains. Layer thickness is drawn larger than true.</desc><g id="outdoor-ground"><path class="ground" d="M0 280L360 280L360 220L0 220Z"/></g><g id="outdoor-ground-line"><path class="k light" d="M0 220 C79 219.6, 158.9 219.4, 360 220 M0 220 C107.2 219.8, 215 219.7, 360 220"/></g><g id="outdoor-stone-1"><path class="stone" d="M36 248a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z"/><path class="k hair" d="M39.2 243.6 C39.9 243.3, 41.4 243.3, 42.1 243.7 C42.8 244.1, 43.1 245.3, 43.3 246 C43.5 246.8, 43.5 247.2, 43.3 248.1 C43.1 248.9, 42.6 250.2, 42.1 251 C41.5 251.8, 40.9 252.7, 40.1 252.8 C39.2 252.8, 37.5 252, 36.9 251.2 C36.3 250.5, 36.4 249.2, 36.4 248.2 C36.5 247.3, 37 246.5, 37.3 245.8 C37.6 245.1, 38 244.3, 38.4 244.1 C38.8 243.9, 39.4 244.5, 39.6 244.5 M38.9 245.1 C39.4 245, 40 243.7, 40.9 244 C41.8 244.4, 43.8 246.5, 44.2 247.2 C44.5 248, 43.4 248.1, 43 248.7 C42.6 249.4, 42.5 250.3, 42 251.1 C41.4 251.8, 40.4 253.1, 39.7 253.1 C39.1 253.1, 38.6 252.1, 38 251.3 C37.4 250.5, 36.6 249.5, 36.3 248.3 C36.1 247.2, 35.9 244.9, 36.6 244.3 C37.2 243.7, 39.8 244.7, 40.1 244.5 C40.4 244.3, 38.6 243, 38.5 242.9"/></g><g id="outdoor-stone-2"><path class="stone" d="M115 262a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/><path class="k hair" d="M119.8 256.9 C120.8 256.7, 121.3 257.2, 122.2 257.8 C123.1 258.4, 124.9 259.5, 125.4 260.6 C126 261.7, 125.9 263.2, 125.2 264.2 C124.6 265.2, 122.6 266.2, 121.7 266.6 C120.7 267, 120.4 266.7, 119.5 266.5 C118.5 266.4, 116.7 266.4, 115.9 265.6 C115 264.8, 114.4 263, 114.5 261.7 C114.5 260.4, 115.3 258.7, 116.1 257.8 C116.9 256.9, 118.7 256.3, 119.5 256.3 C120.2 256.2, 120.7 257.4, 120.6 257.5 M121.8 258 C122.6 258, 122.7 257.5, 123.4 258 C124.1 258.6, 125.7 260.3, 125.8 261.4 C126 262.5, 125.2 263.7, 124.2 264.6 C123.3 265.5, 121 266.5, 119.9 266.7 C118.9 266.9, 118.6 266.4, 117.9 265.7 C117.1 265.1, 115.7 263.7, 115.4 262.8 C115.1 261.9, 115.5 261.1, 116.1 260.1 C116.6 259.1, 117.6 257.6, 118.6 257 C119.6 256.5, 121.4 257, 122.1 257 C122.7 257, 122.5 257, 122.3 257.1"/></g><g id="outdoor-stone-3"><path class="stone" d="M201 242a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z"/><path class="k hair" d="M205.8 238.3 C206.5 238.3, 207.2 237.6, 207.8 238.2 C208.3 238.8, 208.8 240.9, 208.9 241.8 C209.1 242.8, 209 243.2, 208.6 244 C208.3 244.7, 207.8 246, 206.9 246.3 C205.9 246.6, 203.6 246, 202.7 245.7 C201.8 245.5, 201.8 245.4, 201.5 244.6 C201.3 243.9, 201 242.1, 201.2 241.2 C201.5 240.2, 202.4 239.4, 203.1 238.9 C203.8 238.4, 205 238.4, 205.5 238.4 C206 238.3, 206 238.8, 206 238.8 M206 238.7 C206.6 238.8, 206.3 239.1, 207 239.3 C207.7 239.6, 209.9 239.6, 210.1 240.4 C210.4 241.3, 209.2 243.8, 208.4 244.6 C207.7 245.4, 206.7 245.1, 205.7 245.3 C204.8 245.6, 203.4 246.4, 202.6 246.4 C201.8 246.3, 201.2 245.9, 201.1 245.1 C201 244.4, 201.8 242.9, 201.8 242 C201.9 241.1, 201 240.4, 201.6 239.6 C202.2 238.9, 204.7 237.4, 205.3 237.3 C205.9 237.3, 205.3 238.7, 205.1 239"/></g><g id="outdoor-stone-4"><path class="stone" d="M295 258a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/><path class="k hair" d="M301.6 253.5 C302.7 253.8, 303.6 254.1, 304.3 255.1 C304.9 256.1, 305.6 258.4, 305.4 259.6 C305.2 260.8, 304.1 261.7, 303.1 262.3 C302 262.9, 300.4 263.2, 299.3 263.2 C298.3 263.1, 297.5 262.6, 296.7 261.9 C295.9 261.2, 294.8 260.3, 294.7 259.2 C294.5 258.1, 294.9 256.5, 295.6 255.5 C296.2 254.6, 297.3 253.6, 298.4 253.3 C299.6 252.9, 302 253.3, 302.5 253.3 C303.1 253.4, 302.2 253.3, 302 253.5 M299.8 252.5 C300.8 252.4, 301.9 253.5, 302.5 254.2 C303.2 255, 303.4 256, 303.6 256.8 C303.8 257.7, 304 258.5, 303.8 259.4 C303.5 260.2, 302.7 261.6, 302.1 262 C301.4 262.5, 300.8 261.9, 299.7 262 C298.7 262, 297 263, 296 262.3 C295 261.6, 294 259, 293.9 257.6 C293.8 256.2, 294.6 254.6, 295.4 254 C296.1 253.3, 297.8 253.9, 298.4 253.8 C299.1 253.7, 299.1 253.5, 299.2 253.5"/></g><g id="outdoor-bottom"><path class="mat s" d="M16 220L344 220L344 208L16 208Z"/><path class="k heavy" d="M16 220 C87.8 220.7, 158.1 220.3, 344 220 M16 220 C126.1 218.6, 237.5 219.5, 344 220 M344 220 C343.3 216.8, 344.9 211.9, 344 208 M344 220 C344.4 215.6, 343.7 212, 344 208 M344 208 C239.3 207.5, 134.9 208.8, 16 208 M344 208 C267.2 207.9, 190.2 208.6, 16 208 M16 208 C15.2 211.8, 15.7 216.9, 16 220 M16 208 C16.4 211.3, 15.8 214.2, 16 220"/></g><g id="outdoor-centre"><path class="mat" d="M16 208L344 208L344 162L16 162Z"/><path class="k heavy" d="M16 208 C92.5 209.6, 169.2 209.6, 344 208 M16 208 C84.8 209.1, 153.8 209.2, 344 208 M344 208 C344.5 197.9, 344.2 187.9, 344 162 M344 208 C344.1 190.5, 343.9 174.5, 344 162 M344 162 C221.5 162.2, 97.3 163.8, 16 162 M344 162 C240.2 161.3, 135.8 161.4, 16 162 M16 162 C15.5 175.7, 15.5 191.8, 16 208 M16 162 C15.3 174.5, 16 186.4, 16 208"/></g><g id="outdoor-top"><path class="mat t" d="M16 162L344 162L344 146L16 146Z"/><path class="k heavy" d="M16 162 C134.5 160.2, 255.2 160.6, 344 162 M16 162 C122.8 161.3, 229.7 160.5, 344 162 M344 162 C344.3 157.3, 343.5 153.2, 344 146 M344 162 C344.2 155.7, 343.8 149.7, 344 146 M344 146 C271.2 146.5, 197.8 146.6, 16 146 M344 146 C254.3 146.4, 164.8 146.1, 16 146 M16 146 C15.1 150.3, 14.9 152.5, 16 162 M16 146 C16.6 149.8, 16 153.4, 16 162"/></g>
+<defs>
+ <pattern id="outdoor-fibre" width="9" height="7" patternUnits="userSpaceOnUse"><path d="M0 2l6 1.5M4 5.5l5 -1.2" class="fibre"/></pattern>
+ <clipPath id="outdoor-cc"><rect x="18" y="163.5" width="324" height="43"/></clipPath>
+ <clipPath id="outdoor-tc"><rect x="18" y="138" width="324" height="23.5"/></clipPath>
+ <mask id="outdoor-om" maskUnits="userSpaceOnUse" x="0" y="0" width="360" height="300"><ellipse class="a grow-oil" cx="130" cy="185" rx="78" ry="22" fill="#fff"/></mask>
+ <mask id="outdoor-wm" maskUnits="userSpaceOnUse" x="0" y="0" width="360" height="300"><ellipse class="a grow-water" cx="256" cy="150" rx="84" ry="22" fill="#fff"/></mask>
+</defs>
+<rect x="18" y="163.5" width="324" height="43" fill="url(#outdoor-fibre)"/>
+<g clip-path="url(#outdoor-cc)"><g mask="url(#outdoor-om)"><path class="oil stain" d="M194.7 185C196.2 187.3 193.7 190.3 189.5 192.4C185.3 194.5 177.5 196.8 169.6 197.8C161.7 198.9 150.6 198.6 142 198.6C133.5 198.7 126.5 198.4 118.5 198.1C110.4 197.7 101.5 197.7 94 196.7C86.5 195.7 78.5 194 73.4 192C68.4 190.1 61.9 187.2 63.4 185C64.9 182.8 78.5 181.4 82.4 179.1C86.4 176.8 81.5 172.7 87.2 171.2C92.9 169.6 107.5 170 116.7 169.9C125.9 169.9 134.5 170.3 142.4 171C150.2 171.7 157.5 172.8 163.8 174.1C170.2 175.3 175.3 176.9 180.4 178.7C185.6 180.6 193.2 182.7 194.7 185Z"/></g></g>
+<path class="oil a trace" d="M124 147h12l-2 14h-8z"/>
+<g class="a water-all"><g mask="url(#outdoor-wm)">
+ <g clip-path="url(#outdoor-tc)"><rect class="water soak" x="184" y="146" width="144" height="16"/></g>
+ <path class="water film" d="M186 146.5C216 135 296 135 326 146.5Z"/>
+</g></g>
+<g transform="translate(228 136)"><path class="a wisp" style="--t:2.7s" d="M0 0c-6 -7 6 -12 0 -19s6 -12 0 -19"/></g>
+<g transform="translate(256 130)"><path class="a wisp" style="--t:3s" d="M0 0c-6 -7 6 -12 0 -19s6 -12 0 -19"/></g>
+<g transform="translate(284 136)"><path class="a wisp" style="--t:3.3s" d="M0 0c-6 -7 6 -12 0 -19s6 -12 0 -19"/></g>
+<g transform="translate(130 149)"><path class="a drop oil" style="--t:0s;--d:.85s" d="M0 -31C-3 -22 -12 -13 -12 -5A12 12 0 0 0 12 -5C12 -13 3 -22 0 -31Z"/></g>
+<g transform="translate(222 149)"><path class="a drop water" style="--t:.25s" d="M0 -22C-2 -15 -8 -9 -8 -4A8 8 0 0 0 8 -4C8 -9 2 -15 0 -22Z"/></g>
+<g transform="translate(256 149)"><path class="a drop water" style="--t:.45s" d="M0 -22C-2 -15 -8 -9 -8 -4A8 8 0 0 0 8 -4C8 -9 2 -15 0 -22Z"/></g>
+<g transform="translate(290 149)"><path class="a drop water" style="--t:.65s" d="M0 -22C-2 -15 -8 -9 -8 -4A8 8 0 0 0 8 -4C8 -9 2 -15 0 -22Z"/></g></svg><span class="mk" style="left:1.7%;top:55%" aria-hidden="true">1</span><span class="mk" style="left:11.7%;top:66.1%" aria-hidden="true">2</span><span class="mk" style="left:98.3%;top:76.4%" aria-hidden="true">3</span><span class="mk" style="left:58.9%;top:66.1%" aria-hidden="true">4</span><span class="mk" style="left:90.6%;top:40%" aria-hidden="true">5</span></div><figcaption><ol class="labels"><li><span class="n" aria-hidden="true">1</span><span>UV top layer</span></li><li><span class="n" aria-hidden="true">2</span><span>Meltblown centre: holds the oil</span></li><li><span class="n" aria-hidden="true">3</span><span>Impermeable bottom</span></li><li><span class="n" aria-hidden="true">4</span><span>Oil</span></li><li><span class="n" aria-hidden="true">5</span><span>Rain: collects, then evaporates</span></li></ol></figcaption></figure><button class="replay" type="button" data-replay="#take">Play again</button></div>
+</main>
+<script>
+(() => {
+  const els = document.querySelectorAll('.take');
+  if (!('IntersectionObserver' in window)) { els.forEach((e) => e.classList.add('go')); return; }
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('go'); io.unobserve(e.target); } }),
+    { threshold: 0, rootMargin: '0px 0px -25% 0px' });
+  els.forEach((e) => io.observe(e));
+  document.querySelectorAll('[data-replay]').forEach((b) => b.addEventListener('click', () => {
+    const t = document.querySelector(b.dataset.replay);
+    t.classList.add('go');
+    t.getAnimations({ subtree: true }).forEach((a) => { a.cancel(); a.play(); });
+  }));
+})();
+</script></body>
+</html>

@@ -1,0 +1,422 @@
+{
+ "id": "scale",
+ "view": "axon",
+ "seed": 5103,
+ "unit": "in",
+ "viewBox": [
+  360,
+  440
+ ],
+ "scale": 1,
+ "origin": [
+  0,
+  0
+ ],
+ "ink": {
+  "roughness": 0.8,
+  "bowing": 0.6,
+  "strokeWidth": 2,
+  "multiStroke": true
+ },
+ "frames": {
+  "roll": {
+   "scale": 4.2,
+   "origin": [
+    150,
+    112
+   ]
+  },
+  "pallet": {
+   "scale": 2.1,
+   "origin": [
+    112,
+    268
+   ]
+  },
+  "trailer": {
+   "scale": 0.5,
+   "origin": [
+    10,
+    404
+   ]
+  }
+ },
+ "alt": "Three steps of private-label scale: one roll, a pallet of rolls, a trailer of pallets.",
+ "long": "First, one roll of mat lying on its side. Second, the same rolls stacked on a wooden pallet. Third, a trailer seen with its near wall cut away, loaded along its length with pallets of rolls. Each step is drawn larger than the next so its parts can be seen; the counts of rolls and pallets are illustrations, not quantities.",
+ "elements": [
+  {
+   "id": "roll",
+   "kind": "roll",
+   "frame": "roll",
+   "at": [
+    0,
+    6,
+    0
+   ],
+   "r": 6,
+   "len": 36,
+   "ink": "heavy",
+   "turns": 3
+  },
+  {
+   "id": "pallet-base",
+   "kind": "box",
+   "frame": "pallet",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "size": [
+    48,
+    5,
+    40
+   ],
+   "fill": "timber",
+   "ink": "heavy"
+  },
+  {
+   "id": "pallet-rolls",
+   "kind": "repeat",
+   "frame": "pallet",
+   "n": [
+    4,
+    3,
+    1
+   ],
+   "step": [
+    12,
+    12,
+    0
+   ],
+   "of": {
+    "kind": "roll",
+    "at": [
+     6,
+     11,
+     2
+    ],
+    "r": 6,
+    "len": 36,
+    "ink": "light",
+    "turns": 0
+   }
+  },
+  {
+   "id": "trailer-back",
+   "kind": "poly",
+   "frame": "trailer",
+   "pts": [
+    [
+     0,
+     0,
+     102
+    ],
+    [
+     636,
+     0,
+     102
+    ],
+    [
+     636,
+     110,
+     102
+    ],
+    [
+     0,
+     110,
+     102
+    ]
+   ],
+   "fill": "shell",
+   "ink": "light"
+  },
+  {
+   "id": "trailer-deck",
+   "kind": "box",
+   "frame": "trailer",
+   "at": [
+    0,
+    -10,
+    0
+   ],
+   "size": [
+    636,
+    10,
+    102
+   ],
+   "fill": "steel",
+   "ink": "heavy"
+  },
+  {
+   "id": "far-base",
+   "kind": "repeat",
+   "frame": "trailer",
+   "n": [
+    13,
+    1,
+    1
+   ],
+   "step": [
+    48.5,
+    0,
+    0
+   ],
+   "of": {
+    "kind": "box",
+    "at": [
+     4,
+     0,
+     58
+    ],
+    "size": [
+     48,
+     5,
+     40
+    ],
+    "fill": "timber",
+    "ink": "hair"
+   }
+  },
+  {
+   "id": "far-load",
+   "kind": "repeat",
+   "frame": "trailer",
+   "n": [
+    13,
+    1,
+    1
+   ],
+   "step": [
+    48.5,
+    0,
+    0
+   ],
+   "of": {
+    "kind": "box",
+    "at": [
+     4,
+     5,
+     60
+    ],
+    "size": [
+     48,
+     36,
+     36
+    ],
+    "fill": "mat",
+    "ink": "hair"
+   }
+  },
+  {
+   "id": "near-base",
+   "kind": "repeat",
+   "frame": "trailer",
+   "n": [
+    13,
+    1,
+    1
+   ],
+   "step": [
+    48.5,
+    0,
+    0
+   ],
+   "of": {
+    "kind": "box",
+    "at": [
+     4,
+     0,
+     6
+    ],
+    "size": [
+     48,
+     5,
+     40
+    ],
+    "fill": "timber",
+    "ink": "hair"
+   }
+  },
+  {
+   "id": "near-load",
+   "kind": "repeat",
+   "frame": "trailer",
+   "n": [
+    13,
+    1,
+    1
+   ],
+   "step": [
+    48.5,
+    0,
+    0
+   ],
+   "of": {
+    "kind": "box",
+    "at": [
+     4,
+     5,
+     8
+    ],
+    "size": [
+     48,
+     36,
+     36
+    ],
+    "fill": "mat",
+    "ink": "light"
+   }
+  },
+  {
+   "id": "trailer-nose",
+   "kind": "poly",
+   "frame": "trailer",
+   "pts": [
+    [
+     636,
+     0,
+     0
+    ],
+    [
+     636,
+     0,
+     102
+    ],
+    [
+     636,
+     110,
+     102
+    ],
+    [
+     636,
+     110,
+     0
+    ]
+   ],
+   "fill": "shell s",
+   "ink": "heavy"
+  },
+  {
+   "id": "cut-top",
+   "kind": "polyline",
+   "frame": "trailer",
+   "pts": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     110,
+     0
+    ],
+    [
+     636,
+     110,
+     0
+    ]
+   ],
+   "ink": "light",
+   "dash": true
+  },
+  {
+   "id": "roof-back",
+   "kind": "polyline",
+   "frame": "trailer",
+   "pts": [
+    [
+     0,
+     110,
+     0
+    ],
+    [
+     0,
+     110,
+     102
+    ],
+    [
+     636,
+     110,
+     102
+    ]
+   ],
+   "ink": "light"
+  },
+  {
+   "id": "wheel-1",
+   "kind": "circle",
+   "frame": "trailer",
+   "at": [
+    60,
+    -30,
+    0
+   ],
+   "r": 20,
+   "fill": "tyre",
+   "ink": "heavy"
+  },
+  {
+   "id": "wheel-2",
+   "kind": "circle",
+   "frame": "trailer",
+   "at": [
+    108,
+    -30,
+    0
+   ],
+   "r": 20,
+   "fill": "tyre",
+   "ink": "heavy"
+  },
+  {
+   "id": "landing-leg",
+   "kind": "line",
+   "frame": "trailer",
+   "from": [
+    520,
+    -10,
+    0
+   ],
+   "to": [
+    520,
+    -48,
+    0
+   ],
+   "ink": "heavy"
+  }
+ ],
+ "markers": [
+  {
+   "n": 1,
+   "frame": "roll",
+   "at": [
+    -16,
+    16,
+    0
+   ],
+   "label": "A roll"
+  },
+  {
+   "n": 2,
+   "frame": "pallet",
+   "at": [
+    -14,
+    36,
+    0
+   ],
+   "label": "A pallet of rolls"
+  },
+  {
+   "n": 3,
+   "frame": "trailer",
+   "at": [
+    40,
+    150,
+    0
+   ],
+   "label": "A trailer of pallets"
+  }
+ ]
+}
