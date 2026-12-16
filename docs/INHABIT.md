@@ -4,7 +4,7 @@ Brief: recognition-document.md, map.md, the five reader cards (Sorbents base app
 
 **Phone width used: 390 x 844 CSS px, device scale 3, WebKit with iPhone 13 emulation** (Playwright). v1 used 500 px; every v1 "tight at 500" item has been re-read at 390 here. One file is wider: 32-agents.md-full-390.jpg is 2940 px wide because agents.md is a plain-text file laid out wide; every other `-390` file is 1170 px (390 x 3). Desktop: Chromium 1440 x 900 (device scale 1), top-of-page shots for the 27 core URLs (home, 8 collections, 13 products, 5 pages).
 Limits of the method: this is emulation on a cloud machine, not a real iPhone on a mobile network. Core Web Vitals, real Safari scroll behaviour and font rendering on device are not measured (U).
-Public pages only. Nothing was submitted, signed in or bought, no account was made, nothing was added to the cart (the cart was only opened, empty). The quote form was opened and closed without sending. No customer contact details are copied here; the one company phone, fax and street address printed in the live footer are not repeated.
+Public pages only. Nothing was submitted, signed in or bought, no account was made, nothing was added to the cart in the 15 Dec walk (the cart was only opened, empty). The 16 Dec cart walk (section 12) did add items, by Ashrey's approval, and emptied them again. The quote form was opened and closed without sending. No customer contact details are copied here; the one company phone, fax and street address printed in the live footer are not repeated.
 Marks used on every fact: **O** observed (screenshot file named, or page text read from the live DOM and saved in `inhabit2/meta-*.json`, with the screenshot beside it); **I** inferred (reason given); **U** unknown (what would settle it); **L** left behind (true of the old site, ruled out of the new one).
 Screenshots: `/home/claude/sorbents/open-walk/inhabit2/` (286 images, 9 data files and 87 saved page-text files; section 10). File names are quoted without the folder.
 
@@ -33,7 +33,7 @@ Screenshots: `/home/claude/sorbents/open-walk/inhabit2/` (286 images, 9 data fil
 | Feed and error | 3 | 3 | 37 policies/contact-information (404), 38 products.json (no screenshot of value, text read), 39 a made-up URL (404) |
 | **Total** | **86** | **86** | plus reader-path shots P0-P5 and extras X1-X7 (section 6) |
 
-Not reached: none returned an error except the two deliberate 404 probes. Not walked: blog index pages 3 to 6 (the 47 articles themselves, which they list, were all walked), the third-party iubenda privacy and cookie pages (off-site), the `/.well-known/ucp` and `/api/ucp/mcp` endpoints named in agents.md (machine endpoints, not pages), and the cart with an item in it (rule: no adding to cart; see 8).
+Not reached: none returned an error except the two deliberate 404 probes. Not walked: blog index pages 3 to 6 (the 47 articles themselves, which they list, were all walked), the third-party iubenda privacy and cookie pages (off-site), the `/.well-known/ucp` and `/api/ucp/mcp` endpoints named in agents.md (machine endpoints, not pages), (the cart with items in it was walked on 16 Dec: section 12).
 
 ---
 
@@ -148,14 +148,14 @@ Not reached: none returned an error except the two deliberate 404 probes. Not wa
 | FAQ: three groups (Orders 12 questions, Shipping 10, Returns 3), 25 entries, search box; copy is the fabric store's ("fabrics", "mystery" wording, "support@wazoodle.com" in the own-carrier answer); two questions repeat in Orders and Returns, so 23 unique | O | X1-faq-all-open-top.jpg, X7-faq-own-carrier.jpg; answers in faq-answers.json |
 | No FAQ question about choosing a mat, spill type, capacity, SDS, private label, bulk or distributors | O | full list of 25 questions in faq-answers.json |
 | "Do you ship to my country?": "We ship to every country except for China" | O | X7-faq-ship-country.jpg |
-| Shipping cost: add to cart, then Calculate Shipping under Cart Total with state and zip | O (instruction text) | X7-faq-shipping-cost.jpg |
+| Shipping cost: add to cart, then Calculate Shipping under Cart Total with state and zip. **Observed 16 Dec: the calculator returns no rate and says "Sorry, we do not ship to this destination." (section 12)** | O (instruction text; calculator result 16 Dec) | X7-faq-shipping-cost.jpg |
 | Duties: not included in the price (the recipient pays them on delivery). Canada orders: "We handle ALL taxes, import duties, customs & brokerage fees for you" **and** "a flat fee of $5 or $10 per package for the brokerage fees plus any HST or GST, depending on the final destination". v1 was right about the fee; the first v2 draft was wrong. The fee lives only in this FAQ answer, not on any product page or at the cart | O | X7-faq-duties.jpg (the answer's end is below the first screen of the shot); full answer text `text/pages_faq-all-answers-full.txt` |
 | Local pickup at the warehouse is offered | O | X7-faq-pickup.jpg |
 | Own carrier: contact us so the option can be activated, put carrier details in the cart notes | O | X7-faq-own-carrier.jpg |
 | Returns: "Sorry we don't accept any returns" (also the refund policy, and the footer on every page) | O | X7-faq-returns.jpg; 33 |
 | Shipping policy: "within 1 to 3 days", open Monday to Friday 10 am to 5 pm Eastern | O | 34-policies_shipping-policy-top-390.jpg |
 | Footer on every page: "All orders ship out from our facilities in either Canada or USA"; USD; no returns; mobile, fax, email, a Bensalem PA address; payment-method icons; blog, search, privacy, cookie, terms, refund, shipping links | O | X3-home-footer-readable.jpg |
-| Cart (empty): "Your cart is empty" and a continue-shopping link. v1 saw a $5 sample line with "Translation missing: en.cart.general.total_line_price", a Calculate Shipping control and a notes box about shipping account numbers | O for the empty cart; v1's three cart items are carried as I here (not re-seen: the rule forbids adding to the cart) | P1-shop-08-cart-empty.jpg, 30-cart-top-390.jpg |
+| Cart (empty): "Your cart is empty" and a continue-shopping link. v1 saw a $5 sample line with "Translation missing: en.cart.general.total_line_price", a Calculate Shipping control and a notes box about shipping account numbers | O. Empty cart seen 15 Dec; the three v1 cart items ("Translation missing", Calculate Shipping, shipping-account notes box) were **re-seen as O on 16 Dec** with items in the cart (section 12) | P1-shop-08-cart-empty.jpg, 30-cart-top-390.jpg |
 
 ### 3.10 About, the draft page, search, agents.md
 | Fact | Mark | File |
@@ -262,7 +262,7 @@ Each path below was walked this session with the screenshots named. "Constructed
 11. **Buyer-word product titles and the topic coverage of the 47 articles** ("StickyBack Anti-Slip Absorbent Mats", "Absorbent Mats for Auto/Vehicle Leaks", "Surgical Cleanliness...", "Why Wholesalers Should Sell StickyBack..."). *Why:* these are the indexed doors in; their URLs need 301 redirects, not 404s, on the move. **Rule:** keep the topic and the redirect, not the banned words. The titles that carry "NFSI Certification" (71), "Biodegradable" (77, 86) or "tariff-free" (76) are retitled without those words (words by content-emergence) or left behind; the redirect still points at whatever replaces them.
 12. **A search-by-word box that finds products and posts** (P4-clinic-01: 12 hits for a surgery phrase). *Why:* the only route by which a clinic reader finds W-401 today.
 13. **The "Buy in BULK" size-and-pack grid** (Pallet of 8 or 40 rolls, by width): the packs per pallet answer Auto Haus's pallet question. Keep the facts; drop the prices.
-14. **A published ship-to answer** (every country except China; duties and taxes are the recipient's except Canada, where we handle taxes, duties and customs and charge a flat $5 or $10 per package brokerage fee plus any HST or GST; local pickup; own-carrier option). *Why:* 16% of buyer threads ask about shipping abroad; the old answer exists only in the FAQ, is buried, and is in the fabric store's words. The Canada fee is not stated on any product page or at the cart.
+14. **A published ship-to answer** (cart evidence 16 Dec: the old cart shows no freight or delivered price to anyone, see section 12) (every country except China; duties and taxes are the recipient's except Canada, where we handle taxes, duties and customs and charge a flat $5 or $10 per package brokerage fee plus any HST or GST; local pickup; own-carrier option). *Why:* 16% of buyer threads ask about shipping abroad; the old answer exists only in the FAQ, is buried, and is in the fabric store's words. The Canada fee is not stated on any product page or at the cart.
 15. **Opening hours stated** (10 am to 5 pm Eastern, Monday to Friday). *Why:* it answers "is anyone there"; today it hides behind a map error (X2-contact-hours).
 16. **The "Made in USA" statement, led from the home page** (the old chip sits on every page: P0, 01-home-top-390.jpg). *Why:* the origin ruling is Made in USA and Home leads with it; the old chip is kept in spirit, but not on Rag Rug (Made in Canada) and not beside "North America" wording.
 17. **The recycled-content line ("made of up to 90% recycled materials", home hero, 01-home-top-390.jpg)** as a claim candidate. *Why:* it is the brief's through-line number. It stays only after content-emergence checks it against Owl Numbers and the Products table (W-401's own table says 51% or more, P4-clinic-07), so the figure per product, not the blanket line, is what the new site shows.
@@ -288,7 +288,7 @@ Each path below was walked this session with the screenshots named. "Constructed
 15. **A contact form with three fields and "as soon as possible".** *Why:* replaced by Request a quote with spec, part number and country, and a stated one-business-day reply.
 16. **A plain-text phone number.** *Why:* it becomes a tap-to-call link.
 17. **The "Calculate Shipping"-only path for pallets** (card-1 asked about pallet delivery and a lift gate). *Why:* freight is answered in the quote.
-18. **The "Translation missing" label in the cart** (seen in v1, I here). *Why:* a theme bug; the cart moves to Wazoodle.
+18. **The "Translation missing" label in the cart** (seen in v1; **O on 16 Dec**, once per line item: "Translation missing: en.cart.general.total_line_price"). *Why:* a theme bug; the cart moves to Wazoodle.
 19. **The "In stock" and "In stock, ready to be shipped" labels** on every card and product page (P1-shop-03, 18). *Why:* ruling: no stock counts, and single-roll stock lives on Wazoodle; the label is not a count but it is a stock statement the new site will not make. Stock and lead-time questions (6% of threads) are answered in the reply.
 20. **The old policy pages as pages** (refund, shipping, terms, the iubenda privacy and cookie links): their content is placed per KEEP 19; the pages themselves are replaced by the new site's own and redirected. *Why:* they are the fabric store's wording and a mix of two businesses.
 
@@ -322,7 +322,7 @@ The 15 unsupported statements, one by one:
 3. Style dropdown contents, Rag Rug 12 options, 5 sold out: **O**, option text in paths-log.json; sold-out flags in products.json (the dropdown itself shown closed; its opened list as screenshot: U, a native iOS picker is not capturable in emulation).
 4. Screenshot 24 cited for $5 and USA row: **fixed**. The $5 now cites P1-shop-06 and the feed; the USA row cites P1-shop-06-ragrug-w278-spec-table.jpg (Rag Rug) and P1-shop-04 (StickyBack).
 5. Other capacities: **O**, 4 spec-table shots, one per mat.
-6. Cart "Calculate Shipping" and "Translation missing": **downgraded**. Calculate Shipping is now cited to the FAQ answer (X7-faq-shipping-cost); "Translation missing" is v1-only, marked I, no longer asserted as O.
+6. Cart "Calculate Shipping" and "Translation missing": **downgraded** on 15 Dec, then **upgraded back to O on 16 Dec** by the cart walk (section 12). Calculate Shipping is now cited to the FAQ answer (X7-faq-shipping-cost); "Translation missing" is v1-only, marked I, no longer asserted as O.
 7. FAQ groups, ship-to, Canada, pickup, no returns: **O**, X7-faq-ship-country, -duties, -pickup, -returns. The Canada brokerage fee ($5 or $10 per package plus HST or GST) **is** in the duties answer; the first draft wrongly said it was not found. Corrected in 3.9 and KEEP 14.
 8. Footer ship-from line and address: **O**, X3-home-footer-readable.jpg.
 9. Contact attach-file and Hours & Location: **O**, P2-private-02, X2-contact-hours.jpg.
@@ -337,7 +337,7 @@ O4 (OPEN-WIDE) is not in this file's scope: the device split of the old site is 
 
 ## 9. What I could not do
 - **A real iPhone or network:** WebKit emulation only. Pop-up dismissal, native pickers (the Style dropdown opened), tap-target sizes on glass and Core Web Vitals are U.
-- **Add to cart / cart tail:** forbidden by the brief. The cart's shipping and notes controls are therefore not re-seen (v1 only).
+- **Add to cart / cart tail:** was forbidden on 15 Dec; done on 16 Dec with approval (section 12). Still not done: a real delivered price (needs an address, which the walk may not enter), and a Canada or pallet order.
 - **Blog index pages 3 to 6:** not walked (their 47 articles all were).
 - **Reply time and who answers:** needs a sent form; none was sent.
 - **Indexing status of the draft finder page** and its search traffic: not queryable here.
@@ -378,3 +378,57 @@ Folder `/home/claude/sorbents/open-walk/inhabit2/`, 286 images and 9 JSON data f
 | **m-9** biodegradable counts | 3.11 states both counts: 21 of 84 saved pages carry the word in visible text (8 more than once); at HTML level every page carries it via the menu entry. The check in P13 must say which. |
 
 Nothing in this pass changed a ruling. No form was sent, nothing was added to the cart, no account was made; the pop-up dialog was removed from the page, not filled in, for the Y shots.
+
+---
+
+## 12. Cart walk 16 Dec (Ashrey approved walking the old store's cart)
+
+Method: Playwright, WebKit iPhone 13 emulation at 390 x 844 (scale 3) and Chromium 1440 x 900, against the live store, product `/products/sticky-back` (StickyBack W-280). Added one **36" x 50' Roll ($95.00, SKU AK-2053-Roll)** and one **Sticky Back Mat Sample ($5.00, SKU SB-Sample)** by the Style dropdown and Add to cart. Opened the cart, recorded every control, used the shipping calculator with the generic destination United States, New York, ZIP 10001, went to checkout and stopped at its first screen. Typed nothing into any checkout field, pressed no pay or submit button, entered no name, email, address, phone or payment. Then emptied the cart (`/cart/clear.js`, then "Your cart is empty" seen on both devices). Files: `inhabit2/Z1-mobile-*` and `Z1-desktop-*` (screenshots), `inhabit2/text/Z1-*` (page text, `Z1-*-cart-controls.json`, `Z1-shipping-rates-probe.json`). Scripts: `tools2/cart.py` to `cart5.py`. The scripts are the ones that drove it; the Z1 files are the record.
+
+### 12.1 What happens on Add to cart (O)
+- Add to cart on a product page goes **straight to the full /cart page** (no drawer, no mini-cart). Z1-mobile-04-after-add-36x50-390.jpg (the page after the second add).
+- The cart icon in the header shows the item count (2).
+
+### 12.2 The cart page, every control (O; Z1-mobile-05-cart-full-390.jpg, text/Z1-mobile-cart-with-items.txt, text/Z1-mobile-cart-controls.json)
+In page order at 390:
+1. Header cart icon with count badge, **Check out** button at top beside "Your cart" and "Subtotal $100.00".
+2. Per line item: photo (the roll's photo; the sample's pour photo), product name "StickyBack Anti-Slip Absorbent Mats (W-280)" (same name for the roll and the sample), Style, Price, SKU, **quantity stepper** (minus, number field, plus), the line total, and a round **X remove** button.
+3. **"Translation missing: en.cart.general.total_line_price"** printed on **every line item**, above the line total, in the page text (twice with two items). Confirmed O; v1 was right. It appears in the text at both widths.
+4. **Notes box**: label "Enter any notes, shipping account numbers & zip codes or special instructions:" over a textarea (name `note`, placeholder "Special instructions"). This is where the FAQ's own-carrier answer sends people.
+5. Subtotal ($100.00) and the line **"Taxes and shipping calculated at checkout"** ("shipping" is a link to the shipping policy).
+6. **Calculate Shipping** text button, which opens a form: Country (a list of about 240 countries), State (US states, territories and armed-forces codes), ZIP code, and a Calculate Shipping button; the toggle then reads "Hide shipping calculator".
+7. **Check out** button (second one, full width).
+8. Express buttons: **Shop Pay** and **PayPal** (two side by side).
+9. "Continue shopping" link.
+10. Footer: the "Quick Info" lines (ships from Canada or USA, USD, no returns or exchanges), contact block, payment icons, policy links.
+- **No discount or gift-card field** on the cart page. **No** estimated delivery date, no stock or lead-time text, no minimum-order or freight message, no free-shipping threshold, no upsell or "you may also like" row.
+- A green notification bell with a red "1" (the store's push-notification widget) floats over the left edge of the cart at 390 and covers part of the second line item's photo and, lower, the shipping result message.
+- Chromium 1440: same controls in a wider layout (Z1-desktop-22-cart-top-1440.jpg, Z1-desktop-23-cart-full-1440.jpg).
+
+### 12.3 The shipping calculator, as seen (O; this is design brief P9's evidence)
+- Filled with United States, New York, ZIP 10001 (Z1-mobile-12-calc-filled-390.jpg), pressed Calculate Shipping.
+- **Result, both devices: "Sorry, we do not ship to this destination."** (Z1-mobile-13-calc-result-390.jpg, Z1-desktop-25-calc-result-1440.jpg; text/Z1-*-calc-result.txt). No rate, no carrier, no freight line, no price, no delivery time.
+- Probed the same storefront endpoint the widget uses (`/cart/shipping_rates.json`) from the browser for seven generic destinations with the same cart: New York 10001, Pennsylvania 19020 (the warehouse's own town), California 90001, Texas 75001, Illinois 60601, Canada (Ontario) M5V 2T6, United Kingdom SW1A 1AA. **Every one returned HTTP 200 with an empty rate list** (`{"shipping_rates":[]}`; text/Z1-shipping-rates-probe.json). So the cart calculator showed no price for a US address, including the home state, nor for Canada.
+- What that does and does not mean: the calculator gives no price for this cart in any tested destination. **I** (not settled): the rates are probably supplied some other way at checkout, or the rate set does not cover this cart; the empty list does not prove that checkout has no rates. The cause is **U**; it is settled only by entering a real address at checkout, which this walk may not do. Not tested: a roll-only cart, a different product, a quantity change.
+- So the FAQ's instruction ("add to cart, then Calculate Shipping under Cart Total") **does not deliver a number** for a StickyBack roll plus sample to a New York ZIP. What a buyer is told at the cart is only "Taxes and shipping calculated at checkout".
+
+### 12.4 Checkout, first screen only (O; Z1-mobile-31/32-checkout-first-*-390.jpg, Z1-desktop-31/32-checkout-first-*-1440.jpg, text/Z1-*-checkout-first.txt)
+- The Check out button opens Shopify's one-page checkout on the store's own domain (`/checkouts/cn/...`), headed "SupAbsorb Tech" with the store logo area, **not** a separate checkout host.
+- Order of the screen at 390: "Order summary" bar with **Total price $100.00**; Express checkout (Shop Pay, PayPal, Google Pay, Venmo); OR; **Contact** (email field, "Email me with news and offers" box, Sign in link); **Delivery** (Country/Region, first name, last name, company, address, apartment, city, state, ZIP, phone); **Shipping method**; **Payment** (credit card fields, Shop Pay, PayPal, "Use shipping address as billing address" ticked); a Shop-account "Save my information" prompt; Total "2 items USD $100.00"; **Pay now $100.00**; Terms and policies link.
+- **Shipping method section reads only: "Enter your shipping address to view available shipping methods."** No delivery option, price or time is shown before an address is typed. The total is **$100.00 = the subtotal**: no shipping line, no tax line, no "calculated next step" line.
+- **Carry-over:** Country, State and ZIP appeared already filled (United States, New York, 10001), taken from what the cart calculator had been given. Nothing was typed in checkout by the walk. (A cart calculator entry therefore pre-fills the checkout.)
+- Delivery options and their prices are therefore **U**: they appear only after an address, which the walk may not enter. The first screen itself shows no freight or delivered cost.
+- The 1440 checkout shows the same sections in two columns.
+
+### 12.5 What this gives design brief P9 (freight and delivered cost)
+1. The old cart and the first checkout screen **never show a delivered price**: the calculator replied "we do not ship to this destination" for every destination tried, and checkout shows $100.00 and "Enter your shipping address to view available shipping methods." The only place a buyer could meet a shipping figure is after typing a full address (U).
+2. The FAQ sends buyers to a calculator that, in this test, gives them nothing. The old site's promise of a cart-side estimate is not kept. **The new site must not promise one** unless Wazoodle's checkout is shown to give a rate before an address (U for Wazoodle; test it).
+3. Freight, pallet and trailer delivered cost does not exist in the cart at all: the cart holds no freight message, no lift-gate, no pallet or truckload line, no quote link. This confirms the premise that pallets and trailers are priced in the reply to the quote form.
+4. Every old line carries "Translation missing" and the same product name for a $5 sample and a $95 roll; the sample line has no mark that it is a sample except its Style text. The new buy line should keep the Style/size in the name.
+5. The notes box and its shipping-account wording stay the old store's only way to give an own-carrier account; KEEP 14 still needs the own-carrier option stated outside the cart.
+6. No discount field, no delivery date, no stock count: nothing to carry from the cart except Check out, Shop Pay and PayPal (express).
+
+### 12.6 Limits and tidy-up
+- One product (StickyBack W-280), one sample and one roll, quantity 1 each. Other products' carts, other quantities and Canada were not added; the shipping probe used Canada and the UK addresses only as destinations.
+- Emulation, not a real phone. The checkout screen was read only; no field was typed in, no pay or submit pressed, no account made.
+- **Tidy-up:** the mobile and desktop carts were emptied (cart.js item count 2, then 0; "Your cart is empty" seen). One earlier desktop test session (the first run of `tools2/cart4.py`, which probed the shipping endpoint) added the same two items and closed without saving its cookie, so **that one cart could not be emptied from here**. It holds a sample and a roll, has no name, email or address, and expires on its own as an abandoned cart. It was never taken to checkout.

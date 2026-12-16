@@ -10,6 +10,9 @@ A stage closes only when all four are true:
 
 Before every gate: ask "is everything done?" and run the outside read and the live tests.
 
+## The rule for checks (16 Dec, Ashrey)
+A check corrects a mistake; it never shrinks the project. Anything a check would remove, close, hold or narrow goes to Ashrey with its reason first, and stays in until he rules. Design with the outcome in mind, not the restriction.
+
 ## How every step is reported (from 15 Dec, Ashrey's rule)
 No step's output reaches Ashrey until a second reader who did not make it has checked it against that skill step's own definition of done. Every step ends with a ledger entry in the step ledger below, and the same four lines go to Ashrey before the next step starts:
 - **Done:** what was made, with paths or record ids.
@@ -72,6 +75,13 @@ Made in USA on every page, Home leads with it; Rag Rug says Made in Canada on it
 - The build renders every proof line from Sorbents Facts by record id; the Industries table's Proof text is a reading aid and never the source (it copies claim text and drifts: the Rag Rug line had to be fixed in three places).
 - Belief turn carried into every page's job at stage 5 (start belief → breach → leave-with).
 - supabsorb-tech skill routing to the Sorbents base (proposed at harvest).
+
+## Restorations 16 Dec (Ashrey: restore what was narrowed)
+- Data Room re-sorted: Yes 42, Needs ruling 14 (one Sid question each, in the ledger), Internal 28 (competitor and supplier documents, priced sheets, true duplicates). Was Yes 10, Needs ruling 33, Internal 41. Every Yes file carries its 'Fix at upload'. Ledger section 4; prior notes saved in checks/dataroom-before-resort-16dec.json.
+- Facts rec28orrxoglCeEmK: surgical mat, no residue in our in-house testing (Sid's words, 187fb021b38d4408). Facts recJz76VtaoRCSZGP: the data room carries the NFSI 101-C 2022 test result.
+- Brief: tests are a scorecard beside each variation; Sid is the face. Decision recB8ER9RxfXh67s6.
+- Cart walk done (INHABIT section 12): the live store's shipping calculator says "we do not ship to this destination" for NY, PA, CA, TX, IL, Canada and the UK (empty rate list from /cart/shipping_rates.json); checkout shows no shipping before a full address; 'Translation missing' on every cart line; no discount field. One abandoned test cart (no personal data) left to expire. Flagged to Ashrey as a live-store issue. Brief P9 updated.
+- Running: Brady, New Pig, Grainger, MSC, Global Industrial, 3M, Spill Magic and private-label offers read in a real browser; benchmarks FyterTech and McMaster written up.
 
 ## Harvest log (misses, for the skills)
 1. Day-0 kit skipped before mapping (app-emergence stage 0).
@@ -163,3 +173,4 @@ Made in USA on every page, Home leads with it; Rag Rug says Made in Canada on it
 27. The task count shows price is the top reason buyers write (43 of 81 threads) while the site carries no prices by ruling; the design must answer it (the fastest route to a price), not hide it. Shipping abroad (13 threads) fits no reader card.
 28. Reading a thread from snippets, the cards and the Document had Saltex comparing by class, when Saltex insisted on actual GSM against class comparison, and credited Sid with replies sent by Naiha and Vivek. Rule: who said what is read from the full message, never from a snippet.
 29. A gate benchmark was proposed from among our own factory customers (FyterTech). Rule: every benchmark and in-field read is checked against the One Book before it is proposed.
+30. The checks pass kept going past correcting mistakes and began narrowing the project: the customer rule stretched to benchmarks and reading (it covers only public comparisons), 74 of 84 data-room files held, a true claim held though Sid's own words back it, the NFSI 2022 result pulled, a hard gate that would hide bold directions, no add-to-cart on our own store, Sid narrowed to two pages. All seven restored 16 Dec on Ashrey's word. Rule above added.
