@@ -78,3 +78,13 @@ Made in USA on every page, Home leads with it; Rag Rug says Made in Canada on it
 - No OLD rows needed: nothing retired, only renamed and split.
 - Harvest 13: arc-sites still says sorbents.com has 11 pages; it has 14. Update at harvest.
 - NEXT: day-0 kit (repo with WALK.md + CLAUDE.md, staging behind personal codes with noindex, notes button, one live save to ARC Robin proven and marked OLD), then the open walk, then the design pass to the stage 4 gate.
+
+## Stage 0: day-0 kit — 15 Dec 2026 (in progress)
+- Built locally in /home/claude/sorbents-com, committed on main and staging (889261d), waiting for the GitHub repo:
+  code gate (5 personal codes, hashes only in the repo; codes in /home/claude/sorbents/staging-codes.json, given to Ashrey), noindex + disallow robots on staging,
+  notes layer (AS Page Notes, project rec51NpjzvtgJ5n0u, name filled from the gate), ARC Robin form handler (signals pointed to the Sorbents project),
+  day-0 proof page with the real quote form. Gate tested locally: no code → gate, wrong → refused, right → through, open-redirect refused.
+- ARC Robin rows made: Inbox SupAbsorb (receFUC2JKA81QvWP), Site sorbents.com (recsd2mLXX8dWj3gO), Form sorbents.com · quote (recTjVSXQrTtqhW3n).
+- Ashrey's part: create aistrangegame/sorbents-com (empty, private); connect it in Cloudflare Workers Builds with branch previews; set ACTION_CENTER_TOKEN, ROBIN_TOKEN, TURNSTILE_SECRET; add staging-sorbents-com.ashreys.workers.dev and sorbents.com to the ProSoft Turnstile widget.
+- Then mine: push, read the preview live, one live note and one live quote send, both proven and marked OLD; the checks run on the preview.
+- The repo's CLAUDE.md could not be written from this session (permission setting); its content is in README.md.
