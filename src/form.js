@@ -253,7 +253,7 @@ async function raiseSignal(env, site, form, who, page, recordId) {
 }
 
 // ---------- handler ----------
-const CONFIG_ERR = "This form is not switched on yet. Please email support@wazoodle.com.";
+const CONFIG_ERR = "This form is not switched on yet. Please email info@supabsorb.com.";
 
 export async function handleForm(request, env) {
   if (!env.ROBIN_TOKEN || !env.ROBIN_BASE) return json({ ok: false, error: CONFIG_ERR, why: !env.ROBIN_TOKEN ? "no ROBIN_TOKEN on this Worker" : "no ROBIN_BASE" }, 503);
@@ -312,7 +312,7 @@ export async function handleForm(request, env) {
     return json({ ok: true });
   } catch (e) {
     console.error(e.message);
-    return json({ ok: false, error: "Something went wrong on our side. Please email support@wazoodle.com and we'll reply within one to two business days." }, 502);
+    return json({ ok: false, error: "Something went wrong on our side. Please email info@supabsorb.com and we'll reply within one business day." }, 502);
   }
 }
 
