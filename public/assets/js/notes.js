@@ -7,7 +7,7 @@
 // only a GET/POST /api/notes route that writes to AS Page Notes. See notes.js's own comments for
 // what each piece does; nothing here is Zorb-specific except the default colors in notes.css.
 (() => {
-  // Staging only: on sorbents.com the layer never appears (the Worker refuses /api/notes there too).
+  // Staging only: on the real domains the layer never appears (the Worker refuses /api/notes there too).
   if (!/(^|\.)workers\.dev$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) return;
   const me = document.currentScript;
   const PAGE = me.dataset.page || slugOf(location.pathname);
@@ -71,7 +71,7 @@
 
   let notes = [], picking = false, savedName = '';
   try { savedName = localStorage.getItem(NAME_KEY) || ''; } catch {}
-  // sorbents.com staging: the code gate knows who this is, so the name is filled in for them.
+  // Staging: the code gate knows who this is, so the name is filled in for them.
   if (!savedName) { const m = document.cookie.match(/(?:^|; )sorb_who=([^;]+)/); if (m) savedName = decodeURIComponent(m[1]); }
 
   const pins = h('div', { class: 'zn-pins', 'aria-hidden': 'true' });

@@ -25,7 +25,7 @@ const MIN_MS = 2500; // a person cannot fill and send a form faster than this
 const MAX_PHOTO = 5 * 1024 * 1024; // Airtable's upload limit per file
 const PHOTO_TYPES = ["image/jpeg", "image/png", "image/webp", "image/heic", "image/heif", "image/gif"];
 const CONFIG_TTL = 60 * 1000;
-const SIGNALS = { base: "appDj0cvmKGYFOXuW", table: "tblq3bFBWWrrQEapg", project: "rec51NpjzvtgJ5n0u" }; // sorbents.com project (was the ProSoft project when copied)
+const SIGNALS = { base: "appDj0cvmKGYFOXuW", table: "tblq3bFBWWrrQEapg", project: "rec51NpjzvtgJ5n0u" }; // the B2B site project (was the ProSoft project when copied)
 const PROGRAMME_TABLE = { Licensing: "Licensing Applications", Seller: "Seller Applications" };
 const PROGRAMME_LINK = { Licensing: "Licensing application", Seller: "Seller application" };
 

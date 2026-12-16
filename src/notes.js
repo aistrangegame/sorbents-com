@@ -13,8 +13,8 @@
 
 const NOTES_BASE = "appDj0cvmKGYFOXuW";              // ARC Action Center
 const NOTES_TABLE = "tblhxQwrGN7q1SDvb";             // AS Page Notes
-const PROJECT_ID = "rec51NpjzvtgJ5n0u";              // AS Projects · "sorbents.com: the Sorbents B2B website"
-const SITE_PREFIX = "sorbents.com";                       // stamped into Page so rows read as "sorbents.com/..."
+const PROJECT_ID = "rec51NpjzvtgJ5n0u";              // AS Projects · "superabsorbentmats.com: the Sorbents B2B website"
+const SITE_PREFIX = "superabsorbentmats.com";             // stamped into Page so rows read as "superabsorbentmats.com/..."
 
 const F = {
   page: "fldmjfQnmWFLcOAko", section: "fldP7Vf83a86zb8kI", sectionTitle: "fldvIHh0pMetx4l4E",

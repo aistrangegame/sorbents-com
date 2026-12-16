@@ -1,14 +1,14 @@
-// sorbents.com Worker. Serves the static site from ./public, the quote form at /api/form (src/form.js, the shared
+// The B2B sorbents site (superabsorbentmats.com at launch; Worker name sorbents-com). Serves the static site from ./public, the quote form at /api/form (src/form.js, the shared
 // ARC Robin handler, unchanged from prosoftpulfabrics.com) and the page notes at /api/notes (src/notes.js).
 //
-// Staging gate: on every host except the real sorbents.com, a visitor must enter their personal code first.
+// Staging gate: on every host except the real domains, a visitor must enter their personal code first.
 // Codes are stored only as SHA-256 hashes (src/codes.json), one per person, so every note says whose it is.
 // The gate covers pages and /api alike. Staging also answers noindex on every response and a disallow-all robots.txt.
 import { handleNotes, notesMethodNotAllowed } from './notes.js';
 import { handleForm, formMethodNotAllowed } from './form.js';
 import CODES from './codes.json';
 
-const PRODUCTION = new Set(['sorbents.com', 'www.sorbents.com']);
+const PRODUCTION = new Set(['superabsorbentmats.com', 'www.superabsorbentmats.com', 'supabsorb.com', 'www.supabsorb.com']);
 const PASS = 'sorb_pass'; // HttpOnly: the hash of the person's code
 const WHO = 'sorb_who';   // readable by the page: the person's name, so the notes layer can fill it in
 const DAYS = 60;
@@ -23,7 +23,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 function gatePage(next, wrong) {
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>sorbents.com · staging</title>
+<title>SupAbsorb Tech · staging</title>
 <style>
 :root{color-scheme:light dark;--ink:#1b1d1f;--ground:#f6f4ef;--line:#8a8f94}
 @media (prefers-color-scheme:dark){:root{--ink:#eceae4;--ground:#141617}}
@@ -35,7 +35,7 @@ input{width:100%;min-height:48px;font:inherit;padding:.6rem .8rem;border:2px sol
 button{margin-top:1rem;width:100%;min-height:48px;font:inherit;font-weight:600;border:0;border-radius:8px;background:var(--ink);color:var(--ground)}
 .wrong{color:#b3261e;font-weight:600}@media (prefers-color-scheme:dark){.wrong{color:#f2b8b5}}
 </style></head><body><main>
-<h1>sorbents.com, before it opens</h1>
+<h1>The new SupAbsorb site, before it opens</h1>
 <p>This is the working version of the new site. Enter the code Ashrey gave you.</p>
 <form method="post" action="/__gate">
 <label for="code">Your code</label>
@@ -93,7 +93,7 @@ export default {
       const ok = url.pathname === '/api/form' ? request.method === 'POST' : request.method === 'GET';
       res = ok ? await handleForm(request, env) : formMethodNotAllowed();
     } else if (url.pathname === '/api/notes') {
-      // Notes answer on staging only, never on sorbents.com.
+      // Notes answer on staging only, never on the real domains.
       res = isProduction ? new Response('Notes answer on staging only', { status: 404 })
         : request.method === 'GET' || request.method === 'POST' ? await handleNotes(request, env) : notesMethodNotAllowed();
     } else {
