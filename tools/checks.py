@@ -52,7 +52,7 @@ const cs=getComputedStyle(e);if(cs.display==='none'||cs.visibility==='hidden'||!
 const fs=parseFloat(cs.fontSize);if(fs<min)out.push(fs+'px '+t.slice(0,30)+' <'+e.tagName.toLowerCase()+(e.className&&typeof e.className==='string'?'.'+e.className.split(' ')[0]:'')+'>')}
 return out.slice(0,15)}"""
 TARGETS = """()=>[...document.querySelectorAll('a[href],button,input:not([type=hidden]),textarea,select,summary,[role=button],[tabindex="0"]')].filter(e=>{
- if(e.disabled||e.closest('[hidden],[aria-hidden=true]')||!e.getClientRects().length)return false;const cs=getComputedStyle(e);if(cs.visibility==='hidden')return false;
+ if(e.disabled||e.closest('[hidden]')||!e.getClientRects().length)return false;const cs=getComputedStyle(e);if(cs.visibility==='hidden')return false;
  if(e.tagName==='A'&&cs.display==='inline'&&e.closest('p,li,dd,blockquote,figcaption'))return false; return true}).map(e=>{const lb=(e.type==='radio'||e.type==='checkbox')&&e.labels&&e.labels[0];const r=(lb||e).getBoundingClientRect();
  return [(e.textContent.trim()||e.getAttribute('aria-label')||e.id||e.tagName).slice(0,30),Math.round(r.width),Math.round(r.height)]}).filter(x=>x[1]>0&&(x[1]<44||x[2]<44))"""
 FORMS = """()=>[...document.querySelectorAll('form')].map(f=>({id:f.id||f.className||'form',
