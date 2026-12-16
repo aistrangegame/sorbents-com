@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>sorbents.com · day 0</title>
+<link rel="stylesheet" href="/assets/css/notes.css">
+<style>
+:root{color-scheme:light dark;--ink:#1b1d1f;--ground:#f6f4ef;--line:#8a8f94;--soft:#e7e3da}
+@media (prefers-color-scheme:dark){:root{--ink:#eceae4;--ground:#141617;--soft:#23272a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:1.0625rem/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{width:min(38rem,100%);margin:0 auto;padding:2rem 1.25rem 6rem}
+h1{font-size:1.6rem;line-height:1.2;margin:0 0 .5rem}
+h2{font-size:1.2rem;margin:2.5rem 0 .75rem}
+p{margin:0 0 1rem}
+.note{background:var(--soft);border-radius:10px;padding:1rem}
+form{display:grid;gap:1rem}
+label{display:block;font-weight:600;margin-bottom:.3rem}
+.why{display:block;font-weight:400;font-size:.95rem;opacity:.85}
+input,select,textarea{width:100%;min-height:48px;font:inherit;padding:.6rem .8rem;border:2px solid var(--line);border-radius:8px;background:transparent;color:inherit}
+textarea{min-height:7rem}
+button{min-height:48px;font:inherit;font-weight:600;border:0;border-radius:8px;background:var(--ink);color:var(--ground);padding:0 1.25rem}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#status{font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>sorbents.com: the working site</h1>
+<p>Nothing here is designed yet. This page proves the plumbing before any page is built: the code gate, the notes button (bottom corner), and the quote form landing in ARC Robin.</p>
+<p class="note">Use the notes button to leave a note on any page: typed, spoken, or with a photo, on the whole page or one spot.</p>
+
+<h2>The quote form (proof only)</h2>
+<p>This is the real form contract from ARC Robin. A send from here lands in Robin as a submission. Test sends are marked OLD afterwards.</p>
+<form id="quote" data-kind="quote" novalidate>
+  <div><label for="spill">What spills, and where <span class="why">Required. So Sid can match the mat to the spill.</span></label>
+    <textarea id="spill" name="spill" required maxlength="2000"></textarea></div>
+  <div><label for="current">Product or part number you use now <span class="why">Optional. We match it.</span></label>
+    <input id="current" name="current" maxlength="300"></div>
+  <div><label for="amount">How much <span class="why">Required. So the quote fits.</span></label>
+    <select id="amount" name="amount" required>
+      <option value="">Choose one</option>
+      <option>A roll or a few</option><option>A pallet</option><option>A trailer</option>
+      <option>Cut to my size</option><option>Under my own label</option><option>Not sure yet</option>
+    </select></div>
+  <div><label for="name">Name <span class="why">Required.</span></label><input id="name" name="name" required maxlength="120" autocomplete="name"></div>
+  <div><label for="company">Company <span class="why">Required.</span></label><input id="company" name="company" required maxlength="160" autocomplete="organization"></div>
+  <div><label for="email">Email <span class="why">Required. Where the quote goes.</span></label><input id="email" name="email" type="email" required maxlength="254" autocomplete="email"></div>
+  <div><label for="phone">Phone <span class="why">Optional.</span></label><input id="phone" name="phone" type="tel" maxlength="40" autocomplete="tel"></div>
+  <div><label for="country">Country <span class="why">Required. For freight.</span></label><input id="country" name="country" required maxlength="80" autocomplete="country-name"></div>
+  <div><label for="zip">Zip or postal code <span class="why">Required. For freight.</span></label><input id="zip" name="zip" required maxlength="20" autocomplete="postal-code"></div>
+  <div class="hp" aria-hidden="true"><label for="web">Leave empty</label><input id="web" name="web" tabindex="-1" autocomplete="off"></div>
+  <div id="ts"></div>
+  <button type="submit">Send</button>
+  <p id="status" role="status" aria-live="polite"></p>
+</form>
+</main>
+<script>
+(() => {
+  const f = document.getElementById('quote'), st = document.getElementById('status'), t0 = Date.now();
+  let sitekey = '';
+  fetch('/api/form/config').then(r => r.json()).then(c => {
+    sitekey = c.sitekey || '';
+    if (!sitekey) { st.textContent = 'The form is not connected yet.'; return; }
+    window.onTs = () => turnstile.render('#ts', { sitekey });
+    const s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTs&render=explicit'; s.async = true;
+    document.head.appendChild(s);
+  }).catch(() => { st.textContent = 'The form is not connected yet.'; });
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(f);
+    fd.append('kind', f.dataset.kind); fd.append('page', location.pathname); fd.append('t', String(t0));
+    st.textContent = 'Sending…';
+    try {
+      const r = await fetch('/api/form', { method: 'POST', body: fd });
+      const j = await r.json();
+      st.textContent = j.ok ? 'Sent. Sid or the team replies within one business day.' : (j.error || 'That did not send.');
+    } catch { st.textContent = 'That did not send. Please email info@supabsorb.com.'; }
+  });
+})();
+</script>
+<script src="/assets/js/notes.js" data-page="day0" defer></script>
+</body>
+</html>
