@@ -1,0 +1,73 @@
+{
+ "id": "v1rr",
+ "view": "axon",
+ "seed": 2780,
+ "unit": "px, layers not to scale",
+ "viewBox": [
+  360,
+  300
+ ],
+ "scale": 1,
+ "origin": [
+  44,
+  262
+ ],
+ "ink": {
+  "roughness": 0.8,
+  "bowing": 0.6,
+  "strokeWidth": 2,
+  "multiStroke": false
+ },
+ "alt": "The Rag Rug pulled apart into its three layers: top, absorbent core and base.",
+ "long": "A square of Rag Rug drawn at an angle, with its three layers lifted apart like a stack: a thin top layer, a thick absorbent core in the middle and a thin low-slip base at the bottom. A drop of oil has passed the top layer, leaving a small mark, and sits as a wider stain in the core. Layer thickness is drawn larger than true.",
+ "elements": [
+  {
+   "id": "base",
+   "kind": "box",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "size": [
+    230,
+    10,
+    150
+   ],
+   "fill": "base",
+   "ink": "heavy"
+  },
+  {
+   "id": "core",
+   "kind": "box",
+   "at": [
+    0,
+    10,
+    0
+   ],
+   "size": [
+    230,
+    26,
+    150
+   ],
+   "fill": "core",
+   "ink": "heavy"
+  },
+  {
+   "id": "top",
+   "kind": "box",
+   "at": [
+    0,
+    36,
+    0
+   ],
+   "size": [
+    230,
+    8,
+    150
+   ],
+   "fill": "mat",
+   "ink": "heavy"
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "id": "v1yd",
+ "view": "plan",
+ "seed": 2811,
+ "unit": "ft (track gauge and mat widths true; buildings illustrative)",
+ "viewBox": [
+  360,
+  238
+ ],
+ "scale": 2.6,
+ "origin": [
+  8,
+  8
+ ],
+ "ink": {
+  "roughness": 0.8,
+  "bowing": 0.6,
+  "strokeWidth": 2,
+  "multiStroke": false
+ },
+ "alt": "A rail yard from above with four spills marked: between the rails, outside a rail, on the walkway, and on the shop floor; and the spill kit.",
+ "long": "Plan of a small rail yard. Across the middle runs a track on ties over ballast; along one stretch a wide mat lies between the rails and a narrow mat lies outside each rail. Above the track a paved walkway runs past the shop door, where a mat lies at the doorway. Above that is the shop: a workbench with a mat in front of it and a machine. A spill kit stands on the walkway. Four oil spills are marked: on the mat between the rails, on the mat outside a rail, on the walkway mat and on the shop-floor mat. The building layout is illustrative; track gauge and mat widths follow the record (58 inches between the rails, 19 inches outside).",
+ "elements": [
+  {
+   "id": "yard",
+   "kind": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    132,
+    85.5
+   ],
+   "fill": "yard",
+   "ink": "none"
+  },
+  {
+   "id": "ballast",
+   "kind": "rect",
+   "at": [
+    0,
+    60.5
+   ],
+   "size": [
+    132,
+    15.5
+   ],
+   "fill": "ground",
+   "ink": "none"
+  },
+  {
+   "id": "ballast-a",
+   "kind": "line",
+   "from": [
+    0,
+    60.5
+   ],
+   "to": [
+    132,
+    60.5
+   ],
+   "ink": "hair"
+  },
+  {
+   "id": "ballast-b",
+   "kind": "line",
+   "from": [
+    0,
+    76
+   ],
+   "to": [
+    132,
+    76
+   ],
+   "ink": "hair"
+  },
+  {
+   "id": "ties",
+   "kind": "repeat",
+   "of": {
+    "kind": "rect",
+    "at": [
+     0.6,
+     63.75
+    ],
+    "size": [
+     0.9,
+     8.5
+    ],
+    "fill": "timber",
+    "ink": "none"
+   },
+   "n": [
+    60,
+    1
+   ],
+   "step": [
+    2.2,
+    0
+   ],
+   "order": "as-is"
+  },
+  {
+   "id": "mat-mid",
+   "kind": "rect",
+   "at": [
+    58,
+    65.7
+   ],
+   "size": [
+    44,
+    4.83
+   ],
+   "fill": "mat",
+   "ink": "light"
+  },
+  {
+   "id": "mat-out-a",
+   "kind": "rect",
+   "at": [
+    58,
+    64
+   ],
+   "size": [
+    44,
+    1.58
+   ],
+   "fill": "mat",
+   "ink": "light"
+  },
+  {
+   "id": "mat-out-b",
+   "kind": "rect",
+   "at": [
+    58,
+    70.6
+   ],
+   "size": [
+    44,
+    1.58
+   ],
+   "fill": "mat",
+   "ink": "light"
+  },
+  {
+   "id": "rail-a",
+   "kind": "rect",
+   "at": [
+    0,
+    65.4
+   ],
+   "size": [
+    132,
+    0.55
+   ],
+   "fill": "steel",
+   "ink": "light"
+  },
+  {
+   "id": "rail-b",
+   "kind": "rect",
+   "at": [
+    0,
+    70.3
+   ],
+   "size": [
+    132,
+    0.55
+   ],
+   "fill": "steel",
+   "ink": "light"
+  },
+  {
+   "id": "walk",
+   "kind": "rect",
+   "at": [
+    0,
+    42
+   ],
+   "size": [
+    132,
+    9
+   ],
+   "fill": "pave",
+   "ink": "light"
+  },
+  {
+   "id": "shop",
+   "kind": "rect",
+   "at": [
+    4,
+    4
+   ],
+   "size": [
+    58,
+    34
+   ],
+   "fill": "roof",
+   "ink": "heavy"
+  },
+  {
+   "id": "door",
+   "kind": "rect",
+   "at": [
+    22,
+    36.6
+   ],
+   "size": [
+    11,
+    2.8
+   ],
+   "fill": "roof",
+   "ink": "light"
+  },
+  {
+   "id": "bench",
+   "kind": "rect",
+   "at": [
+    9,
+    9
+   ],
+   "size": [
+    22,
+    5
+   ],
+   "fill": "bench",
+   "ink": "light"
+  },
+  {
+   "id": "mat-shop",
+   "kind": "rect",
+   "at": [
+    9,
+    15
+   ],
+   "size": [
+    22,
+    7
+   ],
+   "fill": "mat",
+   "ink": "light"
+  },
+  {
+   "id": "machine",
+   "kind": "rect",
+   "at": [
+    40,
+    9
+   ],
+   "size": [
+    16,
+    13
+   ],
+   "fill": "machine",
+   "ink": "light"
+  },
+  {
+   "id": "mat-walk",
+   "kind": "rect",
+   "at": [
+    22,
+    42
+   ],
+   "size": [
+    11,
+    9
+   ],
+   "fill": "mat",
+   "ink": "light"
+  },
+  {
+   "id": "kit",
+   "kind": "rect",
+   "at": [
+    112,
+    44
+   ],
+   "size": [
+    6,
+    5
+   ],
+   "fill": "kit",
+   "ink": "light"
+  },
+  {
+   "id": "fuel",
+   "kind": "rect",
+   "at": [
+    80,
+    79
+   ],
+   "size": [
+    5,
+    4
+   ],
+   "fill": "machine",
+   "ink": "light"
+  }
+ ]
+}

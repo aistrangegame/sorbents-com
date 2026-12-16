@@ -1,0 +1,30 @@
+/* Sorbents V3 tokens. Primitives from colour B; components use the semantic layer only. */
+:root{color-scheme:light dark;
+--p-paper:#F3EEE4;--p-paper-2:#E9E2D4;--p-ink:#1F1C18;--p-ink-2:#57514A;--p-line:#857D73;
+--p-graphite:#17191B;--p-graphite-2:#202326;--p-floor:#121416;--p-bone:#ECE6DA;--p-bone-2:#B9B2A6;--p-line-d:#7A746B;
+--p-sig:#1A7A3A;--p-sig-dk:#125A2A;--p-sig-d:#60B878;--p-wash:#DDEEE4;--p-wash-bd:#B0D4BC;--p-deep:#0D672E;--p-deep-hi:#11703A;--p-spark:#FFD200;
+--p-wash-d:#1E2B23;--p-wash-bd-d:#3A5544;
+--p-oil:#2A1D12;--p-oil-d:#3A2817;--p-water:#2F7FD0;--p-water-d:#5AA2EA;--p-chem:#D99A00;--p-fluid:#8E3B2E;--p-fluid-d:#B5524A;
+--bg:light-dark(var(--p-paper),var(--p-graphite));
+--bg-2:light-dark(var(--p-paper-2),var(--p-graphite-2));
+--ink:light-dark(var(--p-ink),var(--p-bone));
+--ink-2:light-dark(var(--p-ink-2),var(--p-bone-2));
+--line:light-dark(var(--p-line),var(--p-line-d));
+--head:light-dark(var(--p-deep),var(--p-bone));
+--brand:light-dark(var(--p-sig),var(--p-sig-d));
+--link:light-dark(var(--p-sig-dk),var(--p-sig-d));
+--panel:light-dark(var(--p-wash),var(--p-wash-d));
+--panel-bd:light-dark(var(--p-wash-bd),var(--p-wash-bd-d));
+--act:var(--p-spark);--on-act:var(--p-ink);
+--mat:light-dark(var(--p-deep),var(--p-sig-d));
+--mat-t:light-dark(#2E8A4C,#8FD1A2);--mat-s:light-dark(#0A4F23,#3E8F57);
+--core:light-dark(#A9D3B6,#2F6B45);--core-t:light-dark(#C5E2CD,#4C8A60);--core-s:light-dark(#86BC97,#24543A);
+--steel:light-dark(#7D8792,#6C7681);--steel-t:light-dark(#A3ACB6,#8C96A1);--steel-s:light-dark(#5D6670,#4F5862);
+--timber:light-dark(#A27A52,#7A5C3E);--ground:light-dark(#CFC6B6,#2B2E30);--stone:light-dark(#A59C8D,#4A4D50);
+--floor:light-dark(#E2DCCF,#24272A);--shell:light-dark(#DCD5C7,#2A2D30);--machine:light-dark(#A9B1BA,#4B535B);--kit:light-dark(#C9C1B2,#3A3E42);
+--oil:light-dark(var(--p-oil),var(--p-oil-d));--water:light-dark(var(--p-water),var(--p-water-d));--chem:var(--p-chem);--fluid:light-dark(var(--p-fluid),var(--p-fluid-d));
+--fast:110ms;--moderate:200ms;--slow:400ms;--enter:cubic-bezier(.16,1,.3,1);--leave:cubic-bezier(.7,0,.84,0);
+--f-body:"Body Digits","Atkinson Next","Atkinson Fallback",system-ui,sans-serif;
+--f-label:"Barlow SC","Barlow Fallback","Arial Narrow",system-ui,sans-serif;
+}
+.floor{color-scheme:dark;--bg:var(--p-floor);--bg-2:var(--p-graphite-2)}

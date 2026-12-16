@@ -1,0 +1,130 @@
+/* Sorbents house tokens, colour B (ruled 16 Dec 2026, SCORE.md bottom).
+   One file: primitives, then roles. Components name roles, never a colour.
+   Light and dark from the same file with light-dark(); browsers without it get the light register.
+   Every text pair is measured in SCORECARD.md (WCAG formula) and by axe in both registers. */
+
+/* ---------- fonts (self-hosted subsets, proof 5) ---------- */
+@font-face{font-family:"Body Digits";src:url(fonts/barlow-sc-digits-400.woff2) format("woff2");font-weight:200 599;font-display:optional;unicode-range:U+0030-0039}
+@font-face{font-family:"Body Digits";src:url(fonts/barlow-sc-digits-700.woff2) format("woff2");font-weight:600 800;font-display:optional;unicode-range:U+0030-0039}
+@font-face{font-family:"Atkinson Next";src:url(fonts/atkinson-next-var-sub.woff2) format("woff2");font-weight:200 800;font-display:optional}
+@font-face{font-family:"Atkinson Fallback";src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Helvetica");size-adjust:99.97%;ascent-override:98.43%;descent-override:31.61%;line-gap-override:0%}
+@font-face{font-family:"Barlow SC";src:url(fonts/barlow-semicondensed-600-sub.woff2) format("woff2");font-weight:600;font-display:optional}
+@font-face{font-family:"Barlow Fallback";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold");font-weight:600;size-adjust:81.82%;ascent-override:122.22%;descent-override:24.44%;line-gap-override:0%}
+
+:root{
+  color-scheme:light dark;
+
+  /* primitives: house ground (kraft-light paper) and the SupAbsorb brand tier */
+  --p-paper:#F3EEE4; --p-card:#FBF8F2; --p-ink:#1F1C18; --p-ink-2:#57514A;
+  --p-graphite:#17191B; --p-graphite-2:#22262A; --p-bone:#ECE6DA; --p-bone-2:#B5AEA2;
+  --p-sig:#1A7A3A; --p-sig-dk:#125A2A; --p-sig-d:#60B878;
+  --p-wash:#DDEEE4; --p-wash-bd:#B0D4BC; --p-deep:#0D672E; --p-deep-hi:#11703A;
+  --p-spark:#FFD200;
+
+  /* roles, light register first (fallback for browsers without light-dark()) */
+  --paper:var(--p-paper); --card:var(--p-card); --ink:var(--p-ink); --ink-2:var(--p-ink-2);
+  --rule:#8A8174;            /* control borders, 3.32:1 on paper */
+  --hair:#D8CFC0;            /* decorative hairlines only */
+  --link:var(--p-sig-dk);    /* 7.20:1 on paper */
+  --head:var(--p-deep);      /* 6.06:1 on paper */
+  --brand:var(--p-sig);      /* brand marks, never body text */
+  --panel:var(--p-wash); --panel-bd:var(--p-wash-bd);
+  --act:var(--p-spark); --on-act:var(--p-ink);   /* 11.69:1; Spark is never text or a thin line on paper */
+  --slot-bd:#8A8174;
+
+  /* drawn world (inked plans). The mat is green in every drawing; liquids keep their own colours. */
+  --mat:#1A7A3A; --mat-t:#3F9A5C; --mat-s:#0D672E; --base-s:#0A4A21;
+  --core:#A9D6B6; --core-t:#C3E3CC; --core-s:#86C29A; --fibre:#4E9466;
+  --steel:#8C8F92; --steel-t:#AEB1B3; --steel-s:#6C6F72;
+  --timber:#A27A52; --timber-t:#C39B70; --timber-s:#7C5A39;
+  --ground:#CDBFA6; --stone:#A69A86; --floor:#E3DCCD; --slab:#D2C9B8; --yard:#DCD2BE; --pave:#C9C3B6;
+  --wall:#4A453E; --machine:#A9ACAE; --kit:#C9C3B6; --roof:#E9E2D4; --bench:#B9A88C;
+  /* liquids: only ever on liquids */
+  --oil:#2A1D12; --water:#2F7FD0; --chem:#9A7B0A; --fluid:#8E3B2A;
+  --liquid:var(--oil);
+
+  /* type */
+  --f-body:"Body Digits","Atkinson Next","Atkinson Fallback",system-ui,sans-serif;
+  --f-label:"Body Digits","Barlow SC","Barlow Fallback",system-ui,sans-serif;
+  --t-body:1.1875rem;   /* 19 px on phones */
+  --t-small:1rem;       /* 16 px, never smaller */
+  --t-h1:clamp(2rem,1.55rem + 2vw,3rem);
+  --t-h2:clamp(1.625rem,1.4rem + 1vw,2.25rem);
+  --t-h3:clamp(1.3rem,1.2rem + .4vw,1.5rem);
+  --t-ask:clamp(2.5rem,1.9rem + 2.6vw,3.75rem);  /* "What spilled?" about 40 px on a phone */
+  --measure:36rem;      /* about 60 characters */
+
+  /* motion: two tempos */
+  --m-fast:110ms; --m-mod:200ms; --m-slow:400ms; --m-liquid:900ms;
+  --e-enter:cubic-bezier(.16,1,.3,1); --e-leave:cubic-bezier(.7,0,.84,0); --e-fall:cubic-bezier(.55,0,1,.45);
+
+  --radius:10px;
+}
+@supports (color:light-dark(#000,#fff)){
+  :root{
+    --paper:light-dark(var(--p-paper),var(--p-graphite));
+    --card:light-dark(var(--p-card),var(--p-graphite-2));
+    --ink:light-dark(var(--p-ink),var(--p-bone));
+    --ink-2:light-dark(var(--p-ink-2),var(--p-bone-2));
+    --rule:light-dark(#8A8174,#7A7F85);
+    --hair:light-dark(#D8CFC0,#33383C);
+    --link:light-dark(var(--p-sig-dk),var(--p-sig-d));
+    --head:light-dark(var(--p-deep),var(--p-bone));
+    --brand:light-dark(var(--p-sig),var(--p-sig-d));
+    --panel:light-dark(var(--p-wash),#1F2A23);
+    --panel-bd:light-dark(var(--p-wash-bd),#2F4A38);
+    --act:var(--p-spark);
+    --on-act:light-dark(var(--p-ink),var(--p-graphite));
+    --slot-bd:light-dark(#8A8174,#7A7F85);
+
+    --mat:light-dark(#1A7A3A,#60B878); --mat-t:light-dark(#3F9A5C,#86CC9A); --mat-s:light-dark(#0D672E,#3E9258); --base-s:light-dark(#0A4A21,#2F6F44);
+    --core:light-dark(#A9D6B6,#24382B); --core-t:light-dark(#C3E3CC,#2E4A37); --core-s:light-dark(#86C29A,#1B2B21); --fibre:light-dark(#4E9466,#4E8F63);
+    --steel:light-dark(#8C8F92,#6C7681); --steel-t:light-dark(#AEB1B3,#8C96A1); --steel-s:light-dark(#6C6F72,#4F5862);
+    --timber:light-dark(#A27A52,#8D6844); --timber-t:light-dark(#C39B70,#A9805A); --timber-s:light-dark(#7C5A39,#6B4D31);
+    --ground:light-dark(#CDBFA6,#4C4740); --stone:light-dark(#A69A86,#5F584E); --floor:light-dark(#E3DCCD,#2A2D30);
+    --slab:light-dark(#D2C9B8,#34383C); --yard:light-dark(#DCD2BE,#2B2E31); --pave:light-dark(#C9C3B6,#3A3E42);
+    --wall:light-dark(#4A453E,#C9CCD0); --machine:light-dark(#A9ACAE,#59626C); --kit:light-dark(#C9C3B6,#4A4F55);
+    --roof:light-dark(#E9E2D4,#25292C); --bench:light-dark(#B9A88C,#6B5F4C);
+    --oil:light-dark(#2A1D12,#C08A45); --water:light-dark(#2F7FD0,#5AA2EA); --chem:light-dark(#9A7B0A,#D9B44A); --fluid:light-dark(#8E3B2A,#D07A62);
+  }
+}
+
+/* ---------- base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-bottom:6rem}
+@supports (font: -apple-system-body) and (-webkit-touch-callout: default){html{font:-apple-system-body}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:var(--t-body);line-height:1.5;font-synthesis:none}
+@media (min-width:768px){:root{--t-body:1.25rem}}
+h1,h2,h3,h4,.label{font-family:var(--f-label);font-weight:600;letter-spacing:.005em;color:var(--head);text-wrap:balance}
+h1{font-size:var(--t-h1);line-height:1.08;margin:0 0 .5em}
+h2{font-size:var(--t-h2);line-height:1.12;margin:0 0 .5em}
+h3{font-size:var(--t-h3);line-height:1.2;margin:0 0 .35em}
+p{margin:0 0 1em;max-width:var(--measure)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:.08em}
+a:hover{text-decoration-thickness:.14em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+img{max-width:100%;height:auto;display:block}
+table{font-variant-numeric:tabular-nums}
+.nw{white-space:nowrap}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+
+/* the honest slot: an unknown shown as an unknown, same size as the text around it */
+.slot{display:inline;border:2px dashed var(--slot-bd);border-radius:6px;padding:.05em .4em;color:var(--ink-2);font-style:normal;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.slot-box{display:grid;place-items:center;text-align:center;border:2px dashed var(--slot-bd);border-radius:var(--radius);color:var(--ink-2);padding:1rem;background:var(--card)}
+
+/* icons (Tabler outline + our drawn liquids on the same 24 grid) */
+.ic{width:1.6em;height:1.6em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* inked plans: flat fills, one ink */
+.inked{display:block;width:100%;height:auto;overflow:hidden}
+.inked .k{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.inked .k.heavy{stroke-width:2.6}.inked .k.light{stroke-width:1.4}.inked .k.hair{stroke-width:1}.inked .k.dash{stroke-dasharray:6 5}
+.inked .mat{fill:var(--mat)}.inked .mat.t{fill:var(--mat-t)}.inked .mat.s{fill:var(--mat-s)}
+.inked .core{fill:var(--core)}.inked .core.t{fill:var(--core-t)}.inked .core.s{fill:var(--core-s)}
+.inked .steel{fill:var(--steel)}.inked .steel.t{fill:var(--steel-t)}.inked .steel.s{fill:var(--steel-s)}
+.inked .timber{fill:var(--timber)}.inked .timber.t{fill:var(--timber-t)}.inked .timber.s{fill:var(--timber-s)}
+.inked .ground{fill:var(--ground)}.inked .stone{fill:var(--stone)}.inked .floor{fill:var(--floor)}.inked .slab{fill:var(--slab)}
+.inked .yard{fill:var(--yard)}.inked .pave{fill:var(--pave)}.inked .wall{fill:var(--wall)}.inked .machine{fill:var(--machine)}
+.inked .kit{fill:var(--kit)}.inked .roof{fill:var(--roof)}.inked .bench{fill:var(--bench)}.inked .paper{fill:var(--paper)}
+.inked .oil{fill:var(--oil)}.inked .water{fill:var(--water)}.inked .liq{fill:var(--liquid)}
+.inked .fibre{fill:none;stroke:var(--fibre);stroke-width:1.1;stroke-linecap:round}

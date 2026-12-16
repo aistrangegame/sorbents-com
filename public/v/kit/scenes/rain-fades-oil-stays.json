@@ -1,0 +1,180 @@
+{
+ "id": "v1ro",
+ "view": "section",
+ "seed": 6201,
+ "unit": "px, layers not to scale",
+ "viewBox": [
+  360,
+  300
+ ],
+ "scale": 1,
+ "origin": [
+  0,
+  300
+ ],
+ "ink": {
+  "roughness": 0.8,
+  "bowing": 0.6,
+  "strokeWidth": 2,
+  "multiStroke": false
+ },
+ "alt": "Cross-section of the outdoor mat on the ground: oil held in its centre layer, rainwater gone.",
+ "long": "The outdoor mat lies on the ground. It has three layers: a UV-resistant top, a meltblown centre and an impermeable bottom. A drop of oil and drops of rain fall on it. The oil passes the top layer and stays as a dark stain in the meltblown centre. The rainwater collects in the mat and then evaporates, so at the end only the oil stain remains. Layer thickness is drawn larger than true.",
+ "elements": [
+  {
+   "id": "ground",
+   "kind": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    360,
+    60
+   ],
+   "fill": "ground",
+   "ink": "none"
+  },
+  {
+   "id": "ground-line",
+   "kind": "line",
+   "from": [
+    0,
+    60
+   ],
+   "to": [
+    360,
+    60
+   ],
+   "ink": "light"
+  },
+  {
+   "id": "stone-1",
+   "kind": "circle",
+   "at": [
+    40,
+    32
+   ],
+   "r": 4,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "stone-2",
+   "kind": "circle",
+   "at": [
+    120,
+    18
+   ],
+   "r": 5,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "stone-3",
+   "kind": "circle",
+   "at": [
+    205,
+    38
+   ],
+   "r": 4,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "stone-4",
+   "kind": "circle",
+   "at": [
+    300,
+    22
+   ],
+   "r": 5,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "bottom",
+   "kind": "rect",
+   "at": [
+    16,
+    60
+   ],
+   "size": [
+    328,
+    12
+   ],
+   "fill": "mat s",
+   "ink": "heavy"
+  },
+  {
+   "id": "centre",
+   "kind": "rect",
+   "at": [
+    16,
+    72
+   ],
+   "size": [
+    328,
+    46
+   ],
+   "fill": "core",
+   "ink": "heavy"
+  },
+  {
+   "id": "top",
+   "kind": "rect",
+   "at": [
+    16,
+    118
+   ],
+   "size": [
+    328,
+    16
+   ],
+   "fill": "mat t",
+   "ink": "heavy"
+  }
+ ],
+ "markers": [
+  {
+   "n": 1,
+   "at": [
+    6,
+    126
+   ],
+   "label": "UV top layer"
+  },
+  {
+   "n": 2,
+   "at": [
+    42,
+    95
+   ],
+   "label": "Meltblown centre: holds the oil"
+  },
+  {
+   "n": 3,
+   "at": [
+    354,
+    66
+   ],
+   "label": "Impermeable bottom"
+  },
+  {
+   "n": 4,
+   "at": [
+    212,
+    95
+   ],
+   "label": "Oil"
+  },
+  {
+   "n": 5,
+   "at": [
+    326,
+    168
+   ],
+   "label": "Rain: collects, then evaporates"
+  }
+ ]
+}

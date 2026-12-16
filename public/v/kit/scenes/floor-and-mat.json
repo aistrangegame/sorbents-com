@@ -1,0 +1,200 @@
+{
+ "id": "v1fm",
+ "view": "section",
+ "seed": 7311,
+ "unit": "px, not to scale",
+ "viewBox": [
+  360,
+  210
+ ],
+ "scale": 1,
+ "origin": [
+  0,
+  210
+ ],
+ "ink": {
+  "roughness": 0.8,
+  "bowing": 0.6,
+  "strokeWidth": 2,
+  "multiStroke": false
+ },
+ "alt": "A spill on bare floor and a spill on a mat, side by side.",
+ "long": "Cross-section of a concrete floor. On the left the floor is bare: a drop of liquid lands and spreads into a wide, thin film across the floor. On the right a three-layer absorbent mat lies on the floor: a drop lands on it, passes the top layer and is held inside the mat as a stain, with nothing left on the floor. Mat thickness is drawn larger than true.",
+ "elements": [
+  {
+   "id": "slab",
+   "kind": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    360,
+    52
+   ],
+   "fill": "slab",
+   "ink": "none"
+  },
+  {
+   "id": "slab-top",
+   "kind": "line",
+   "from": [
+    0,
+    52
+   ],
+   "to": [
+    360,
+    52
+   ],
+   "ink": "light"
+  },
+  {
+   "id": "agg-0",
+   "kind": "circle",
+   "at": [
+    30,
+    30
+   ],
+   "r": 3,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "agg-1",
+   "kind": "circle",
+   "at": [
+    70,
+    14
+   ],
+   "r": 4,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "agg-2",
+   "kind": "circle",
+   "at": [
+    128,
+    36
+   ],
+   "r": 3,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "agg-3",
+   "kind": "circle",
+   "at": [
+    176,
+    18
+   ],
+   "r": 4,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "agg-4",
+   "kind": "circle",
+   "at": [
+    222,
+    32
+   ],
+   "r": 3,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "agg-5",
+   "kind": "circle",
+   "at": [
+    262,
+    12
+   ],
+   "r": 4,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "agg-6",
+   "kind": "circle",
+   "at": [
+    310,
+    28
+   ],
+   "r": 3,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "agg-7",
+   "kind": "circle",
+   "at": [
+    346,
+    40
+   ],
+   "r": 4,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "base",
+   "kind": "rect",
+   "at": [
+    196,
+    52
+   ],
+   "size": [
+    152,
+    6
+   ],
+   "fill": "mat s",
+   "ink": "heavy"
+  },
+  {
+   "id": "core",
+   "kind": "rect",
+   "at": [
+    196,
+    58
+   ],
+   "size": [
+    152,
+    20
+   ],
+   "fill": "core",
+   "ink": "heavy"
+  },
+  {
+   "id": "top",
+   "kind": "rect",
+   "at": [
+    196,
+    78
+   ],
+   "size": [
+    152,
+    6
+   ],
+   "fill": "mat t",
+   "ink": "heavy"
+  }
+ ],
+ "markers": [
+  {
+   "n": 1,
+   "at": [
+    97,
+    28
+   ],
+   "label": "Floor"
+  },
+  {
+   "n": 2,
+   "at": [
+    272,
+    30
+   ],
+   "label": "Mat"
+  }
+ ]
+}

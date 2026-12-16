@@ -1,0 +1,142 @@
+{
+ "id": "v1nb",
+ "view": "section",
+ "seed": 6201,
+ "unit": "px, layers not to scale",
+ "viewBox": [
+  360,
+  160
+ ],
+ "scale": 1,
+ "origin": [
+  0,
+  160
+ ],
+ "ink": {
+  "roughness": 0.8,
+  "bowing": 0.6,
+  "strokeWidth": 2,
+  "multiStroke": false
+ },
+ "alt": "Cross-section of the track mat without barrier: two layers, a top and a meltblown centre, with no impermeable bottom.",
+ "long": "The mat lies on the ground. It has two layers: a UV-protected needle-punched top and a meltblown centre. There is no impermeable bottom layer. Layer thickness is drawn larger than true.",
+ "elements": [
+  {
+   "id": "ground",
+   "kind": "rect",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    360,
+    60
+   ],
+   "fill": "ground",
+   "ink": "none"
+  },
+  {
+   "id": "ground-line",
+   "kind": "line",
+   "from": [
+    0,
+    60
+   ],
+   "to": [
+    360,
+    60
+   ],
+   "ink": "light"
+  },
+  {
+   "id": "stone-1",
+   "kind": "circle",
+   "at": [
+    40,
+    32
+   ],
+   "r": 4,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "stone-2",
+   "kind": "circle",
+   "at": [
+    120,
+    18
+   ],
+   "r": 5,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "stone-3",
+   "kind": "circle",
+   "at": [
+    205,
+    38
+   ],
+   "r": 4,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "stone-4",
+   "kind": "circle",
+   "at": [
+    300,
+    22
+   ],
+   "r": 5,
+   "fill": "stone",
+   "ink": "hair"
+  },
+  {
+   "id": "centre",
+   "kind": "rect",
+   "at": [
+    16,
+    60
+   ],
+   "size": [
+    328,
+    58
+   ],
+   "fill": "core",
+   "ink": "heavy"
+  },
+  {
+   "id": "top",
+   "kind": "rect",
+   "at": [
+    16,
+    118
+   ],
+   "size": [
+    328,
+    16
+   ],
+   "fill": "mat t",
+   "ink": "heavy"
+  }
+ ],
+ "markers": [
+  {
+   "n": 1,
+   "at": [
+    6,
+    126
+   ],
+   "label": "UV-protected needle-punched top"
+  },
+  {
+   "n": 2,
+   "at": [
+    42,
+    89
+   ],
+   "label": "Meltblown centre"
+  }
+ ]
+}
