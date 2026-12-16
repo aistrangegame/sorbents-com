@@ -1,5 +1,5 @@
 {
- "base": "http://127.0.0.1:51137",
+ "base": "http://127.0.0.1:33345",
  "pages": [
   "/",
   "/proofs/draw-on/",
@@ -9,7 +9,7 @@
   "/proofs/take-in/",
   "/proofs/type-router/"
  ],
- "ran": "2026-12-16 03:24:31Z",
+ "ran": "2026-12-16 03:26:08Z",
  "tag_set": "wcag2a,wcag2aa,wcag21a,wcag21aa,wcag22aa,best-practice",
  "floors": {
   "text_px": 12,
@@ -57,10 +57,8 @@
    "page": "/",
    "scheme": "light",
    "check": "targets44",
-   "pass": false,
-   "detail": [
-    "web 30x50"
-   ]
+   "pass": true,
+   "detail": []
   },
   {
    "browser": "chromium",
@@ -531,10 +529,8 @@
    "page": "/",
    "scheme": "dark",
    "check": "targets44",
-   "pass": false,
-   "detail": [
-    "web 30x50"
-   ]
+   "pass": true,
+   "detail": []
   },
   {
    "browser": "chromium",
@@ -1005,10 +1001,8 @@
    "page": "/",
    "scheme": "light",
    "check": "targets44",
-   "pass": false,
-   "detail": [
-    "web 30x50"
-   ]
+   "pass": true,
+   "detail": []
   },
   {
    "browser": "webkit",
@@ -1479,10 +1473,8 @@
    "page": "/",
    "scheme": "dark",
    "check": "targets44",
-   "pass": false,
-   "detail": [
-    "web 30x50"
-   ]
+   "pass": true,
+   "detail": []
   },
   {
    "browser": "webkit",
