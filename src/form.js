@@ -203,11 +203,13 @@ function build(form, site, b) {
 
 // ---------- Turnstile ----------
 async function turnstileOK(token, secret, ip) {
-  if (!token) return false;
+  if (!token) return { ok: false, codes: ["no token sent by the page"] };
   const r = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
     method: "POST", body: new URLSearchParams({ secret, response: token, remoteip: ip || "" }),
   });
-  return (await r.json().catch(() => ({}))).success === true;
+  const j = await r.json().catch(() => ({}));
+  // Cloudflare's own reason codes (e.g. invalid-input-secret), returned so a failed check can be told apart.
+  return { ok: j.success === true, codes: j["error-codes"] || [] };
 }
 
 // ---------- writes (typecast always false) ----------
@@ -282,8 +284,10 @@ export async function handleForm(request, env) {
 
   // Turnstile is not optional: no key or secret means the form is off, never open.
   if (!site.sitekey || !env.TURNSTILE_SECRET) return json({ ok: false, error: CONFIG_ERR, why: !site.sitekey ? "no site key in Robin" : "no TURNSTILE_SECRET on this Worker" }, 503);
-  if (!(await turnstileOK(b["cf-turnstile-response"], env.TURNSTILE_SECRET, request.headers.get("cf-connecting-ip")))) {
-    return json({ ok: false, error: "Please confirm you're not a robot, then send again." }, 400);
+  const ts = await turnstileOK(b["cf-turnstile-response"], env.TURNSTILE_SECRET, request.headers.get("cf-connecting-ip"));
+  if (!ts.ok) {
+    console.error("turnstile", ts.codes.join(","));
+    return json({ ok: false, error: "Please confirm you're not a robot, then send again.", why: ts.codes.join(", ") }, 400);
   }
 
   const form = site.forms.find((f) => f.kind === b.kind);

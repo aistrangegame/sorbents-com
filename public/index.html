@@ -77,7 +77,7 @@ button{min-height:48px;font:inherit;font-weight:600;border:0;border-radius:8px;b
     try {
       const r = await fetch('/api/form', { method: 'POST', body: fd });
       const j = await r.json();
-      st.textContent = j.ok ? 'Sent. Sid or the team replies within one business day.' : (j.error || 'That did not send.');
+      st.textContent = j.ok ? 'Sent. Sid or the team replies within one business day.' : (j.error || 'That did not send.') + (j.why ? ' (' + j.why + ')' : '');
     } catch { st.textContent = 'That did not send. Please email info@supabsorb.com.'; }
   });
 })();
