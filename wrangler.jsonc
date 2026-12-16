@@ -1,6 +1,6 @@
 {
   // The B2B sorbents site: superabsorbentmats.com at launch (sorbents.com was not available, AS Decision recCRoHAOKymtlXPQ). Static site from ./public; the Worker adds the staging code gate, /api/form (ARC Robin) and
-  // /api/notes (AS Page Notes). Non-production branches upload preview versions:
+  // /api/notes (AS Page Notes).
   // The working site is main's own address, sorbents-com.ashreys.workers.dev, behind the code gate; the real
   // domain is attached only at launch. No branch previews (Ashrey, 15 Dec 2026).
   "name": "sorbents-com",
