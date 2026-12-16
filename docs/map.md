@@ -4,7 +4,7 @@
 ## Site-wide
 - Headline: "We take care of the spill, so you can take care of the work."
 - Subline: "Absorbent mats, rolls and pads. Made in USA: by the roll, by the pallet, or under your own label."
-- Phone menu: Products · Industries · Buy to resell · Request a quote. Inside the menu: Distributors, Private label (both under Buy to resell), Our story.
+- Phone menu: Products · Industries · Buy to resell · Request a quote. Inside the menu: Distributors, Private label (both under Buy to resell), Our story. Buy to resell is a menu group, not a page; on Home its door is an in-page choice between Distributors and Private label (ruled 15 Dec from this map, design brief P7).
 - Origin: "Made in USA" on every page; Home leads with it. The Rag Rug is the one exception: its own product card and spec sheet on the site, and its Wazoodle listing, say "Made in Canada"; no "Made in USA" or Berry chip sits beside it on any page. No Pennsylvania, Bensalem or ship-from line in any claim; the address appears only in contact details and footer.
 - No prices or price list on the site. Single rolls and samples are bought on wazoodle.com; bulk, distributor and private-label prices are quoted in conversation.
 - No competitor is named. Buyers may send the part number or product they use now; Sid matches it.
