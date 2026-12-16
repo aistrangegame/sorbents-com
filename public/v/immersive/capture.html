@@ -1,0 +1,5 @@
+<!doctype html><meta name=viewport content="width=device-width,initial-scale=1"><style>html,body{margin:0;height:100%;background:#000}canvas{width:100vw;height:100vh;display:block}</style><canvas id=c></canvas>
+<script type=module>
+import {createEngine} from './src/engine.js';
+try{ const e=createEngine({canvas:document.getElementById('c'),textureUrl:'img/surface-w282.jpg',forceDpr:+(new URLSearchParams(location.search).get('dpr')||1)}); window.E=e; }catch(err){ window.ERR=String(err&&err.stack||err); }
+</script>

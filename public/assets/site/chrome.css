@@ -1,0 +1,92 @@
+/* Sorbents site chrome · one header, full menu, thumb bar and footer for every page.
+   Source: /home/claude/sorbents/open-walk/site/chrome.py (B1's chrome, lifted and shared).
+   Base pieces (.top .brand .round .bar .foot .btn .rolllabel) are the design system's; this adds the sc- parts. */
+html.sc-open{overflow:hidden}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+
+/* ---------- top: four links on a wide screen, the full menu everywhere ---------- */
+.sc-top .top__acts{display:flex;align-items:center;gap:.5rem}
+.sc-nav{display:none}
+.sc-nav ul{display:flex;align-items:center;gap:.35rem;margin:0;padding:0;list-style:none}
+.sc-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 .95rem;border-radius:var(--r-pill);color:inherit;text-decoration:none;font:600 1.0625rem/1 var(--f-head);white-space:nowrap}
+.sc-nav a:hover{background:rgba(127,127,127,.2)}
+.sc-nav a[aria-current]{box-shadow:0 0 0 1.5px currentColor inset}
+.sc-nav .sc-nav__q{background:var(--act);color:var(--on-act);box-shadow:var(--lift-act)}
+.sc-nav .sc-nav__q:hover{background:var(--act-hi)}
+.sc-nav .sc-nav__q[aria-current]{box-shadow:var(--lift-act),0 0 0 2px currentColor inset}
+@media (min-width:1000px){.sc-nav{display:block;margin-left:auto}.sc-top .top__acts{margin-left:0}}
+
+.sc-menu{position:static}
+.sc-menu__btn{list-style:none;display:inline-flex;align-items:center;gap:.45rem;min-height:46px;padding:0 1.05rem 0 .85rem;border-radius:var(--r-pill);background:rgba(127,127,127,.2);color:inherit;font:600 1.0625rem/1 var(--f-head);cursor:pointer;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 0 0 1px rgba(255,255,255,.22) inset;-webkit-tap-highlight-color:transparent;user-select:none}
+.sc-menu__btn::-webkit-details-marker{display:none}
+.sc-menu__btn::marker{content:""}
+.sc-menu__btn .icon{width:24px;height:24px}
+.sc-menu__open{display:inline-flex;align-items:center;gap:.45rem}
+.sc-menu__close{display:none}
+.sc-menu[open] .sc-menu__open{display:none}
+.sc-menu[open] .sc-menu__close{display:inline;padding-inline:.35rem}
+.sc-menu[open] .sc-menu__btn{background:var(--act);color:var(--on-act);position:relative;z-index:2}
+.sc-top:has(.sc-menu[open]){background:none;color:#fff;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.sc-top:has(.sc-menu[open]) .brand,.sc-top:has(.sc-menu[open]) .round{position:relative;z-index:2}
+.sc-top:has(.sc-menu[open]) .sc-nav{visibility:hidden}
+
+.sc-sheet{position:fixed;inset:0;z-index:1;overflow-y:auto;overscroll-behavior:contain;background:radial-gradient(120% 70% at 85% 0%,#12813A 0%,var(--p-deep) 38%,var(--p-forest) 70%,var(--p-night) 100%);color:#fff;--focus:var(--p-spark);padding:calc(5rem + env(safe-area-inset-top)) var(--gutter) calc(2rem + env(safe-area-inset-bottom))}
+.sc-sheet ul{list-style:none;margin:0;padding:0}
+.sc-sheet__in{max-width:44rem;margin-inline:auto;display:grid;gap:1.5rem}
+.sc-sheet a{display:flex;align-items:center;gap:.7rem;min-height:52px;padding:.4rem .9rem;border-radius:16px;color:#fff;text-decoration:none;font:600 1.1875rem/1.15 var(--f-head);background:rgba(255,255,255,.08);box-shadow:0 1px 0 rgba(255,255,255,.1) inset;min-width:0;overflow-wrap:break-word;hyphens:manual}
+.sc-sheet a:hover{background:rgba(255,255,255,.16)}
+.sc-sheet a[aria-current]{background:#fff;color:var(--p-deep)}
+.sc-sheet a .icon{width:26px;height:26px;color:var(--p-mint);flex:none}
+.sc-sheet a[aria-current] .icon{color:var(--p-deep)}
+.sc-lead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+.sc-sheet a.sc-big{min-height:88px;flex-direction:column;align-items:flex-start;justify-content:flex-end;font-size:1.625rem;line-height:1;padding:1rem;border-radius:var(--r-card);background:rgba(255,255,255,.14)}
+.sc-sheet a.sc-big .icon{width:32px;height:32px;color:var(--p-spark)}
+.sc-sheet a.sc-big[aria-current] .icon{color:var(--p-deep)}
+.sc-group h2{font:600 1.0625rem/1.2 var(--f-head);color:var(--p-mint);margin:0 0 .5rem;letter-spacing:.01em}
+.sc-sheet a.sc-group__hub{display:inline-flex;gap:.6rem;background:none;box-shadow:none;padding:0 .2rem;color:var(--p-mint);font-size:1.0625rem;min-height:44px}
+.sc-sheet a.sc-group__hub span{color:#fff;text-decoration:underline;text-underline-offset:.2em}
+.sc-sheet a.sc-group__hub[aria-current]{background:#fff;color:var(--p-deep);padding-inline:.8rem}
+.sc-sheet a.sc-group__hub[aria-current] span{color:var(--p-deep)}
+.sc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}
+.sc-end{display:grid;gap:.75rem}
+.sc-sheet .sc-end .btn{justify-content:center;font:600 1.1875rem/1 var(--f-head)}
+.sc-sheet .sc-end .btn--act{color:var(--on-act);background:linear-gradient(180deg,var(--act-hi),var(--act) 58%);min-height:58px;font-size:1.25rem}
+.sc-sheet .sc-end .btn--act .icon{color:var(--on-act)}
+.sc-end .acts{display:flex;flex-wrap:wrap;gap:.5rem}
+.sc-sheet .sc-end .acts .btn{flex:1 1 min(9rem,100%);background:var(--glass-hi);min-height:52px}
+.sc-end .t-small{display:flex;gap:.5rem;align-items:flex-start;color:#DCEBDF;margin:0}
+.sc-end .t-small .icon{width:22px;height:22px;margin-top:.1rem;flex:none}
+@media (max-width:460px){.sc-grid a{font-size:1.0625rem;gap:.5rem;padding-inline:.7rem}.sc-grid a .icon{width:22px;height:22px}}
+@media (min-width:900px){.sc-sheet__in{max-width:64rem}.sc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.sc-lead{grid-template-columns:repeat(2,minmax(0,1fr))}.sc-end{grid-template-columns:1fr 1fr;align-items:center}.sc-end .t-small{grid-column:1/-1}}
+@media (max-width:300px){.sc-lead,.sc-grid{grid-template-columns:1fr}.sc-menu__btn{padding-inline:.6rem;font-size:1rem}}
+@media (prefers-reduced-motion:no-preference){.sc-menu[open] .sc-sheet{animation:sc-sheet-in var(--m-slow) var(--e-out) both}@keyframes sc-sheet-in{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}}
+@media (max-width:520px){.sc-top{padding-inline:1rem;gap:.5rem}.sc-top .round{width:44px;height:44px}.sc-menu__btn{padding:0 .85rem 0 .7rem;gap:.35rem;min-height:44px}.sc-top .top__acts{gap:.4rem}.sc-top .brand{gap:.5rem}.sc-top .brand small{font-size:.8125rem}}
+@media (max-width:300px){.sc-top .top__acts>.round{display:none}.sc-top .brand small{display:none}}
+
+/* ---------- thumb bar: call, email, quote ---------- */
+.sc-bar{padding:.5rem;gap:.4rem}
+.sc-bar .btn{flex:1 1 0;min-width:0;width:auto;padding:0 .5rem;gap:.4rem;white-space:nowrap}
+.sc-bar .btn--glass{width:auto;padding:0 .5rem}
+.sc-bar .btn--glass span{display:inline}
+.sc-bar .btn .icon{width:22px;height:22px}
+@media (max-width:520px){.sc-bar .btn--glass{width:auto;padding:0 .5rem}}
+@media (min-width:860px){.sc-bar{width:27rem}}
+@media (max-width:300px){.sc-bar{flex-wrap:wrap}.sc-bar .btn{flex:1 1 100%}}
+body:has(.sc-menu[open]) .sc-bar{visibility:hidden}
+
+/* ---------- footer ---------- */
+.sc-foot ul{list-style:none;margin:0;padding:0}
+.sc-foot__house{font:600 clamp(1.75rem,1.2rem + 2.6vw,3rem)/1.02 var(--f-head);letter-spacing:-.015em;color:var(--on-dark);max-width:20ch;margin:0 0 clamp(2rem,1.5rem + 2vw,3.5rem);text-wrap:balance}
+.sc-foot__cols{display:grid;gap:2rem 1.5rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sc-foot__cols>*{min-width:0}
+.sc-foot__id{grid-column:1/-1;display:grid;gap:1rem;justify-items:start}
+.sc-foot__id p{margin:0}
+@media (min-width:900px){.sc-foot__cols{grid-template-columns:1.5fr 1fr 1fr 1fr}.sc-foot__id{grid-column:auto}}
+@media (max-width:300px){.sc-foot__cols{grid-template-columns:1fr}.sc-foot .rolllabel{grid-template-columns:1fr;transform:none}.sc-foot__contact a{align-items:flex-start}}
+.sc-foot a{overflow-wrap:anywhere;min-width:0}
+.sc-foot__contact a,.sc-foot__hours{display:flex;gap:.55rem;align-items:center;min-height:44px}
+.sc-foot__contact .icon,.sc-foot__hours .icon{width:22px;height:22px;color:var(--on-dark-brand);flex:none}
+.sc-foot a[aria-current]{color:var(--on-dark-brand)}
+.sc-foot .foot__word{max-width:100%}
+.sc-foot h2{font:600 1.1875rem var(--f-head);color:var(--on-dark);margin:0 0 .4rem}
+.sc-foot nav a{min-width:44px}

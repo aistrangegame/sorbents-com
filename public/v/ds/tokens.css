@@ -1,0 +1,128 @@
+/* Sorbents design system · tokens (16 Dec 2026)
+   Colour B as ruled at the foot of SCORE.md. Primitives, then roles. Components name roles only.
+   Light is the default; dark follows the phone, and [data-theme] overrides either way.
+   Ratios in comments are WCAG, computed from these hex values. */
+
+/* ---------- type: self-hosted subsets ---------- */
+@font-face{font-family:"Body Digits";src:url(fonts/barlow-sc-digits-400.woff2) format("woff2");font-weight:200 599;font-display:optional;unicode-range:U+0030-0039}
+@font-face{font-family:"Body Digits";src:url(fonts/barlow-sc-digits-700.woff2) format("woff2");font-weight:600 800;font-display:optional;unicode-range:U+0030-0039}
+@font-face{font-family:"Atkinson Next";src:url(fonts/atkinson-next-var-sub.woff2) format("woff2");font-weight:200 800;font-display:optional}
+@font-face{font-family:"Atkinson Fallback";src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Helvetica");size-adjust:99.97%;ascent-override:98.43%;descent-override:31.61%;line-gap-override:0%}
+@font-face{font-family:"Barlow SC";src:url(fonts/barlow-semicondensed-600-sub.woff2) format("woff2");font-weight:600;font-display:optional}
+@font-face{font-family:"Barlow Fallback";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold");font-weight:600;size-adjust:81.82%;ascent-override:122.22%;descent-override:24.44%;line-gap-override:0%}
+
+:root{
+  color-scheme:light;
+
+  /* ---- primitives ---- */
+  --p-paper:#F3EEE4; --p-kraft:#E9E1D2; --p-card:#FBF8F2; --p-ink:#1F1C18; --p-ink-2:#57514A;
+  --p-graphite:#17191B; --p-graphite-2:#22262A; --p-graphite-3:#2A2F33; --p-pit:#0E1011;
+  --p-bone:#ECE6DA; --p-bone-2:#B5AEA2;
+  --p-sig:#1A7A3A; --p-sig-dk:#125A2A; --p-sig-d:#60B878; --p-deep:#0D672E; --p-forest:#0A4A21; --p-night:#072E16;
+  --p-wash:#DDEEE4; --p-wash-bd:#B0D4BC; --p-mint:#D9EBDD;
+  --p-spark:#FFD200; --p-spark-hi:#FFE14D;
+
+  /* ---- roles: light ---- */
+  --bg:var(--p-paper);            /* the page */
+  --bg-2:var(--p-kraft);          /* a deeper kraft field */
+  --surface:var(--p-card);        /* cards */
+  --well:#F6F2EA;                 /* photo wells behind studio shots */
+  --ink:var(--p-ink);             /* 14.67 on bg */
+  --ink-2:var(--p-ink-2);         /* 6.77 on bg · 6.03 on bg-2 · 7.39 on surface */
+  --head:var(--p-deep);           /* 6.06 on bg · 5.39 on bg-2 */
+  --link:var(--p-sig-dk);         /* 7.20 on bg · 6.91 on wash */
+  --brand:var(--p-sig);           /* marks and fills, not body text */
+  --panel:var(--p-wash); --panel-edge:var(--p-wash-bd);
+  --edge:rgba(31,28,24,.10);      /* soft separation, never the structure */
+  --control:#8A8174;              /* control outlines, 3.32 on bg */
+  --act:var(--p-spark); --act-hi:var(--p-spark-hi); --on-act:var(--p-ink); /* 11.69. Spark means act here, and nothing else */
+  --focus:var(--p-ink);
+
+  /* fixed fields: the same in both registers */
+  --deep:var(--p-deep); --forest:var(--p-forest); --night:var(--p-night);
+  --on-deep:#FFFFFF;              /* 7.01 on deep */
+  --on-deep-2:var(--p-mint);      /* 5.63 on deep · 8.38 on forest */
+  --dark:var(--p-graphite); --dark-2:var(--p-graphite-2);
+  --on-dark:var(--p-bone);        /* 14.18 on graphite */
+  --on-dark-2:var(--p-bone-2);    /* 8.01 on graphite · 6.92 on graphite-2 */
+  --on-dark-brand:var(--p-sig-d); /* 7.24 on graphite */
+
+  /* glass over photography: tint strong enough that white text holds on a white photo */
+  --glass:rgba(10,22,15,.62); --glass-edge:rgba(255,255,255,.22); --glass-hi:rgba(255,255,255,.10);
+  --glass-light:rgba(251,248,242,.78);
+
+  /* liquids: on liquids only */
+  --oil:#2A1D12; --oil-hi:#8A5A22; --oil-mark:#2A1D12; --water:#2F7FD0; --water-hi:#9CCBF5;
+  --chem:#B99A06; --chem-hi:#F0DA6A; --fluid:#8E3B2A; --fluid-hi:#D38A72;
+
+  /* the drawn mat: green in every drawing */
+  --mat:#2C8A4A; --mat-top:#48A566; --mat-side:#0D672E; --mat-base:#0A4A21; --mat-core:#BFE2C9; --mat-core-2:#8CC7A0;
+  --slab:#D9D1C1; --slab-top:#E8E1D3; --slab-side:#B8AD98;
+
+  /* ---- type ---- */
+  --f-body:"Body Digits","Atkinson Next","Atkinson Fallback",system-ui,sans-serif;
+  --f-head:"Body Digits","Barlow SC","Barlow Fallback","Arial Narrow",system-ui,sans-serif;
+  --t-small:1rem;                                  /* 16 px, never smaller */
+  --t-body:1.1875rem;                              /* 19 px on phones */
+  --t-lede:clamp(1.3125rem,1.2rem + .5vw,1.5rem);
+  --t-h3:clamp(1.5rem,1.35rem + .6vw,1.875rem);
+  --t-h2:clamp(2.375rem,1.7rem + 3.2vw,4rem);
+  --t-h1:clamp(3.25rem,2rem + 6.4vw,6.5rem);
+  --t-mega:clamp(5.5rem,2.6rem + 12vw,11.5rem);
+  --t-num:clamp(3.25rem,2.2rem + 4.6vw,5.5rem);
+  --measure:36rem;
+
+  /* ---- space, shape, depth ---- */
+  --s-1:.25rem; --s-2:.5rem; --s-3:.75rem; --s-4:1rem; --s-5:1.5rem; --s-6:2rem; --s-7:3rem; --s-8:4.5rem;
+  --gutter:clamp(1.25rem,.6rem + 2.8vw,2.5rem);
+  --section:clamp(4.5rem,3rem + 6vw,8.5rem);
+  --r-ctl:18px; --r-card:22px; --r-panel:28px; --r-pill:999px;
+  --lift-1:0 1px 0 rgba(31,28,24,.05),0 10px 24px -18px rgba(9,60,28,.55);
+  --lift-2:0 2px 0 rgba(31,28,24,.04),0 26px 48px -26px rgba(9,60,28,.6),0 8px 16px -12px rgba(31,28,24,.18);
+  --lift-3:0 40px 80px -36px rgba(4,30,14,.7),0 14px 28px -16px rgba(31,28,24,.3);
+  --lift-act:0 14px 30px -12px rgba(255,210,0,.7);
+
+  /* ---- motion: two tempos. The hand is fast, the liquid is slow ---- */
+  --m-press:90ms; --m-fast:140ms; --m-mod:240ms; --m-slow:420ms; --m-liquid:1000ms; --m-settle:2400ms;
+  --e-out:cubic-bezier(.16,1,.3,1);       /* entering: decelerate */
+  --e-in:cubic-bezier(.4,0,1,1);          /* leaving */
+  --e-move:cubic-bezier(.4,0,.2,1);       /* A to B */
+  --e-fall:cubic-bezier(.55,0,1,.45);     /* gravity */
+  --e-spread:cubic-bezier(.05,.7,.1,1);   /* a spill slowing as it spreads */
+}
+
+/* ---- roles: dark ---- */
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:var(--p-graphite); --bg-2:var(--p-pit); --surface:var(--p-graphite-2); --well:#E7E1D5;
+    --ink:var(--p-bone);          /* 14.18 on bg · 15.35 on bg-2 */
+    --ink-2:var(--p-bone-2);      /* 8.01 on bg · 8.67 on bg-2 · 6.92 on surface */
+    --head:var(--p-sig-d);        /* 7.24 on bg · 6.26 on surface */
+    --link:var(--p-sig-d); --brand:var(--p-sig-d);
+    --panel:#1B2A21; --panel-edge:#2F4A3A;   /* ink-2 6.82 · head 6.16 on panel */
+    --edge:rgba(236,230,218,.12); --control:#8C867B; --focus:var(--p-spark);
+    --glass-light:rgba(34,38,42,.78);
+    --oil:#120C07; --oil-hi:#B9812F; --oil-mark:#D2A25C;
+    --mat:#3F9A5C; --mat-top:#60B878; --mat-side:#1A7A3A; --mat-base:#0D672E; --mat-core:#A9D6B6; --mat-core-2:#6DB184;
+    --slab:#3A3F44; --slab-top:#4A5056; --slab-side:#2A2F33;
+    --lift-1:0 1px 0 rgba(255,255,255,.04) inset,0 12px 24px -18px rgba(0,0,0,.8);
+    --lift-2:0 1px 0 rgba(255,255,255,.05) inset,0 28px 48px -26px rgba(0,0,0,.9);
+    --lift-3:0 40px 80px -36px rgba(0,0,0,.95);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:var(--p-graphite); --bg-2:var(--p-pit); --surface:var(--p-graphite-2); --well:#E7E1D5;
+  --ink:var(--p-bone); --ink-2:var(--p-bone-2); --head:var(--p-sig-d); --link:var(--p-sig-d); --brand:var(--p-sig-d);
+  --panel:#1B2A21; --panel-edge:#2F4A3A;
+  --edge:rgba(236,230,218,.12); --control:#8C867B; --focus:var(--p-spark);
+  --glass-light:rgba(34,38,42,.78);
+  --oil:#120C07; --oil-hi:#B9812F; --oil-mark:#D2A25C;
+  --mat:#3F9A5C; --mat-top:#60B878; --mat-side:#1A7A3A; --mat-base:#0D672E; --mat-core:#A9D6B6; --mat-core-2:#6DB184;
+  --slab:#3A3F44; --slab-top:#4A5056; --slab-side:#2A2F33;
+  --lift-1:0 1px 0 rgba(255,255,255,.04) inset,0 12px 24px -18px rgba(0,0,0,.8);
+  --lift-2:0 1px 0 rgba(255,255,255,.05) inset,0 28px 48px -26px rgba(0,0,0,.9);
+  --lift-3:0 40px 80px -36px rgba(0,0,0,.95);
+}
+@media (min-width:768px){:root{--t-body:1.25rem}}

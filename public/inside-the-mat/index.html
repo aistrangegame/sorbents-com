@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0D0E">
+<title>How absorbent mats work: inside the layers of a SupAbsorb mat</title>
+<meta name="description" content="Follow one drop of oil into the mat: fibres that wick, a core that holds, a barrier that keeps the floor clean, and why rain evaporates from an outdoor mat while the oil stays.">
+<link rel="preload" as="image" href="img/w282-bsm-oil-pour-999.webp">
+<link rel="preload" as="font" type="font/woff2" href="/v/ds/fonts/barlow-semicondensed-600-sub.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/v/ds/fonts/atkinson-next-var-sub.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/v/ds/fonts/barlow-sc-digits-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/v/ds/fonts/barlow-sc-digits-700.woff2" crossorigin>
+<link rel="stylesheet" href="/v/ds/tokens.css">
+<link rel="stylesheet" href="/v/ds/components.css">
+<link rel="stylesheet" href="/v/immersive/itm.css">
+<style>
+main img{height:auto}
+.foot__cols>*{min-width:0}.rolllabel{max-width:100%}
+@media (max-width:300px){.rolllabel{grid-template-columns:1fr;transform:none}}
+.ch__grid>*,.gl>*,.lib>*,.ways>*,.qs__grid>*,.chap__grid>*,.duties>*,.pads>*,.roads>*,.nums>*,.notes>*,.gains>*,.wall>*,.ans>*,.ask2>*,.end__grid>*,.qa>*,.q>*{min-width:0}
+main a,main h3,main p{overflow-wrap:anywhere}
+.nw{white-space:nowrap}
+/* ---- B5 chrome additions (the specimen draws no full menu or four-item nav) ---- */
+.top__nav{display:none}
+@media (min-width:1080px){
+  .top__nav{display:block;margin-left:auto}
+  .top__nav ul{display:flex;gap:.25rem;align-items:center}
+  .top__nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 .85rem;border-radius:var(--r-pill);color:inherit;text-decoration:none;font:600 1.0625rem/1 var(--f-head)}
+  .top__nav a:hover{background:rgba(127,127,127,.18)}
+  .top__nav a[aria-current]{box-shadow:0 0 0 1.5px currentColor inset}
+  .top__nav .top__q{background:var(--act);color:var(--on-act);margin-left:.35rem}
+}
+.menu{display:none;position:fixed;inset:0;z-index:60;overflow-y:auto;overscroll-behavior:contain;background:radial-gradient(120% 70% at 90% 0%,#12813A 0%,var(--p-deep) 34%,var(--p-night) 100%);color:#fff;--focus:var(--p-spark);--link:#fff}
+.menu:target,.menu.is-open{display:block}
+.menu__in{max-width:60rem;margin:0 auto;padding:calc(.7rem + env(safe-area-inset-top)) var(--gutter) 3rem}
+.menu__head{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px}
+.menu__brand{font:600 1.3rem/1 var(--f-head)}.menu__brand span{display:block;font:400 .9375rem/1.3 var(--f-body);color:var(--on-deep-2)}
+.menu__head .round{color:#fff}
+.menu__list{display:grid;gap:1.4rem;margin-top:1.4rem}
+@media (min-width:760px){.menu__list{grid-template-columns:repeat(2,minmax(0,1fr))}.menu__big{grid-column:auto}}
+.menu a{color:#fff;text-decoration:none}
+.menu__big a{display:flex;align-items:center;gap:1rem;min-height:84px;padding:.9rem 1.1rem;border-radius:var(--r-card);background:rgba(255,255,255,.1);box-shadow:0 0 0 1px rgba(255,255,255,.16) inset;font:600 1.6rem/1.05 var(--f-head)}
+.menu__big a .icon{width:40px;height:40px;flex:none;color:var(--p-spark)}
+.menu__big small{display:block;margin-top:.25rem;font:400 1rem/1.3 var(--f-body);color:var(--on-deep-2)}
+.menu__grp>p{font:600 1rem/1 var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--on-deep-2);margin-bottom:.35rem}
+.menu__grp li a{display:flex;align-items:center;min-height:48px;font:600 1.375rem/1.1 var(--f-head);box-shadow:0 1px 0 rgba(255,255,255,.12)}
+.menu a[aria-current]{color:var(--p-spark)}
+.menu a[aria-current]::after{content:"You are here";margin-left:.6rem;font:400 .9375rem var(--f-body);color:var(--on-deep-2)}
+.menu__end{display:grid;gap:.8rem;margin-top:2rem;max-width:30rem}
+.menu__call{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem}
+.menu__call a{display:inline-flex;align-items:center;gap:.5rem;min-height:48px;font:600 1.125rem var(--f-head)}
+.menu__hours{color:var(--on-deep-2);font-size:1rem}
+html.menu-open{overflow:hidden}
+@media (prefers-reduced-motion:no-preference){.menu.is-open .menu__in>*{animation:menu-in .42s var(--e-out) both}.menu.is-open .menu__list{animation-delay:.05s}.menu.is-open .menu__end{animation-delay:.1s}}
+@keyframes menu-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.foot__cols--5{gap:2rem 1.5rem}
+@media (min-width:760px){.foot__cols--5{grid-template-columns:1.5fr 1fr 1.2fr 1fr}}
+.foot h2{font:600 1.1875rem var(--f-head);color:var(--on-dark);margin-bottom:.4rem}
+.foot .foot__h2b{margin-top:1.4rem}
+.foot__line{margin-top:1.6rem;font:600 clamp(1.5rem,1.2rem + 1.2vw,2.125rem)/1.08 var(--f-head);color:var(--on-dark);max-width:20ch}
+.foot__made{margin-top:.8rem;color:var(--on-dark-2)}
+.foot__reach{display:grid;gap:0;margin-top:1rem}
+.foot__reach a{gap:.5rem;min-width:0;max-width:100%;overflow-wrap:anywhere;flex-wrap:wrap}.foot__reach .icon{width:22px;height:22px;color:var(--on-dark-brand)}
+.foot__reach span{font-size:1rem;color:var(--on-dark-2)}
+.foot a[aria-current]{color:var(--on-dark-brand)}
+/* shared page pieces */
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font:600 1.0625rem/1.2 var(--f-head);letter-spacing:.06em;text-transform:uppercase}
+.hero .eyebrow{color:#fff;padding:.35rem .8rem;border-radius:var(--r-pill);background:var(--glass);box-shadow:0 0 0 1px var(--glass-edge) inset;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hero h1{margin:.8rem 0 0;text-shadow:0 2px 30px rgba(0,0,0,.35);max-width:15ch;text-wrap:balance}
+.reveal{opacity:1}
+@media (prefers-reduced-motion:no-preference){html.motion .reveal:not(.is-in){opacity:0;transform:translateY(28px)}html.motion .reveal{transition:opacity .7s var(--e-out),transform .9s var(--e-out)}}
+.portrait{position:relative;display:grid;place-items:center;aspect-ratio:4/5;border-radius:var(--r-panel);overflow:hidden;background:radial-gradient(90% 70% at 30% 20%,#1F9A4D 0%,var(--p-deep) 45%,var(--p-night) 100%);box-shadow:var(--lift-3);color:#fff;isolation:isolate}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait__mono{font:600 clamp(7rem,5rem + 10vw,12rem)/.8 var(--f-head);letter-spacing:-.04em;color:transparent;background:linear-gradient(170deg,#FFFFFF 10%,#B0D4BC 90%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+.portrait::before{content:"";position:absolute;inset:8%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.14),rgba(255,255,255,0));z-index:-1}
+.portrait figcaption{position:absolute;left:1rem;right:1rem;bottom:1rem;padding:.8rem 1rem;border-radius:16px;background:var(--glass);box-shadow:0 0 0 1px var(--glass-edge) inset;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.portrait figcaption b{display:block;font:600 1.5rem/1 var(--f-head)}
+.portrait figcaption span{display:block;font-size:1rem;color:#E3F1E7;margin-top:.2rem}
+.routes{display:grid;gap:.75rem}
+@media (min-width:760px){.routes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.route{display:flex;align-items:center;gap:1rem;min-height:84px;padding:1rem 1.15rem;border-radius:var(--r-card);background:var(--surface);color:var(--ink);text-decoration:none;box-shadow:var(--lift-2);transition:transform var(--m-mod) var(--e-out)}
+.route__ic{display:grid;place-items:center;width:52px;height:52px;border-radius:17px;flex:none;background:var(--deep);color:#fff}
+.route__ic .icon{width:28px;height:28px}
+.route b{display:block;font:600 1.375rem/1.1 var(--f-head);color:var(--head)}
+.route small{display:block;font-size:1rem;color:var(--ink-2);overflow-wrap:anywhere}
+.route--act .route__ic{background:var(--act);color:var(--on-act)}
+.field--deep .route,.field--night .route,.field--dark .route{background:rgba(255,255,255,.1);box-shadow:0 0 0 1px rgba(255,255,255,.16) inset}
+.field--deep .route__ic,.field--night .route__ic{background:#fff;color:var(--p-deep)}
+.field--deep .route--act .route__ic,.field--night .route--act .route__ic{background:var(--act);color:var(--on-act)}
+@media (hover:hover){.route:hover{transform:translateY(-3px)}}
+@media (max-width:300px){.route{flex-wrap:wrap}}
+
+
+.im-hero{background:#0B0D0E}
+.im-hero .hero__shade{background:linear-gradient(180deg,rgba(6,9,8,.72) 0%,rgba(6,9,8,.1) 22%,rgba(6,9,8,.18) 40%,rgba(6,9,8,.88) 70%,rgba(6,9,8,.98) 100%)}
+@media (min-width:1000px){
+  .im-hero .hero__media{left:42%}
+  .im-hero .hero__shade{background:linear-gradient(90deg,#0B0D0E 0%,#0B0D0E 40%,rgba(11,13,14,.6) 50%,rgba(11,13,14,0) 64%),linear-gradient(180deg,rgba(6,9,8,.5),rgba(6,9,8,0) 25%)}
+  .im-hero{align-items:center}
+  .im-hero .wrap{padding-bottom:6rem}
+}
+.im-hero .t-h1{font-size:clamp(3.25rem,2rem + 6vw,7rem);max-width:9ch}
+.ask{margin-top:1.5rem;max-width:34rem}
+.ask__q{font:600 clamp(1.375rem,1.2rem + .7vw,1.75rem)/1.2 var(--f-head);color:#fff}
+.ask__opts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.ask__opts .btn{flex:1 1 9rem;min-height:52px}
+.ask__opts .btn[aria-pressed="true"]{background:var(--act);color:var(--on-act);box-shadow:none}
+.ask__then{display:none;margin-top:1rem;font:600 1.5rem/1.1 var(--f-head);color:var(--p-spark)}
+.ask.is-asked .ask__then{display:block}
+html:not(.js) .ask__opts button{display:none}
+.ask__nojs{display:none}
+html:not(.js) .ask__nojs{display:inline-flex}
+
+/* the immersive, full screen, captions sized for a phone card */
+.itm{scroll-margin-top:0}
+.itm .itm-card h3{font-size:clamp(1.375rem,1.2rem + .9vw,1.875rem);line-height:1.08;text-wrap:balance}
+.itm .itm-card p:not(.itm-k){font-size:1.0625rem;line-height:1.4;color:var(--bone-2)}
+.itm--live .itm-card{max-width:29rem}
+.itm .itm-k{font-size:1rem;letter-spacing:.1em}
+.itm .itm-jobs{margin-top:.5rem}
+.itm-note{max-width:none}
+@media (max-width:300px){.itm .itm-btn--go{margin-left:0}.itm .itm-bar{flex-wrap:wrap}.itm .itm-title{white-space:normal}.inset{flex-wrap:wrap}.sect__tag{white-space:normal;max-width:90%}.layers3 li{flex-wrap:wrap}}
+.layers3 li>span{min-width:0}.inset span{min-width:0}
+
+.chap{position:relative}
+.chap__k{display:inline-flex;align-items:center;gap:.5rem;font:600 1.0625rem/1.2 var(--f-head);letter-spacing:.06em;text-transform:uppercase;color:var(--link)}
+.field--deep .chap__k,.field--night .chap__k,.field--dark .chap__k{color:var(--on-deep-2)}
+.chap .t-h2{max-width:20ch;margin-top:.6rem}
+.proof{margin-top:1.1rem;max-width:var(--measure);color:var(--ink-2);font-size:1.0625rem;line-height:1.5}
+.proof b{color:var(--ink)}
+.chap__grid{display:grid;gap:clamp(2rem,1rem + 3vw,4rem);align-items:center}
+@media (min-width:960px){.chap__grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.chap__grid--flip>:first-child{order:2}}
+
+/* ch4: one gram holds eight */
+.hold{position:relative;border-radius:var(--r-panel);padding:1.4rem 1.2rem 1.2rem;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03));box-shadow:0 0 0 1px rgba(255,255,255,.14) inset}
+.hold__stage{position:relative;aspect-ratio:360/260}
+.hold__stage>svg{position:absolute;inset:0;width:100%;height:100%}
+.hold__drop{position:absolute;width:5.5%;aspect-ratio:.78;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 35% 30%,#C08A3A,#1B120A 68%);box-shadow:0 4px 8px -2px rgba(0,0,0,.6);left:calc(var(--x) * 1%);top:calc(var(--y) * 1%)}
+.hold__fig{display:flex;align-items:baseline;gap:.4rem;margin-top:.6rem;color:#fff}
+.hold__fig .t-num{color:#fff}
+.hold__fig small{font:600 1.25rem var(--f-head);color:var(--on-deep-2)}
+.hold__legend{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-top:.5rem;font-size:1rem;color:var(--on-deep-2)}
+.roll{display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:end;margin-top:1rem;padding:1.1rem 1.2rem;border-radius:var(--r-card);background:rgba(255,255,255,.08);box-shadow:0 0 0 1px rgba(255,255,255,.14) inset}
+.roll svg{width:110px;height:auto}
+.roll b{display:block;font:600 2.6rem/.9 var(--f-head);color:#fff}
+.roll span{display:block;margin-top:.3rem;color:var(--on-deep-2);font-size:1rem}
+@media (max-width:300px){.roll{grid-template-columns:1fr}}
+
+/* photographic chapters: a full-bleed photo with a glass caption */
+.shot{position:relative;min-height:min(92svh,52rem);display:grid;align-items:end;overflow:hidden;color:#fff;background:#0B0D0E;isolation:isolate}
+.shot>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:var(--fx,50%) var(--fy,50%)}
+.shot::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,9,8,.55) 0%,rgba(6,9,8,0) 22%,rgba(6,9,8,0) 45%,rgba(6,9,8,.8) 80%,rgba(6,9,8,.95) 100%)}
+.shot .wrap{padding-top:6rem;padding-bottom:calc(var(--r-panel) + 2.5rem)}
+.shot .glass{max-width:36rem;border-radius:var(--r-panel);padding:1.4rem 1.4rem 1.5rem}
+.shot .chap__k{color:var(--p-spark)}
+.shot .t-h2{color:#fff;font-size:clamp(2rem,1.5rem + 2.4vw,3.4rem)}
+.shot .proof{color:#E3EDE6}
+.shot .proof b{color:#fff}
+@media (prefers-reduced-motion:no-preference){html.motion .shot>img{transition:transform 3s var(--e-out)} html.motion .shot:not(.is-in)>img{transform:scale(1.14)}}
+.inset{display:flex;gap:.6rem;margin-top:1rem}
+.inset img{width:96px;height:96px;object-fit:cover;border-radius:14px;box-shadow:0 0 0 2px rgba(255,255,255,.5)}
+.inset span{font-size:1rem;line-height:1.35;color:#E3EDE6;align-self:center}
+
+/* ch7: three drops, three pads */
+.pads{display:grid;gap:.9rem}
+@media (min-width:860px){.pads{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pad{position:relative;display:flex;flex-direction:column;border-radius:var(--r-card);background:var(--surface);box-shadow:var(--lift-2);overflow:hidden}
+.pad__well{position:relative;aspect-ratio:4/3;display:grid;place-items:center;background:radial-gradient(80% 70% at 50% 35%,#fff 0%,var(--well) 100%);overflow:hidden}
+.pad__well img{width:62%;height:auto;mix-blend-mode:multiply}
+.pad__drop{position:absolute;top:10%;left:50%;width:26px;height:33px;margin-left:-13px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 35% 30%,var(--liq-hi),var(--liq) 70%);box-shadow:0 6px 10px -4px rgba(0,0,0,.5)}
+.pad--oil .pad__drop{--liq:#1B120A;--liq-hi:#C08A3A}
+.pad--mix .pad__drop{--liq:#1F5FA8;--liq-hi:#B9DCF7}
+.pad--chem .pad__drop{--liq:#8A6A00;--liq-hi:#F0DA6A}
+.pad__body{display:grid;gap:.5rem;padding:1.1rem 1.2rem 1.3rem}
+.pad__body .chip{justify-self:start}
+.pad__body h3{font:600 1.5rem/1.08 var(--f-head);color:var(--head)}
+.pad__body p{font-size:1.0625rem;line-height:1.45}
+.pad__w{font:600 1rem var(--f-head);color:var(--ink-2)}
+
+/* ch8: rain, predict first */
+.rainwrap{max-width:40rem}
+.rainwrap .rain .mg__stage{border-radius:var(--r-panel)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin-top:1.2rem}
+.duo figure{border-radius:var(--r-card);overflow:hidden;background:var(--well);box-shadow:var(--lift-1)}
+.duo img{aspect-ratio:1;width:100%;object-fit:cover}
+.duo figcaption{padding:.55rem .8rem .7rem;font-size:1rem;line-height:1.3;color:var(--ink-2);background:var(--surface)}
+.layers3{display:grid;gap:.5rem;margin-top:1.4rem}
+.layers3 li{display:flex;align-items:center;gap:.8rem;padding:.75rem 1rem;border-radius:16px;background:var(--surface);box-shadow:var(--lift-1)}
+.layers3 i{width:44px;height:16px;border-radius:5px;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.15) inset}
+.layers3 b{font:600 1.125rem/1.1 var(--f-head)}
+.layers3 span{display:block;font-size:1rem;color:var(--ink-2)}
+@media (max-width:300px){.duo{grid-template-columns:1fr}}
+
+/* ch9 and ch10: drawn sections that move as wholes */
+.sect{position:relative;aspect-ratio:360/250;max-width:36rem;border-radius:var(--r-panel);overflow:hidden;background:linear-gradient(180deg,#CFE0EA 0%,#E9EEE9 46%,#CBBFA8 46.2%,#A9997D 100%);box-shadow:var(--lift-2)}
+.sect>div{position:absolute;left:8%;right:8%}
+.sect svg{display:block;width:100%;height:auto}
+.sect__tag{position:absolute;left:4%;font:600 1rem/1 var(--f-head);color:#1F1C18;background:rgba(251,248,242,.92);padding:.35rem .6rem;border-radius:8px;box-shadow:0 4px 10px -6px rgba(0,0,0,.5);white-space:nowrap}
+.field--dark .sect__tag{color:#1F1C18}
+.wheel{position:absolute;width:30%;aspect-ratio:1;top:6%;left:6%}
+.wheel svg{width:100%;height:100%}
+
+.end2 .t-h2{color:#fff;font-size:var(--t-h1);max-width:13ch}
+.end2 .t-lede{color:var(--on-deep-2);margin:1rem 0 2rem}
+.end2__line{margin-top:1.4rem;color:var(--on-deep-2);font-size:1rem}
+.end2__line a{color:#fff;display:inline-flex;min-height:44px;align-items:center}
+.end2 .acts .btn{flex:1 1 13rem}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/assets/site/chrome.css" data-sc>
+<script src="/assets/site/chrome.js" defer data-sc></script>
+</head>
+<body>
+<!--sc:top--><a class="skip" href="#main">Skip to the page</a>
+<header class="top sc-top">
+<a class="brand" href="/"><span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7.2 6 10.5a6 6 0 0 1-12 0C6 10.2 9 7 12 3z" fill="#FFD200"/></svg></span><span><b>Sorbents</b><small>SupAbsorb Tech mats</small></span></a>
+<nav class="sc-nav" aria-label="Main"><ul><li><a href="/products/">Products</a></li><li><a href="/industries/">Industries</a></li><li><a href="/distributors/">Buy to resell</a></li><li><a href="/quote/" class="sc-nav__q">Request a quote</a></li></ul></nav>
+<div class="top__acts"><button class="round needs-js" type="button" data-theme-toggle aria-label="Switch between light and dark"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-sun"/></svg></button>
+<details class="sc-menu"><summary class="sc-menu__btn"><span class="sc-menu__open"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-menu"/></svg>Menu</span><span class="sc-menu__close">Close<span class="vh"> the menu</span></span></summary>
+<nav class="sc-sheet" aria-label="All pages">
+<div class="sc-sheet__in">
+<ul class="sc-lead">
+<li><a href="/spill-finder/" class="sc-big"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-oil"/></svg><span>Spill finder</span></a></li>
+<li><a href="/products/" class="sc-big"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-roll"/></svg><span>All mats</span></a></li>
+</ul>
+<div class="sc-group"><h2><a class="sc-group__hub" href="/industries/">Industries<span>See all eight</span></a></h2><ul class="sc-grid"><li><a href="/industries/oil-and-gas/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-outdoor"/></svg><span>Oil and gas</span></a></li><li><a href="/industries/mining/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-vehicle"/></svg><span>Mining</span></a></li><li><a href="/industries/railroad/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-track"/></svg><span>Railroad</span></a></li><li><a href="/industries/plants/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-shop-floor"/></svg><span>Plants</span></a></li><li><a href="/industries/automotive/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-vehicle"/></svg><span>Automotive</span></a></li><li><a href="/industries/environmental/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-on-water"/></svg><span>Environmental</span></a></li><li><a href="/industries/construction/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-outdoor"/></svg><span>Construction</span></a></li><li><a href="/industries/healthcare/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-clinic"/></svg><span>Healthcare</span></a></li></ul></div>
+<div class="sc-group"><h2>Buy to resell</h2><ul class="sc-grid">
+<li><a href="/distributors/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-pallet"/></svg><span>Distributors</span></a></li><li><a href="/private-label/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-cut"/></svg><span>Private label</span></a></li></ul></div>
+<div class="sc-group"><h2 class="vh">More</h2><ul class="sc-grid">
+<li><a href="/inside-the-mat/" aria-current="page"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-expand"/></svg><span>Inside the mat</span></a></li>
+<li><a href="/tools/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-test"/></svg><span>Tools</span></a></li>
+<li><a href="/data-room/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-document"/></svg><span>Data room</span></a></li>
+<li><a href="/ordering/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-trailer"/></svg><span>Ordering and shipping</span></a></li>
+<li><a href="/learn/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-check"/></svg><span>Learn</span></a></li>
+<li><a href="/our-story/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-person"/></svg><span>Our story</span></a></li>
+</ul></div>
+<div class="sc-end">
+<a class="btn btn--act btn--block" href="/quote/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-quote"/></svg>Request a quote</a>
+<div class="acts"><a class="btn btn--glass" href="tel:+17323905970"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-call"/></svg>732-390-5970</a><a class="btn btn--glass" href="mailto:info@supabsorb.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-email"/></svg>Email</a></div>
+<p class="t-small"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-reply-clock"/></svg> Sid and the team reply within one business day. Monday to Friday, 8:30 a.m. to 5 p.m. Eastern.</p>
+</div>
+</div>
+</nav>
+</details></div>
+</header><!--/sc:top-->
+
+
+<main id="main">
+
+<!-- Inside the mat · copy deck copy/inside-the-mat.md, second read and lead's rulings applied (top/core/barrier on BSM W-282; rain on W-281) -->
+<section class="hero im-hero" aria-labelledby="h1">
+<div class="hero__media"><img src="img/w282-bsm-oil-pour-999.webp" srcset="img/w282-bsm-oil-pour-800.webp 800w, img/w282-bsm-oil-pour-999.webp 999w" sizes="(min-width:1000px) 58vw, 100vw" width="999" height="999" alt="Oil poured onto a charcoal BSM mat pools where it lands and darkens the fibres under it" fetchpriority="high" style="--focus-x:40%;--focus-y:60%"></div>
+<div class="hero__shade"></div>
+<div class="wrap">
+<p class="eyebrow">Inside the mat</p>
+<h1 class="t-h1" id="h1">One drop. Follow it down.</h1>
+<div class="ask" data-ask>
+<p class="ask__q" id="ask-q">A drop of motor oil is falling toward a concrete floor with a mat on it. Where will it be in ten seconds?</p>
+<div class="ask__opts" role="group" aria-labelledby="ask-q">
+<button class="btn btn--glass" type="button" aria-pressed="false">On top of the mat</button>
+<button class="btn btn--glass" type="button" aria-pressed="false">Inside the mat</button>
+<button class="btn btn--glass" type="button" aria-pressed="false">On the concrete</button>
+<a class="btn btn--act ask__nojs" href="#itm">Let's see</a>
+</div>
+<p class="ask__then" aria-live="polite">Let's see.</p>
+</div>
+</div>
+</section>
+
+<section class="itm" data-itm data-itm-base="/v/immersive/" id="itm" data-bar-hide aria-labelledby="itm-title">
+  <div class="itm-stage">
+    <picture class="itm-poster">
+      <source media="(orientation: landscape)" srcset="/v/immersive/stills/poster-l.webp" width="1440" height="900">
+      <img src="/v/immersive/stills/poster-p.webp" width="780" height="1688" alt="" decoding="async">
+    </picture>
+    <canvas class="itm-canvas" aria-hidden="true"></canvas>
+    <div class="itm-vignette" aria-hidden="true"></div>
+    <div class="itm-labels" aria-hidden="true">
+      <div class="itm-label"><b>Top</b><span>dimpled, stitched</span></div>
+      <div class="itm-label"><b>Core</b><span>fibres that hold the spill</span></div>
+      <div class="itm-label"><b>Barrier</b><span><span class="nw">3-mil</span>, impermeable, non-skid</span></div>
+    </div>
+    <div class="itm-bar">
+      <h2 class="itm-title" id="itm-title">Inside the mat</h2>
+      <div class="itm-progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <button type="button" class="itm-ic" data-itm-pause aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="pa" d="M8 5v14M16 5v14"/><path class="pl" d="M8 5l11 7-11 7z"/></svg>
+        <span class="itm-sr">Pause the motion</span>
+      </button>
+      <button type="button" class="itm-chip" data-itm-motion hidden>Show stills</button>
+    </div>
+  </div>
+
+  <ol class="itm-steps">
+    <li class="itm-step" data-step="0">
+      <figure class="itm-still"><img src="/v/immersive/stills/sq-0.webp" width="900" height="900" loading="lazy" decoding="async" alt="A drop of dark oil just above the dark grey felt surface of a BSM barrier mat."></figure>
+      <article class="itm-card">
+        <p class="itm-k">1 of 8 · Landing</p>
+        <h3>It lands on the mat, and stays where it lands.</h3>
+        <!-- recTiNvuKIEjaWAA5 -->
+        <p>BSM barrier spill mat (<span class="nw">W-282</span>): needle-punched with zigzag stitching and a dimpled wicking pattern.</p>
+        <div class="itm-row"><button type="button" class="itm-btn" data-itm-replay>Drop again</button><button type="button" class="itm-btn itm-btn--go" data-itm-next>Next</button></div>
+      </article>
+    </li>
+    <li class="itm-step" data-step="1">
+      <figure class="itm-still"><img src="/v/immersive/stills/sq-1.webp" width="900" height="900" loading="lazy" decoding="async" alt="The surface seen as a tangle of single fibres. Where the drop landed, the fibres are dark and wet with oil."></figure>
+      <article class="itm-card">
+        <p class="itm-k">2 of 8 · Down among the fibres</p>
+        <h3>Zoom in a thousand times: the mat is a forest of fibres, punched together by needles.</h3>
+        <!-- recTiNvuKIEjaWAA5. "A thousand times" describes the drawing's zoom, not a measurement -->
+        <p>Needle-punched construction with zigzag stitching (BSM, <span class="nw">W-282</span>); grab and strip tensile 250 to 300 lbf, so it holds together under traffic.</p>
+        <div class="itm-row"><button type="button" class="itm-btn itm-btn--go" data-itm-next>Next</button></div>
+      </article>
+    </li>
+    <li class="itm-step" data-step="2">
+      <figure class="itm-still"><img src="/v/immersive/stills/sq-2.webp" width="900" height="900" loading="lazy" decoding="async" alt="The mat cut through. Under the top layer, the oil has spread through the grey core as a dark patch with an amber edge that stops at the black barrier sheet."></figure>
+      <article class="itm-card">
+        <p class="itm-k">3 of 8 · Wicking</p>
+        <h3>The dimples wick: the spill is drawn into the mat instead of sitting on it.</h3>
+        <!-- recTiNvuKIEjaWAA5; Products recHBMxoHxfsaPEbG Construction. No speed, no capillary figure -->
+        <p>BSM's dimpled wicking pattern. On our universal pads, fine-fibre outer layers sit on a meltblown centre, thermally bonded.</p>
+        <div class="itm-row"><button type="button" class="itm-btn" data-itm-replay>Drop again</button><button type="button" class="itm-btn itm-btn--go" data-itm-next>Next</button></div>
+      </article>
+    </li>
+    <li class="itm-step" data-step="3">
+      <figure class="itm-still"><img src="/v/immersive/stills/sq-3.webp" width="900" height="900" loading="lazy" decoding="async" alt="The three layers pulled apart: the top layer, the thick core holding the oil, and the solid barrier sheet underneath, clean."></figure>
+      <article class="itm-card">
+        <p class="itm-k">4 of 8 · Three layers, three jobs</p>
+        <h3>The top takes the boots, the core keeps the spill, the barrier keeps the floor clean.</h3>
+        <!-- recTiNvuKIEjaWAA5; recFEGeHLWSHpWGap; Current Specs for BSM 100 (drive-read-B l.38) -->
+        <ul class="itm-jobs">
+          <li><b>Top</b> dimpled, stitched.</li>
+          <li><b>Core</b> fibres that hold the spill.</li>
+          <li><b>Barrier</b> <span class="nw">3-mil</span>, impermeable, non-skid.</li>
+        </ul>
+        <div class="itm-row"><button type="button" class="itm-btn itm-btn--go" data-itm-next>Next</button></div>
+      </article>
+    </li>
+    <li class="itm-step" data-step="4">
+      <!-- Products recAymExHeVvF2nbh: BSM W-282 catches Oil and Universal. Facts recFEGeHLWSHpWGap (Holds): its impermeable barrier backing. -->
+      <figure class="itm-still itm-still--3">
+        <img src="/v/immersive/stills/sq-4-oil.webp" width="600" height="600" loading="lazy" decoding="async" alt="The mat cut through, holding oil: a dark amber patch in the core.">
+        <img src="/v/immersive/stills/sq-4-water.webp" width="600" height="600" loading="lazy" decoding="async" alt="The same mat holding water: a blue patch in the core.">
+        <img src="/v/immersive/stills/sq-4-coolant.webp" width="600" height="600" loading="lazy" decoding="async" alt="The same mat holding coolant: a yellow patch in the core.">
+      </figure>
+      <article class="itm-card">
+        <p class="itm-k">5 of 8 · Oil, water, chemical</p>
+        <h3>Not every mat wants every drop: pick the fibre for the spill.</h3>
+        <p>Switch the liquid and watch the core.</p>
+        <div class="itm-row itm-seg" role="group" aria-label="Liquid">
+          <button type="button" class="itm-opt" data-itm-liquid="oil" aria-pressed="true"><i class="itm-dot itm-dot--oil"></i>Oil</button>
+          <button type="button" class="itm-opt" data-itm-liquid="water" aria-pressed="false"><i class="itm-dot itm-dot--water"></i>Water</button>
+          <button type="button" class="itm-opt" data-itm-liquid="coolant" aria-pressed="false"><i class="itm-dot itm-dot--coolant"></i>Coolant</button>
+        </div>
+        <div class="itm-row"><button type="button" class="itm-btn itm-btn--go" data-itm-next>Next</button></div>
+      </article>
+    </li>
+    <li class="itm-step" data-step="5">
+      <!-- Facts recHGKUgOgaoWxwnJ (Holds): outdoor and track mat W-281, a meltblown centre that holds oil while rainwater evaporates. -->
+      <figure class="itm-still"><img src="/v/immersive/stills/sq-5.webp" width="900" height="900" loading="lazy" decoding="async" alt="The outdoor track mat, cut through: a black top layer wet with rain over a white centre. Vapour rises from the top while the oil stays in the centre."></figure>
+      <article class="itm-card">
+        <p class="itm-k">6 of 8 · Rain comes and goes. The oil stays.</p>
+        <h3>The rain evaporates; the oil stays locked in the mat, so the mat stays in use.</h3>
+        <!-- recHGKUgOgaoWxwnJ; W-281 catalog 1cjeU8k (drive-read-A l.112). Never "rain passes through" -->
+        <p>Outdoor and track mat (<span class="nw">W-281</span>): a UV-resistant needle-punched top, a meltblown centre that holds oil while rainwater evaporates, and an impermeable bottom that stops liquids leaching into the ground.</p>
+        <div class="itm-row"><button type="button" class="itm-btn" data-itm-replay>Rain again</button><button type="button" class="itm-btn itm-btn--go" data-itm-next>Next</button></div>
+      </article>
+    </li>
+    <li class="itm-step" data-step="6">
+      <figure class="itm-still"><img src="/v/immersive/stills/sq-6.webp" width="900" height="900" loading="lazy" decoding="async" alt="A block of bare concrete. The same drop has spread into a wide, ragged pool and stained the concrete below its surface."></figure>
+      <article class="itm-card">
+        <p class="itm-k">7 of 8 · The same drop, no mat</p>
+        <h3>Now the same drop on bare concrete: nothing holds it, so it goes wherever the floor and the next boot send it.</h3>
+        <!-- supabsorb-tech Warehouse figures; plants.md R3 (verified source) -->
+        <p>Falls on the same level cost US employers $10.5 billion a year (Liberty Mutual 2025 Workplace Safety Index, 2022 data).</p>
+        <div class="itm-row"><button type="button" class="itm-btn" data-itm-replay>Drop again</button><button type="button" class="itm-btn itm-btn--go" data-itm-next>Next</button></div>
+      </article>
+    </li>
+    <li class="itm-step" data-step="7">
+      <figure class="itm-still"><img src="/v/immersive/stills/sq-7.webp" width="900" height="900" loading="lazy" decoding="async" alt="The mat with its three layers apart, holding the spill in the core."></figure>
+      <article class="itm-card">
+        <p class="itm-k">8 of 8 · Your turn</p>
+        <h3>Your turn</h3>
+        <p class="itm-live-only">Pick a liquid and a floor. Drag sideways to turn the sample.</p>
+        <div class="itm-row itm-seg" role="group" aria-label="Liquid">
+          <button type="button" class="itm-opt" data-itm-liquid="oil" aria-pressed="true"><i class="itm-dot itm-dot--oil"></i>Oil</button>
+          <button type="button" class="itm-opt" data-itm-liquid="water" aria-pressed="false"><i class="itm-dot itm-dot--water"></i>Water</button>
+          <button type="button" class="itm-opt" data-itm-liquid="coolant" aria-pressed="false"><i class="itm-dot itm-dot--coolant"></i>Coolant</button>
+        </div>
+        <div class="itm-row itm-seg" role="group" aria-label="Floor">
+          <button type="button" class="itm-opt" data-itm-surface="mat" aria-pressed="true">Mat</button>
+          <button type="button" class="itm-opt" data-itm-surface="concrete" aria-pressed="false">Bare concrete</button>
+          <button type="button" class="itm-opt" data-itm-explode aria-pressed="false">Layers apart</button>
+        </div>
+        <div class="itm-row">
+          <button type="button" class="itm-btn itm-ic2" data-itm-turn="-0.45"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg><span class="itm-sr">Turn left</span></button>
+          <button type="button" class="itm-btn itm-ic2" data-itm-turn="0.45"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10 6l6 6-6 6"/></svg><span class="itm-sr">Turn right</span></button>
+          <button type="button" class="itm-btn itm-btn--go" data-itm-replay>Drop again</button>
+        </div>
+      </article>
+    </li>
+  </ol>
+  <p class="itm-note">A drawing of the mechanism, not a measurement. The layers are drawn thicker than they are.</p>
+</section>
+
+<section class="chap field field--deep field--sheet" aria-labelledby="h-hold">
+<div class="wrap chap__grid">
+<div>
+<p class="chap__k"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-oil"/></svg>How much it holds</p>
+<h2 class="t-h2" id="h-hold">Every gram of this mat holds about eight grams of oil.</h2>
+<!-- recFEGeHLWSHpWGap; Products recAymExHeVvF2nbh "8.0 gL/gS"; Current Specs for BSM 100 (drive-read-B l.41, 44): ASTM F726, medium-viscosity oil -->
+<p class="proof">Absorbency factor 8.0 grams of liquid per gram of mat by the ASTM F726 protocol (tested with medium-viscosity oil): 25 gal per 36 in × 100 ft roll.</p>
+</div>
+<div class="hold" data-hold role="img" aria-label="One gram of mat on one side and eight grams of oil going into it; a 36 inch roll labelled 25 gallons.">
+<div class="hold__stage">
+<svg viewBox="0 0 360 260" aria-hidden="true" focusable="false">
+<defs><linearGradient id="hm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5A5E62"/><stop offset="1" stop-color="#2A2D30"/></linearGradient>
+<linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F2124"/><stop offset="1" stop-color="#0E0F10"/></linearGradient></defs>
+<ellipse cx="180" cy="238" rx="150" ry="14" fill="#000" opacity=".25"/>
+<path d="M70 170 L180 130 L290 170 L180 210 Z" fill="url(#hm)"/>
+<path d="M70 170 L180 210 L180 232 L70 192 Z" fill="url(#hs)"/><path d="M290 170 L180 210 L180 232 L290 192 Z" fill="#17191B"/>
+<g fill="#7A7E82" opacity=".55"><circle cx="130" cy="166" r="2"/><circle cx="160" cy="176" r="2"/><circle cx="190" cy="160" r="2"/><circle cx="220" cy="172" r="2"/><circle cx="150" cy="150" r="2"/><circle cx="205" cy="186" r="2"/><circle cx="240" cy="160" r="2"/><circle cx="118" cy="180" r="2"/></g>
+<text x="180" y="256" text-anchor="middle" font-family="Barlow SC, Arial Narrow, sans-serif" font-weight="600" font-size="15" fill="#DDEEE4">1 g of mat</text>
+</svg>
+<div class="hold__stain" data-p="stain" style="position:absolute;left:30%;top:52%;width:40%;aspect-ratio:2.4;border-radius:50%;background:radial-gradient(closest-side,rgba(10,6,3,.92),rgba(30,18,8,.6) 60%,rgba(30,18,8,0))"></div>
+<i class="hold__drop" data-p="d" style="--x:30;--y:6"></i><i class="hold__drop" data-p="d" style="--x:41;--y:2"></i><i class="hold__drop" data-p="d" style="--x:52;--y:5"></i><i class="hold__drop" data-p="d" style="--x:63;--y:1"></i><i class="hold__drop" data-p="d" style="--x:35;--y:20"></i><i class="hold__drop" data-p="d" style="--x:46;--y:16"></i><i class="hold__drop" data-p="d" style="--x:57;--y:19"></i><i class="hold__drop" data-p="d" style="--x:68;--y:15"></i>
+</div>
+<p class="hold__fig"><b class="t-num"><span data-count="8.0">8.0</span></b><small>g of oil held</small></p>
+<p class="hold__legend"><span>per gram of mat · ASTM F726</span></p>
+<div class="roll"><svg viewBox="0 0 110 150" aria-hidden="true" focusable="false"><ellipse cx="38" cy="22" rx="30" ry="10" fill="#8A8E92"/><path d="M8 22v110a30 10 0 0 0 60 0V22" fill="#3A3D40"/><ellipse cx="38" cy="22" rx="30" ry="10" fill="#5A5E62"/><ellipse cx="38" cy="22" rx="8" ry="3" fill="#1A1C1E"/><rect x="18" y="62" width="40" height="26" rx="4" fill="#ECE6DA"/><text x="38" y="80" text-anchor="middle" font-family="Barlow SC, Arial Narrow, sans-serif" font-weight="600" font-size="14" fill="#1F1C18">25 gal</text>
+<g fill="#B0D4BC"><circle cx="92" cy="40" r="8"/><path d="M80 52h24l-2 46h-4l-2 44h-8l-2-44h-4z"/></g></svg>
+<div><b>25 gal</b><span>per 36 in × 100 ft roll, beside a person for scale</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="chap shot reveal" aria-labelledby="h-bar" style="--fx:55%;--fy:60%">
+<img src="img/w282-bsm-backing-forklift-890.webp" width="890" height="710" alt="A hand lifts the black barrier backing of a grey BSM mat beside a forklift wheel on a warehouse floor" loading="lazy">
+<div class="wrap"><div class="glass">
+<p class="chap__k"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-shop-floor"/></svg>The barrier on a shop floor</p>
+<h2 class="t-h2" id="h-bar">On concrete, a <span class="nw">3-mil</span> barrier stands between what the mat holds and your floor.</h2>
+<!-- recFEGeHLWSHpWGap; BSM catalog "prevents liquids from seeping through" (drive-read-A l.85) -->
+<p class="proof"><b>BSM (<span class="nw">W-282</span>):</b> absorbent top over a <span class="nw">3-mil</span> impermeable non-skid barrier backing; for heavy foot, forklift and vehicle traffic.</p>
+<div class="inset"><img src="img/w282-bsm-corner-backing-800.webp" width="800" height="800" alt="A BSM corner folded over to show its black barrier backing" loading="lazy"><span>The corner folded back: charcoal top, black barrier underneath.</span></div>
+</div></div>
+</section>
+
+<section class="chap field field--sheet" aria-labelledby="h-pads">
+<div class="wrap">
+<div class="sec-head"><p class="chap__k"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-universal"/></svg>Oil, water, chemical: three drops, three mats</p><h2 class="t-h2" id="h-pads">Not every mat wants every drop: pick the fibre for the spill.</h2></div>
+<div class="pads">
+<article class="pad pad--oil reveal"><!-- recobSxWhL3axgWnM --><div class="pad__well"><i class="pad__drop" aria-hidden="true"></i><img src="img/w445-oil-only-pads-300.webp" width="300" height="300" alt="A stack of white oil-only pads" loading="lazy"></div>
+<div class="pad__body"><span class="chip chip--liq l-oil">Oil on water</span><h3>Oil on water → oil-only pad (<span class="nw">W-445</span>).</h3><p>It takes the oil, pushes the water away, and floats even when full.</p></div></article>
+<article class="pad pad--mix reveal"><!-- W-393 catalog 1kuXjKqHdoJs0OkdNxQiZYH8NBo5jb6rn; recU50c0Fdy33Nwit --><div class="pad__well"><i class="pad__drop" aria-hidden="true"></i><img src="img/w393-universal-pads-600.webp" width="300" height="300" alt="A pile of grey universal meltblown pads" loading="lazy"></div>
+<div class="pad__body"><span class="chip chip--liq l-water">Oil and water</span><h3>Oil and water together → universal pad (<span class="nw">W-393</span>).</h3><p>It takes oils, coolants, solvents and water alike.</p></div></article>
+<article class="pad pad--chem reveal"><!-- recho6Fs3dXrfxhpv --><div class="pad__well"><i class="pad__drop" aria-hidden="true"></i><img src="img/w446-hazmat-pads-300.webp" width="300" height="300" alt="A stack of yellow hazmat pads" loading="lazy"></div>
+<div class="pad__body"><span class="chip chip--liq l-chem">A chemical</span><h3>A chemical you can't name → hazmat pad (<span class="nw">W-446</span>).</h3><p>Cautionary yellow, for aggressive chemicals and unknown liquids; it takes on the properties of what it absorbs, so handle it with care.</p></div></article>
+</div>
+<p class="acts" style="margin-top:1.6rem"><a class="btn btn--solid" href="/spill-finder/"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-universal"/></svg>Which one is yours? Spill Finder</a></p>
+</div>
+</section>
+
+<section class="chap field field--wash field--sheet" aria-labelledby="h-rain">
+<div class="wrap chap__grid">
+<div>
+<p class="chap__k"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-outdoor"/></svg>Rain comes and goes. The oil stays.</p>
+<h2 class="t-h2" id="h-rain">The rain evaporates; the oil stays locked in the mat, so the mat stays in use.</h2>
+<!-- recHGKUgOgaoWxwnJ; W-281 catalog 1cjeU8k-20q8moT5mqybNAn62Dkj2-67I (drive-read-A l.112). Never "rain passes through" (recObMq35ng2XcHaf) -->
+<p class="proof"><b>Outdoor and track mat (<span class="nw">W-281</span>):</b> the meltblown centre holds oil while rainwater evaporates; 39 gal per 58 in × 80 ft roll, sized to sit between the rails.</p>
+<ul class="layers3">
+<li><i style="background:#26292C"></i><span><b>Top · UV-resistant</b><span>needle-punched</span></span></li>
+<li><i style="background:#F4F2EC"></i><span><b>Centre · meltblown, holds the oil</b><span>rainwater evaporates from it</span></span></li>
+<li><i style="background:#0E0F10"></i><span><b>Bottom · impermeable</b><span>stops liquids leaching into the ground</span></span></li>
+</ul>
+<div class="duo">
+<figure><img src="img/w281-track-mat-fold-800.webp" width="800" height="787" alt="A track mat corner folded to show its white perforated underside below the dark top" loading="lazy"><figcaption>The fold: dark top, white below</figcaption></figure>
+<figure><img src="img/w281-oil-pour-800.webp" width="800" height="800" alt="Black oil poured onto the dark top of the track mat sits in a pool" loading="lazy"><figcaption>Oil on the track mat</figcaption></figure>
+</div>
+</div>
+<div class="rainwrap">
+<div class="mg rain rn" data-mg="rain" data-play="ask" role="group" aria-label="An outdoor track mat after rain. The rain evaporates out of the mat. The oil stays held in it.">
+<div class="mg__stage"><svg class="rn__art" viewBox="0 0 360 270" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="rnm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E8C4C"/><stop offset="1" stop-color="#13602D"/></linearGradient>
+<linearGradient id="rnr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6C6F72"/><stop offset=".5" stop-color="#D7DADC"/><stop offset="1" stop-color="#7C7F82"/></linearGradient>
+<filter id="rng" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="9"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.600 1"/></filter>
+<clipPath id="rnc"><path d="M139 150H221L288 262H72z"/></clipPath></defs>
+<path d="M0 119c40-16 80-6 120-12s70-18 120-10 80 4 120 14v8H0z" fill="#7FA795" opacity=".55"/>
+<path d="M0 119c50-8 110-4 170-9s120-2 190 9z" fill="#5E8C76" opacity=".5"/>
+<ellipse cx="196" cy="156" rx="1.3" ry="0.7" fill="#7A705D" opacity=".75"/><ellipse cx="171" cy="256" rx="3.6" ry="1.8" fill="#8E836E" opacity=".75"/><ellipse cx="327" cy="210" rx="2.6" ry="1.3" fill="#D2C8B2" opacity=".75"/><ellipse cx="84" cy="159" rx="1.4" ry="0.7" fill="#D2C8B2" opacity=".75"/><ellipse cx="198" cy="201" rx="2.3" ry="1.2" fill="#D2C8B2" opacity=".75"/><ellipse cx="54" cy="215" rx="2.7" ry="1.3" fill="#B9AE96" opacity=".75"/><ellipse cx="188" cy="249" rx="3.4" ry="1.7" fill="#8E836E" opacity=".75"/><ellipse cx="23" cy="220" rx="2.8" ry="1.4" fill="#8E836E" opacity=".75"/><ellipse cx="11" cy="165" rx="1.6" ry="0.8" fill="#7A705D" opacity=".75"/><ellipse cx="259" cy="190" rx="2.1" ry="1.1" fill="#D2C8B2" opacity=".75"/><ellipse cx="332" cy="226" rx="2.9" ry="1.5" fill="#D2C8B2" opacity=".75"/><ellipse cx="208" cy="228" rx="3.0" ry="1.5" fill="#B9AE96" opacity=".75"/><ellipse cx="35" cy="250" rx="3.5" ry="1.7" fill="#B9AE96" opacity=".75"/><ellipse cx="93" cy="194" rx="2.2" ry="1.1" fill="#D2C8B2" opacity=".75"/><ellipse cx="308" cy="236" rx="3.1" ry="1.6" fill="#D2C8B2" opacity=".75"/><ellipse cx="139" cy="196" rx="2.2" ry="1.1" fill="#7A705D" opacity=".75"/><ellipse cx="147" cy="200" rx="2.3" ry="1.2" fill="#B9AE96" opacity=".75"/><ellipse cx="246" cy="254" rx="3.5" ry="1.8" fill="#8E836E" opacity=".75"/><ellipse cx="357" cy="247" rx="3.4" ry="1.7" fill="#B9AE96" opacity=".75"/><ellipse cx="118" cy="224" rx="2.9" ry="1.4" fill="#8E836E" opacity=".75"/><ellipse cx="76" cy="226" rx="2.9" ry="1.5" fill="#7A705D" opacity=".75"/><ellipse cx="23" cy="163" rx="1.5" ry="0.7" fill="#D2C8B2" opacity=".75"/><ellipse cx="288" cy="134" rx="0.8" ry="0.4" fill="#D2C8B2" opacity=".75"/><ellipse cx="7" cy="253" rx="3.5" ry="1.8" fill="#D2C8B2" opacity=".75"/><ellipse cx="314" cy="234" rx="3.1" ry="1.5" fill="#8E836E" opacity=".75"/><ellipse cx="274" cy="210" rx="2.6" ry="1.3" fill="#D2C8B2" opacity=".75"/><ellipse cx="119" cy="227" rx="2.9" ry="1.5" fill="#7A705D" opacity=".75"/><ellipse cx="359" cy="195" rx="2.2" ry="1.1" fill="#7A705D" opacity=".75"/><ellipse cx="39" cy="122" rx="0.6" ry="0.3" fill="#8E836E" opacity=".75"/><ellipse cx="350" cy="260" rx="3.7" ry="1.8" fill="#7A705D" opacity=".75"/><ellipse cx="56" cy="211" rx="2.6" ry="1.3" fill="#8E836E" opacity=".75"/><ellipse cx="122" cy="265" rx="3.8" ry="1.9" fill="#7A705D" opacity=".75"/><ellipse cx="323" cy="262" rx="3.7" ry="1.9" fill="#D2C8B2" opacity=".75"/><ellipse cx="313" cy="176" rx="1.8" ry="0.9" fill="#D2C8B2" opacity=".75"/><ellipse cx="214" cy="216" rx="2.7" ry="1.3" fill="#8E836E" opacity=".75"/><ellipse cx="339" cy="212" rx="2.6" ry="1.3" fill="#7A705D" opacity=".75"/><ellipse cx="259" cy="184" rx="2.0" ry="1.0" fill="#B9AE96" opacity=".75"/><ellipse cx="157" cy="259" rx="3.7" ry="1.8" fill="#7A705D" opacity=".75"/><ellipse cx="197" cy="198" rx="2.3" ry="1.1" fill="#8E836E" opacity=".75"/><ellipse cx="355" cy="237" rx="3.2" ry="1.6" fill="#7A705D" opacity=".75"/><ellipse cx="222" cy="124" rx="0.6" ry="0.3" fill="#B9AE96" opacity=".75"/><ellipse cx="226" cy="130" rx="0.8" ry="0.4" fill="#D2C8B2" opacity=".75"/><ellipse cx="330" cy="173" rx="1.7" ry="0.9" fill="#7A705D" opacity=".75"/><ellipse cx="8" cy="229" rx="3.0" ry="1.5" fill="#8E836E" opacity=".75"/><ellipse cx="8" cy="261" rx="3.7" ry="1.9" fill="#7A705D" opacity=".75"/><ellipse cx="164" cy="158" rx="1.4" ry="0.7" fill="#7A705D" opacity=".75"/><ellipse cx="67" cy="147" rx="1.1" ry="0.6" fill="#7A705D" opacity=".75"/><ellipse cx="95" cy="245" rx="3.3" ry="1.7" fill="#D2C8B2" opacity=".75"/><ellipse cx="293" cy="136" rx="0.9" ry="0.5" fill="#B9AE96" opacity=".75"/><ellipse cx="80" cy="167" rx="1.6" ry="0.8" fill="#7A705D" opacity=".75"/><ellipse cx="67" cy="156" rx="1.3" ry="0.7" fill="#D2C8B2" opacity=".75"/><ellipse cx="35" cy="216" rx="2.7" ry="1.4" fill="#7A705D" opacity=".75"/><ellipse cx="243" cy="261" rx="3.7" ry="1.8" fill="#B9AE96" opacity=".75"/><ellipse cx="308" cy="185" rx="2.0" ry="1.0" fill="#B9AE96" opacity=".75"/><ellipse cx="267" cy="133" rx="0.8" ry="0.4" fill="#B9AE96" opacity=".75"/><ellipse cx="162" cy="251" rx="3.5" ry="1.7" fill="#B9AE96" opacity=".75"/><ellipse cx="12" cy="237" rx="3.2" ry="1.6" fill="#B9AE96" opacity=".75"/><ellipse cx="301" cy="167" rx="1.6" ry="0.8" fill="#B9AE96" opacity=".75"/><ellipse cx="122" cy="248" rx="3.4" ry="1.7" fill="#8E836E" opacity=".75"/><ellipse cx="124" cy="240" rx="3.2" ry="1.6" fill="#B9AE96" opacity=".75"/><ellipse cx="187" cy="183" rx="1.9" ry="1.0" fill="#7A705D" opacity=".75"/><ellipse cx="228" cy="189" rx="2.1" ry="1.0" fill="#7A705D" opacity=".75"/><ellipse cx="147" cy="183" rx="1.9" ry="1.0" fill="#D2C8B2" opacity=".75"/><ellipse cx="2" cy="144" rx="1.1" ry="0.5" fill="#D2C8B2" opacity=".75"/><ellipse cx="355" cy="203" rx="2.4" ry="1.2" fill="#B9AE96" opacity=".75"/><ellipse cx="164" cy="126" rx="0.7" ry="0.3" fill="#7A705D" opacity=".75"/><ellipse cx="320" cy="201" rx="2.4" ry="1.2" fill="#8E836E" opacity=".75"/><ellipse cx="350" cy="247" rx="3.4" ry="1.7" fill="#8E836E" opacity=".75"/><ellipse cx="16" cy="240" rx="3.2" ry="1.6" fill="#B9AE96" opacity=".75"/><ellipse cx="324" cy="253" rx="3.5" ry="1.8" fill="#8E836E" opacity=".75"/><ellipse cx="268" cy="123" rx="0.6" ry="0.3" fill="#B9AE96" opacity=".75"/><ellipse cx="86" cy="195" rx="2.2" ry="1.1" fill="#8E836E" opacity=".75"/><ellipse cx="149" cy="198" rx="2.3" ry="1.1" fill="#8E836E" opacity=".75"/><ellipse cx="91" cy="171" rx="1.7" ry="0.8" fill="#D2C8B2" opacity=".75"/><ellipse cx="22" cy="240" rx="3.2" ry="1.6" fill="#B9AE96" opacity=".75"/><ellipse cx="192" cy="150" rx="1.2" ry="0.6" fill="#8E836E" opacity=".75"/><ellipse cx="285" cy="146" rx="1.1" ry="0.6" fill="#B9AE96" opacity=".75"/><ellipse cx="3" cy="242" rx="3.3" ry="1.6" fill="#D2C8B2" opacity=".75"/><ellipse cx="98" cy="128" rx="0.7" ry="0.4" fill="#7A705D" opacity=".75"/><ellipse cx="187" cy="212" rx="2.6" ry="1.3" fill="#8E836E" opacity=".75"/><ellipse cx="280" cy="191" rx="2.1" ry="1.1" fill="#8E836E" opacity=".75"/><ellipse cx="279" cy="247" rx="3.4" ry="1.7" fill="#8E836E" opacity=".75"/><ellipse cx="25" cy="139" rx="1.0" ry="0.5" fill="#8E836E" opacity=".75"/><ellipse cx="31" cy="247" rx="3.4" ry="1.7" fill="#D2C8B2" opacity=".75"/><ellipse cx="113" cy="167" rx="1.6" ry="0.8" fill="#7A705D" opacity=".75"/><ellipse cx="140" cy="178" rx="1.8" ry="0.9" fill="#7A705D" opacity=".75"/><ellipse cx="69" cy="174" rx="1.7" ry="0.9" fill="#7A705D" opacity=".75"/><ellipse cx="46" cy="184" rx="2.0" ry="1.0" fill="#8E836E" opacity=".75"/><ellipse cx="137" cy="226" rx="2.9" ry="1.5" fill="#8E836E" opacity=".75"/><ellipse cx="15" cy="204" rx="2.4" ry="1.2" fill="#D2C8B2" opacity=".75"/><ellipse cx="282" cy="210" rx="2.6" ry="1.3" fill="#D2C8B2" opacity=".75"/><ellipse cx="16" cy="215" rx="2.7" ry="1.3" fill="#D2C8B2" opacity=".75"/><ellipse cx="226" cy="129" rx="0.7" ry="0.4" fill="#7A705D" opacity=".75"/><ellipse cx="250" cy="183" rx="1.9" ry="1.0" fill="#D2C8B2" opacity=".75"/><ellipse cx="79" cy="124" rx="0.6" ry="0.3" fill="#7A705D" opacity=".75"/><ellipse cx="26" cy="223" rx="2.9" ry="1.4" fill="#D2C8B2" opacity=".75"/><ellipse cx="47" cy="154" rx="1.3" ry="0.6" fill="#8E836E" opacity=".75"/><ellipse cx="135" cy="259" rx="3.7" ry="1.8" fill="#7A705D" opacity=".75"/><ellipse cx="249" cy="139" rx="1.0" ry="0.5" fill="#D2C8B2" opacity=".75"/><ellipse cx="264" cy="219" rx="2.8" ry="1.4" fill="#8E836E" opacity=".75"/><ellipse cx="258" cy="240" rx="3.2" ry="1.6" fill="#D2C8B2" opacity=".75"/><ellipse cx="279" cy="142" rx="1.0" ry="0.5" fill="#8E836E" opacity=".75"/><ellipse cx="203" cy="198" rx="2.3" ry="1.2" fill="#D2C8B2" opacity=".75"/><ellipse cx="8" cy="147" rx="1.1" ry="0.6" fill="#8E836E" opacity=".75"/><ellipse cx="41" cy="125" rx="0.6" ry="0.3" fill="#D2C8B2" opacity=".75"/><ellipse cx="343" cy="244" rx="3.3" ry="1.7" fill="#7A705D" opacity=".75"/><ellipse cx="13" cy="238" rx="3.2" ry="1.6" fill="#B9AE96" opacity=".75"/><ellipse cx="270" cy="137" rx="0.9" ry="0.5" fill="#8E836E" opacity=".75"/><ellipse cx="313" cy="202" rx="2.4" ry="1.2" fill="#B9AE96" opacity=".75"/><ellipse cx="87" cy="243" rx="3.3" ry="1.6" fill="#B9AE96" opacity=".75"/><ellipse cx="163" cy="216" rx="2.7" ry="1.3" fill="#D2C8B2" opacity=".75"/><ellipse cx="216" cy="158" rx="1.4" ry="0.7" fill="#7A705D" opacity=".75"/><ellipse cx="348" cy="203" rx="2.4" ry="1.2" fill="#D2C8B2" opacity=".75"/><ellipse cx="350" cy="195" rx="2.2" ry="1.1" fill="#D2C8B2" opacity=".75"/><ellipse cx="348" cy="245" rx="3.3" ry="1.7" fill="#D2C8B2" opacity=".75"/><ellipse cx="272" cy="223" rx="2.8" ry="1.4" fill="#D2C8B2" opacity=".75"/><ellipse cx="144" cy="144" rx="1.1" ry="0.5" fill="#B9AE96" opacity=".75"/><ellipse cx="179" cy="145" rx="1.1" ry="0.5" fill="#D2C8B2" opacity=".75"/><ellipse cx="186" cy="256" rx="3.6" ry="1.8" fill="#D2C8B2" opacity=".75"/><ellipse cx="309" cy="207" rx="2.5" ry="1.2" fill="#B9AE96" opacity=".75"/><ellipse cx="72" cy="160" rx="1.4" ry="0.7" fill="#7A705D" opacity=".75"/><ellipse cx="307" cy="258" rx="3.6" ry="1.8" fill="#7A705D" opacity=".75"/><ellipse cx="308" cy="220" rx="2.8" ry="1.4" fill="#7A705D" opacity=".75"/><ellipse cx="111" cy="252" rx="3.5" ry="1.7" fill="#7A705D" opacity=".75"/><ellipse cx="138" cy="191" rx="2.1" ry="1.1" fill="#B9AE96" opacity=".75"/><ellipse cx="86" cy="205" rx="2.4" ry="1.2" fill="#D2C8B2" opacity=".75"/><ellipse cx="52" cy="235" rx="3.1" ry="1.6" fill="#D2C8B2" opacity=".75"/><ellipse cx="74" cy="224" rx="2.9" ry="1.4" fill="#8E836E" opacity=".75"/><ellipse cx="259" cy="192" rx="2.1" ry="1.1" fill="#D2C8B2" opacity=".75"/><ellipse cx="317" cy="236" rx="3.1" ry="1.6" fill="#8E836E" opacity=".75"/><ellipse cx="83" cy="190" rx="2.1" ry="1.1" fill="#B9AE96" opacity=".75"/><ellipse cx="280" cy="216" rx="2.7" ry="1.4" fill="#8E836E" opacity=".75"/><ellipse cx="307" cy="262" rx="3.7" ry="1.9" fill="#B9AE96" opacity=".75"/><ellipse cx="279" cy="252" rx="3.5" ry="1.8" fill="#B9AE96" opacity=".75"/><ellipse cx="254" cy="149" rx="1.2" ry="0.6" fill="#8E836E" opacity=".75"/><ellipse cx="92" cy="253" rx="3.5" ry="1.8" fill="#8E836E" opacity=".75"/><ellipse cx="152" cy="167" rx="1.6" ry="0.8" fill="#8E836E" opacity=".75"/><ellipse cx="95" cy="138" rx="0.9" ry="0.5" fill="#7A705D" opacity=".75"/><ellipse cx="163" cy="126" rx="0.7" ry="0.3" fill="#7A705D" opacity=".75"/><ellipse cx="121" cy="122" rx="0.6" ry="0.3" fill="#D2C8B2" opacity=".75"/><ellipse cx="28" cy="177" rx="1.8" ry="0.9" fill="#D2C8B2" opacity=".75"/><ellipse cx="196" cy="178" rx="1.8" ry="0.9" fill="#8E836E" opacity=".75"/><ellipse cx="27" cy="251" rx="3.5" ry="1.7" fill="#D2C8B2" opacity=".75"/><ellipse cx="319" cy="138" rx="0.9" ry="0.5" fill="#7A705D" opacity=".75"/><ellipse cx="339" cy="135" rx="0.9" ry="0.4" fill="#7A705D" opacity=".75"/><ellipse cx="133" cy="221" rx="2.8" ry="1.4" fill="#D2C8B2" opacity=".75"/><ellipse cx="243" cy="164" rx="1.5" ry="0.8" fill="#7A705D" opacity=".75"/><ellipse cx="340" cy="137" rx="0.9" ry="0.5" fill="#7A705D" opacity=".75"/><ellipse cx="193" cy="220" rx="2.8" ry="1.4" fill="#8E836E" opacity=".75"/><ellipse cx="183" cy="219" rx="2.8" ry="1.4" fill="#8E836E" opacity=".75"/><rect x="143.6" y="124.0" width="72.8" height="2.3" rx="0.3" fill="#6E5236"/><rect x="143.6" y="124.0" width="72.8" height="0.7" fill="#A07C54"/><rect x="138.7" y="131.0" width="82.6" height="2.6" rx="0.4" fill="#6E5236"/><rect x="138.7" y="131.0" width="82.6" height="0.7" fill="#A07C54"/><rect x="131.7" y="141.0" width="96.6" height="3.0" rx="0.5" fill="#6E5236"/><rect x="131.7" y="141.0" width="96.6" height="0.8" fill="#A07C54"/><rect x="121.8" y="155.0" width="116.3" height="3.5" rx="0.6" fill="#6E5236"/><rect x="121.8" y="155.0" width="116.3" height="0.9" fill="#A07C54"/><rect x="108.5" y="174.0" width="143.0" height="4.3" rx="0.8" fill="#6E5236"/><rect x="108.5" y="174.0" width="143.0" height="1.1" fill="#A07C54"/><rect x="89.6" y="201.0" width="180.9" height="5.3" rx="1.1" fill="#6E5236"/><rect x="89.6" y="201.0" width="180.9" height="1.3" fill="#A07C54"/><rect x="62.2" y="240.0" width="235.6" height="6.9" rx="1.5" fill="#6E5236"/><rect x="62.2" y="240.0" width="235.6" height="1.6" fill="#A07C54"/>
+<path d="M146 119h5L66 270H50z" fill="url(#rnr)"/><path d="M209 119h5L310 270H294z" fill="url(#rnr)"/>
+<path d="M139 150H221L288 262H72z" fill="#000" opacity=".28" transform="translate(0 4)"/>
+<path d="M139 150H221L288 262H72z" fill="url(#rnm)" stroke="url(#rnm)" stroke-width="5" stroke-linejoin="round"/>
+<g clip-path="url(#rnc)"><rect x="60" y="145" width="240" height="125" filter="url(#rng)" opacity=".35"/></g>
+<path d="M139 150H221" stroke="#BFE9CC" stroke-opacity=".55" stroke-width="1"/></svg><i class="rn__warm"></i><i class="rn__sun" data-p="sun" style="--x:258;--y:8;--w:86"></i><div data-p="oil" style="--x:138;--y:182;--w:72;position:absolute"><svg viewBox="0 0 72 34" aria-hidden="true"><defs><radialGradient id="rno" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0C0703"/><stop offset=".72" stop-color="#140C05" stop-opacity=".95"/><stop offset="1" stop-color="#140C05" stop-opacity="0"/></radialGradient></defs>
+<path d="M36 2c16-2 32 5 33 15s-14 16-30 15C22 33 3 28 3 17S20 4 36 2z" fill="url(#rno)"/><path d="M18 13c7-5 20-6 30-4" stroke="#C08A3A" stroke-opacity=".5" stroke-width="1.500" stroke-linecap="round" fill="none"/></svg></div><i class="rn__halo" data-p="halo" style="--x:174;--y:199;--w:92"></i><i class="rn__ghost" data-p="g" style="--x:150;--y:162;--w:12"></i><i class="rn__ghost" data-p="g" style="--x:204;--y:170;--w:13"></i><i class="rn__ghost" data-p="g" style="--x:130;--y:182;--w:14"></i><i class="rn__ghost" data-p="g" style="--x:226;--y:196;--w:15"></i><i class="rn__ghost" data-p="g" style="--x:114;--y:208;--w:16"></i><i class="rn__ghost" data-p="g" style="--x:238;--y:224;--w:18"></i><i class="rn__ghost" data-p="g" style="--x:134;--y:234;--w:18"></i><i class="rn__ghost" data-p="g" style="--x:196;--y:244;--w:20"></i><i class="rn__ghost" data-p="g" style="--x:98;--y:247;--w:19"></i><i class="rn__wisp" data-p="w" style="--x:150;--y:162;--w:12"></i><i class="rn__bead" data-p="b" style="--x:150;--y:162;--w:13"></i><i class="rn__wisp" data-p="w" style="--x:204;--y:170;--w:13"></i><i class="rn__bead" data-p="b" style="--x:204;--y:170;--w:14"></i><i class="rn__wisp" data-p="w" style="--x:130;--y:182;--w:14"></i><i class="rn__bead" data-p="b" style="--x:130;--y:182;--w:15"></i><i class="rn__wisp" data-p="w" style="--x:226;--y:196;--w:16"></i><i class="rn__bead" data-p="b" style="--x:226;--y:196;--w:16"></i><i class="rn__wisp" data-p="w" style="--x:114;--y:208;--w:17"></i><i class="rn__bead" data-p="b" style="--x:114;--y:208;--w:17"></i><i class="rn__wisp" data-p="w" style="--x:238;--y:224;--w:20"></i><i class="rn__bead" data-p="b" style="--x:238;--y:224;--w:19"></i><i class="rn__wisp" data-p="w" style="--x:134;--y:234;--w:20"></i><i class="rn__bead" data-p="b" style="--x:134;--y:234;--w:19"></i><i class="rn__wisp" data-p="w" style="--x:196;--y:244;--w:22"></i><i class="rn__bead" data-p="b" style="--x:196;--y:244;--w:21"></i><i class="rn__wisp" data-p="w" style="--x:98;--y:247;--w:21"></i><i class="rn__bead" data-p="b" style="--x:98;--y:247;--w:20"></i></div>
+<div class="predict"><p class="predict__q" id="pq">Rain falls on an oily outdoor mat for an hour. What's left when the sun comes out?</p>
+<div class="acts" role="group" aria-labelledby="pq"><button class="btn btn--solid" type="button" data-predict="both">Rain and oil</button><button class="btn btn--solid" type="button" data-predict="oil">Only the oil</button><button class="btn btn--solid" type="button" data-predict="none">Nothing</button></div></div>
+<p class="result" aria-live="polite"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-check"/></svg><span><b class="t-label" style="display:block;font-size:1.375rem">The oil stays.</b>The rain evaporates; the oil stays locked in the mat, so the mat stays in use.</span></p>
+<div class="mg__ctl motion-only" style="margin-top:.75rem"><button class="btn btn--quiet" type="button" data-replay><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-replay"/></svg>Play again</button></div></div>
+</div>
+</div>
+</section>
+
+<section class="chap field field--sheet" aria-labelledby="h-nob">
+<div class="wrap chap__grid chap__grid--flip">
+<div>
+<p class="chap__k"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-track"/></svg>No barrier, by choice</p>
+<h2 class="t-h2" id="h-nob">Where you don't want a barrier under the mat, two layers do the job.</h2>
+<!-- recObMq35ng2XcHaf. W-490 has no photo: drawn -->
+<p class="proof"><b>Track mat without barrier (<span class="nw">W-490</span>):</b> a UV-protected needle-punched top over a meltblown centre that traps oil and lets rainwater evaporate; 58 in × 80 ft rolls to fit between the rails.</p>
+</div>
+<div class="sect" data-nob role="img" aria-label="The outdoor mat's section with no bottom barrier: a top layer over a meltblown centre, laid on gravel.">
+<div style="top:30%" data-p="top"><svg viewBox="0 0 300 30" aria-hidden="true"><path d="M0 8 Q150 0 300 8 V30 H0Z" fill="#26292C"/><path d="M0 8 Q150 0 300 8" stroke="#4A4F54" stroke-width="2" fill="none"/></svg></div>
+<div style="top:41%" data-p="centre"><svg viewBox="0 0 300 30" aria-hidden="true"><rect width="300" height="30" fill="#F4F2EC"/><g fill="#D9D4C8"><circle cx="12" cy="15" r="3"/><circle cx="36" cy="15" r="3"/><circle cx="60" cy="15" r="3"/><circle cx="84" cy="15" r="3"/><circle cx="108" cy="15" r="3"/><circle cx="132" cy="15" r="3"/><circle cx="156" cy="15" r="3"/><circle cx="180" cy="15" r="3"/><circle cx="204" cy="15" r="3"/><circle cx="228" cy="15" r="3"/><circle cx="252" cy="15" r="3"/><circle cx="276" cy="15" r="3"/><circle cx="300" cy="15" r="3"/></g><ellipse cx="150" cy="12" rx="60" ry="8" fill="#1B120A" opacity=".85"/></svg></div>
+<div style="top:53%" data-p="base"><svg viewBox="0 0 300 12" aria-hidden="true"><rect width="300" height="12" rx="2" fill="#0E0F10"/></svg></div>
+<span class="sect__tag" style="top:18%">Top · UV-protected</span>
+<span class="sect__tag" style="top:62%;left:auto;right:4%">Centre · meltblown, on the ground</span>
+</div>
+</div>
+</section>
+
+<section class="chap field field--dark field--sheet" aria-labelledby="h-rr">
+<div class="wrap chap__grid">
+<div>
+<p class="chap__k"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-vehicle"/></svg>Under the forklift</p>
+<h2 class="t-h2" id="h-rr">Run a forklift over the Rag Rug: it packs down rather than tearing.</h2>
+<!-- recDPgHJQIyAb580H; recvX1YtluW3LGLxs; recOakLKkRAVn61ck; Products recoOv1UC8HZXs9Iy (low-slip base); rec3BvuOXAatAIaxF. This chapter carries Made in Canada and no Made in USA or Berry mark -->
+<p class="proof" style="color:var(--on-dark-2)"><b style="color:var(--on-dark)">Rag Rug (<span class="nw">W-278</span>):</b> densifies under load rather than tearing (rated moderate durability); 90% recycled; its polypropylene is 100% reprocessed post-industrial textile waste; a low-slip base on the floor, no barrier backing. Made in Canada.</p>
+<div class="sect" data-rr style="margin-top:1.6rem;background:linear-gradient(180deg,#2A2F33 0%,#22262A 52%,#3A3F44 52.2%,#2A2F33 100%)" role="img" aria-label="A wheel rolling over a Rag Rug in section, the fibres compressing into a denser layer without tearing.">
+<div style="top:48%" data-p="band"><svg viewBox="0 0 300 40" aria-hidden="true"><rect width="300" height="40" rx="4" fill="#8E8A84"/><g stroke="#B5AEA2" stroke-width="1.4" opacity=".7" fill="none"><path d="M0 4 q8 16 0 32"/><path d="M15 4 q8 16 0 32"/><path d="M30 4 q8 16 0 32"/><path d="M45 4 q8 16 0 32"/><path d="M60 4 q8 16 0 32"/><path d="M75 4 q8 16 0 32"/><path d="M90 4 q8 16 0 32"/><path d="M105 4 q8 16 0 32"/><path d="M120 4 q8 16 0 32"/><path d="M135 4 q8 16 0 32"/><path d="M150 4 q8 16 0 32"/><path d="M165 4 q8 16 0 32"/><path d="M180 4 q8 16 0 32"/><path d="M195 4 q8 16 0 32"/><path d="M210 4 q8 16 0 32"/><path d="M225 4 q8 16 0 32"/><path d="M240 4 q8 16 0 32"/><path d="M255 4 q8 16 0 32"/><path d="M270 4 q8 16 0 32"/><path d="M285 4 q8 16 0 32"/><path d="M300 4 q8 16 0 32"/></g><rect y="36" width="300" height="4" fill="#4A4743"/></svg></div>
+<div class="wheel" data-p="wheel" style="top:6%"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#111"/><circle cx="50" cy="50" r="30" fill="#3A3F44"/><circle cx="50" cy="50" r="10" fill="#B5AEA2"/><path d="M50 20v20M50 60v20M20 50h20M60 50h20" stroke="#B5AEA2" stroke-width="5"/></svg></div>
+<span class="sect__tag" style="top:84%">Packs down, stays whole</span>
+</div>
+</div>
+<figure class="frame-ph" style="border-radius:var(--r-panel);overflow:hidden;box-shadow:var(--lift-3)"><img src="img/w278-rag-rug-oil-pour-999.webp" srcset="img/w278-rag-rug-oil-pour-800.webp 800w, img/w278-rag-rug-oil-pour-999.webp 999w" sizes="(min-width:960px) 34rem, 90vw" width="999" height="999" alt="Black oil poured onto the grey Rag Rug pools and soaks into the recycled fibres" loading="lazy" style="width:100%"></figure>
+</div>
+</section>
+
+<section class="chap shot reveal" aria-labelledby="h-or" style="--fy:55%">
+<img src="img/w401-water-pour-999.webp" srcset="img/w401-water-pour-800.webp 800w, img/w401-water-pour-999.webp 999w" sizes="100vw" width="999" height="999" alt="Water poured onto a perforated grey StickyBack mat spreads across the top" loading="lazy">
+<div class="wrap"><div class="glass">
+<p class="chap__k"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-clinic"/></svg>At the operating table</p>
+<h2 class="t-h2" id="h-or">At the table and the scrub sink, the fluid stays on the mat, not underfoot.</h2>
+<!-- recEbwWhChBZemX9E; rec28orrxoglCeEmK (residue: in-house testing only) -->
+<p class="proof"><b>StickyBack surgical mat (<span class="nw">W-401</span>):</b> leakproof, perforated so you tear it to the case; up to 3 L per 31 × 40 in pad; in our in-house testing it does not leave any residue on the floor.</p>
+<div class="inset"><img src="img/w401-perforation-800.webp" width="800" height="800" alt="Close view of the mat's perforation line" loading="lazy"><span>The perforation: tear one 31 × 40 in pad to the case.</span></div>
+</div></div>
+</section>
+
+<section class="field field--night field--sheet end2" aria-labelledby="h-end" data-bar-hide>
+<div class="wrap">
+<h2 class="t-h2" id="h-end">Now you know what the mat does. Tell us the spill.</h2>
+<!-- recjue6rn1BLmgEon; lead's ruling (phone, hours) -->
+<p class="t-lede">We'll name the mat with the right layers for your floor, at the size you need. Sid or the team replies within one business day.</p>
+<div class="acts"><a class="btn btn--act" href="/spill-finder/"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-universal"/></svg>Find my mat</a><a class="btn btn--glass" href="/compare/">Compare the mats</a><a class="btn btn--glass" href="/quote/"><svg class="icon " aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-person"/></svg>Ask Sid</a></div>
+<p class="end2__line" style="margin-top:2rem">Call <a href="tel:+17323905970">732-390-5970</a>, 8:30 a.m. to 5 p.m. Eastern, Monday to Friday · <a href="mailto:info@supabsorb.com">info@supabsorb.com</a></p>
+<p class="end2__line">Every number in this story is the mat's own, from its spec sheet, at the size stated. <a href="/data-room/">Open the spec sheets</a></p>
+</div>
+</section>
+
+</main>
+<!--sc:end--><aside class="bar sc-bar" aria-label="Call, email or ask Sid for a quote. Reply within one business day.">
+<a class="btn btn--glass" href="tel:+17323905970"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-call"/></svg>Call</a>
+<a class="btn btn--glass" href="mailto:info@supabsorb.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-email"/></svg>Email</a>
+<a class="btn btn--act" href="/quote/"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-quote"/></svg>Quote</a>
+</aside>
+<footer class="foot sc-foot">
+<div class="wrap">
+<p class="sc-foot__house">We take care of the spill, so you can take care of the work.</p>
+<div class="sc-foot__cols">
+<div class="sc-foot__id"><p class="rolllabel"><span>House</span>Sorbents<span>Brand</span>SupAbsorb Tech<span>Origin</span>Made in USA<span>Reply</span>One business day</p>
+<p>SupAbsorb Tech mats are made in the USA.</p>
+<ul class="sc-foot__contact"><li><a href="tel:+17323905970"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-call"/></svg>732-390-5970</a></li><li><a href="mailto:info@supabsorb.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-email"/></svg>info@supabsorb.com</a></li><li class="sc-foot__hours"><svg class="icon" aria-hidden="true" focusable="false"><use href="/v/ds/icons.svg#i-reply-clock"/></svg><span>Monday to Friday, 8:30 a.m. to 5 p.m. Eastern</span></li></ul></div>
+<nav aria-label="Mats"><h2>Mats</h2><ul><li><a href="/spill-finder/">Spill finder</a></li><li><a href="/products/">All mats</a></li><li><a href="/compare/">Compare mats</a></li><li><a href="/inside-the-mat/" aria-current="page">Inside the mat</a></li><li><a href="/tools/">Tools</a></li></ul></nav>
+<nav aria-label="Industries"><h2>Industries</h2><ul><li><a href="/industries/">All industries</a></li><li><a href="/industries/oil-and-gas/">Oil and gas</a></li><li><a href="/industries/mining/">Mining</a></li><li><a href="/industries/railroad/">Railroad</a></li><li><a href="/industries/plants/">Plants</a></li><li><a href="/industries/automotive/">Automotive</a></li><li><a href="/industries/environmental/">Environmental</a></li><li><a href="/industries/construction/">Construction</a></li><li><a href="/industries/healthcare/">Healthcare</a></li></ul></nav>
+<nav aria-label="Buying"><h2>Buying</h2><ul><li><a href="/distributors/">Distributors</a></li><li><a href="/private-label/">Private label</a></li><li><a href="/data-room/">Data room</a></li><li><a href="/ordering/">Ordering and shipping</a></li><li><a href="/learn/">Learn</a></li><li><a href="/our-story/">Our story</a></li><li><a href="/quote/">Request a quote</a></li></ul></nav>
+</div>
+<p class="foot__word" aria-hidden="true">Sorbents</p>
+</div>
+</footer>
+<!--/sc:end-->
+<script src="/v/ds/motion.js"></script>
+<script type="module" src="/v/immersive/itm.js"></script>
+<script>
+/* B5 chrome: the full menu (works without script through :target), and reveal-on-view */
+(function(){
+  var d=document, menu=d.getElementById('menu'), opener=d.querySelector('[data-menu-open]'), last=null;
+  function open(e){ if(e)e.preventDefault(); last=d.activeElement; menu.classList.add('is-open'); d.documentElement.classList.add('menu-open'); if(opener)opener.setAttribute('aria-expanded','true'); var f=menu.querySelector('.menu__list a'); setTimeout(function(){(f||menu).focus();},30); }
+  function close(e){ if(e)e.preventDefault(); menu.classList.remove('is-open'); d.documentElement.classList.remove('menu-open'); if(opener){opener.setAttribute('aria-expanded','false');} if(location.hash==='#menu')history.replaceState(null,'',location.pathname+location.search); (last||opener).focus(); }
+  if(menu){
+    d.querySelectorAll('[data-menu-open]').forEach(function(b){b.addEventListener('click',open);});
+    d.querySelectorAll('[data-menu-close]').forEach(function(b){b.addEventListener('click',close);});
+    d.addEventListener('keydown',function(e){ if(e.key==='Escape'&&menu.classList.contains('is-open'))close(); if(e.key==='Tab'&&menu.classList.contains('is-open')){var f=menu.querySelectorAll('a,button'),a=f[0],z=f[f.length-1]; if(e.shiftKey&&d.activeElement===a){e.preventDefault();z.focus();} else if(!e.shiftKey&&d.activeElement===z){e.preventDefault();a.focus();}} });
+    menu.addEventListener('click',function(e){var a=e.target.closest('a[href^="/"],a[href^="#"]'); if(a&&!a.hasAttribute('data-menu-close')){menu.classList.remove('is-open');d.documentElement.classList.remove('menu-open');}});
+    if(location.hash==='#menu'){history.replaceState(null,'',location.pathname+location.search);}
+  }
+  var els=[].slice.call(d.querySelectorAll('.reveal'));
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -12% 0px'});
+  els.forEach(function(e){io.observe(e);});
+  /* fallback: anything already passed is shown, so a fast scroll never leaves a hidden block */
+  var tk=false; function sweep(){tk=false; els.forEach(function(e){ if(!e.classList.contains('is-in')&&e.getBoundingClientRect().top<innerHeight*0.95){e.classList.add('is-in');} });}
+  addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(sweep);}},{passive:true}); sweep();
+})();
+
+
+(function(){
+  var d=document, motion=window.DS&&DS.motionOK();
+  /* predict first: any answer, no verdict, then the drop */
+  var ask=d.querySelector('[data-ask]');
+  if(ask){ ask.querySelectorAll('button').forEach(function(b){ b.addEventListener('click',function(){
+    ask.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
+    ask.classList.add('is-asked');
+    setTimeout(function(){ var t=d.getElementById('itm'); if(t) t.scrollIntoView({behavior:motion?'smooth':'auto'}); var h=t&&t.querySelector('.itm-step h3'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} }, motion?650:0);
+  });});}
+  /* shot reveal (scale settles) */
+  var shots=d.querySelectorAll('.shot');
+  if(!motion||!window.DS){ return; }
+  /* ch4: eight drops fall into one gram of mat */
+  var hold=d.querySelector('[data-hold]');
+  if(hold){ var drops=hold.querySelectorAll('.hold__drop'), stain=hold.querySelector('[data-p="stain"]');
+    drops.forEach(function(e){e.style.opacity=0}); stain.style.opacity=0;
+    DS.onView(hold,function(){
+      drops.forEach(function(e,i){ e.animate([{transform:'translateY(-120%)',opacity:0},{opacity:1,offset:.2},{transform:'translateY(330%) scale(1.3,.4)',opacity:1,offset:.9},{transform:'translateY(340%) scale(.2)',opacity:0}],{duration:900,delay:200+i*170,easing:'cubic-bezier(.55,0,1,.45)',fill:'both'}); });
+      stain.animate([{transform:'scale(.2)',opacity:0},{transform:'scale(1)',opacity:1}],{duration:1900,delay:700,easing:'cubic-bezier(.05,.7,.1,1)',fill:'forwards'});
+    });
+  }
+  /* ch9: the bottom sheet slides away */
+  var nob=d.querySelector('[data-nob]');
+  if(nob){ var base=nob.querySelector('[data-p="base"]'); DS.onView(nob,function(){ base.animate([{transform:'none',opacity:1},{transform:'translateX(115%)',opacity:0}],{duration:1400,delay:500,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'}); }); }
+  /* ch10: a wheel rolls across; the band packs down and stays whole */
+  var rr=d.querySelector('[data-rr]');
+  if(rr){ var wh=rr.querySelector('[data-p="wheel"]'), band=rr.querySelector('[data-p="band"]');
+    DS.onView(rr,function(){
+      wh.animate([{transform:'translateX(-120%) rotate(-360deg)'},{transform:'translateX(260%) rotate(360deg)'}],{duration:2600,delay:300,easing:'cubic-bezier(.4,0,.2,1)',fill:'both'});
+      band.animate([{transform:'scaleY(1)'},{transform:'scaleY(.62)'}],{duration:1600,delay:900,easing:'cubic-bezier(.05,.7,.1,1)',fill:'forwards'});
+      band.style.transformOrigin='50% 100%';
+    });
+  }
+  /* pads: each drop falls onto its pad */
+  d.querySelectorAll('.pad').forEach(function(p,i){ var dr=p.querySelector('.pad__drop'); dr.style.opacity=0; DS.onView(p,function(){ dr.animate([{transform:'translateY(-60px)',opacity:0},{opacity:1,offset:.25},{transform:'translateY(90px) scale(1.4,.4)',opacity:1,offset:.85},{transform:'translateY(92px) scale(2,.1)',opacity:0}],{duration:1000,delay:150+i*160,easing:'cubic-bezier(.55,0,1,.45)',fill:'forwards'}); }); });
+})();
+</script>
+</body>
+</html>
