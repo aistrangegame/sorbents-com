@@ -16,7 +16,7 @@ Built on the emergence walk (app-emergence). **WALK.md is the live record: read 
 
 ## Files
 
-- `src/worker.js`: staging code gate, noindex on staging, routes `/api/form` and `/api/notes`.
+- `src/worker.js`: the code gate and noindex on every host but the real domains, routes `/api/form` and `/api/notes`.
 - `src/codes.json`: SHA-256 hashes of the staging codes, one per person. The codes themselves are never in the repo.
 - `src/form.js`: ARC Robin's shared handler, copied from prosoftpulfabrics.com. Only change: `SIGNALS.project` points to the B2B site project.
 - `src/notes.js`: the page-notes handler (AS Page Notes), pointed at superabsorbentmats.com and its project.
@@ -26,8 +26,9 @@ Built on the emergence walk (app-emergence). **WALK.md is the live record: read 
 
 ## Branches and hosts
 
-- `main`: production. superabsorbentmats.com stays on Shopify until launch (stage 10, asks first); then the domain moves here and old store URLs redirect.
-- `staging`: the working site at `staging-sorbents-com.ashreys.workers.dev`, behind personal codes.
+- `main` is the only branch. Its own address, `sorbents-com.ashreys.workers.dev`, is the working site, behind personal codes and noindex; the real domain is not attached, so nothing is public.
+- At launch (stage 10, asks first) superabsorbentmats.com moves here from Shopify and old store URLs redirect; the gate turns off only on the real domains.
+- No branch previews: they need their own copy of the secrets (Ashrey, 15 Dec 2026).
 - Two sessions on one branch split by file; `git pull --rebase` and rebuild before every push.
 
 ## Laws (each from a ruling or a past build)
